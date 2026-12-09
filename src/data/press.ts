@@ -158,7 +158,7 @@ export const press: PressItem[] = [
 ];
 
 export const videos: Video[] = [
-  { title: "Interview with Ilya Lagutenko (Mumiy Troll)", youtubeId: "xxudgqngSqg", note: "The Mumiy Troll frontman on his collaboration with Leroy Brothers." },
+  { title: "Mumiy Troll / Leroy Brothers: Witness Your World", youtubeId: "xxudgqngSqg", year: 2013, note: "MMOMA, Moscow Museum of Modern Art, with Ilya Lagutenko." },
   { title: "City Beat on ICS (Shanghai), part 3: featuring Leroy Brothers", vimeoId: "17149323", year: 2010, note: "Interview on the Jing An Sculpture Project, Shanghai." },
   { title: "City Beat on ICS (Shanghai), part 1: the sculpture park", vimeoId: "17149022", year: 2010, note: "The Jing An Sculpture Project, with Arne Quinze, Jan Fabre and Wim Delvoye." },
   { title: "City Beat on ICS (Shanghai), part 2: the foundry", vimeoId: "17149140", year: 2010, note: "Peter Zhao shows the foundry." },

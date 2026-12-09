@@ -27,6 +27,8 @@ export interface Project {
     source?: string;
   };
   images: string[];
+  /** YouTube videos shown below the gallery */
+  videos?: Array<{ youtubeId: string; title: string; note?: string }>;
   thumbnail: string;
   thumbnailPosition?: "top" | "center" | "bottom";
   category: string;
@@ -905,6 +907,13 @@ First exhibited 2013. Active through 2019. Six cities.`,
       "/images/catalogue/wyw-deconstruction-522-2016.jpg",
       "/images/catalogue/next-wyw-analytic-673-2019.jpg",
       "/images/catalogue/next-wyw-epoxy-2019.jpg"
+    ],
+    videos: [
+      { youtubeId: "xxudgqngSqg", title: "Mumiy Troll / Leroy Brothers: Witness Your World", note: "MMOMA, Moscow Museum of Modern Art, 2013" },
+      { youtubeId: "4O52jAOf9L4", title: "Ben and Seman" },
+      { youtubeId: "L1FRohEkB3k", title: "Jans & Nicolas" },
+      { youtubeId: "DUf-ghsBtGQ", title: "Gael" },
+      { youtubeId: "jKMbYnANajY", title: "Jaske" },
     ],
     thumbnail: "/images/projects/witness-your-world/wyw-3.jpg",
     category: "Participatory Art",
