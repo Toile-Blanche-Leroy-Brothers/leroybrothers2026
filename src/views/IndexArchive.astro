@@ -2,6 +2,16 @@
 import ProjectCard from "@/components/ProjectCard.astro";
 import { getProjectsByYear, getProjectBySlug } from "@/data/projects";
 import { toileBlancheLogs, toileBlancheInstruments, toileBlancheInstrumentsAnchor } from "@/data/toileBlancheLogs";
+import availableWorks from "@/data/availableWorks.json";
+
+// Homepage teaser: four available works, one per series where possible.
+const teaserTitles = ["15122026/C1 Deflated duck", "Sediment 002", "Olive", "The Sleeper"];
+const teaser = teaserTitles
+  .map((t) => availableWorks.find((w) => w.title === t && !w.sold))
+  .filter(Boolean)
+  .concat(availableWorks.filter((w) => !w.sold && w.year === 2026 && !teaserTitles.includes(w.title)))
+  .slice(0, 4);
+const eur = (n: number) => "€ " + n.toLocaleString("en-GB").replace(/,/g, " ");
 
 const current = getProjectBySlug("toile-blanche")!;
 // Toile Blanche has its own section above the archive, so it is left out of the grid.
@@ -74,14 +84,15 @@ const decades = Object.keys(projectsByDecade).map(Number).sort((a, b) => b - a);
       <a href={`/project/${current.slug}`} class="lg:col-span-7 group block relative overflow-hidden glitch-hover scanlines">
         <div class="aspect-[4/3] bg-muted">
           <img
-            src={current.thumbnail}
-            alt="The plaque installed on the facade of Toile Blanche, 30 April 2026"
+            src="/images/projects/toile-blanche/works/installation-artifacts-table-iii-top.jpg"
+            alt="Leroy Brothers, Artifacts Table III: Book / Adapter / Espadrille, 2026. Polished bronze and brass plaques on steel table. Installation view, Toile Blanche Contemporary"
             loading="lazy"
             decoding="async"
             class="w-full h-full object-cover transition-all duration-700 group-hover:scale-105"
           />
         </div>
         <div class="noise-overlay" />
+        <p class="font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground mt-3">Artifacts Table III, 2026. Installation view, Toile Blanche Contemporary</p>
       </a>
       <div class="lg:col-span-5 flex flex-col justify-end">
         <span class="font-mono text-xs uppercase tracking-[0.3em] text-muted-foreground block mb-6">
@@ -150,6 +161,24 @@ const decades = Object.keys(projectsByDecade).map(Number).sort((a, b) => b - a);
           <p class="text-sm text-muted-foreground leading-relaxed">{inst.detail}</p>
         </a>
       ))}
+    </div>
+
+    <div class="mt-24 md:mt-32">
+      <div class="flex items-baseline justify-between mb-10">
+        <span class="font-mono text-xs uppercase tracking-[0.3em] text-muted-foreground">Available Works</span>
+        <a href="/available" class="font-mono text-xs uppercase tracking-[0.25em] hover:text-muted-foreground transition-colors">All {availableWorks.filter((w) => !w.sold).length} works →</a>
+      </div>
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-6">
+        {teaser.map((w) => (
+          <a href="/available" class="group block">
+            <div class="aspect-square bg-muted overflow-hidden mb-3">
+              <img src={w!.image} alt={`Leroy Brothers, ${w!.title}, ${w!.year}`} loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+            </div>
+            <p class="text-sm font-medium leading-snug">{w!.title}</p>
+            <p class="font-mono text-xs text-muted-foreground mt-1">{w!.price_eur ? eur(w!.price_eur) : "Price on request"}</p>
+          </a>
+        ))}
+      </div>
     </div>
   </div>
 </section>

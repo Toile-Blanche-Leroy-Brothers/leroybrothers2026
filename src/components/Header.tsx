@@ -43,6 +43,7 @@ const Header = ({ currentPath = "/" }: HeaderProps) => {
     { href: "/", label: "The Archive", description: "All Projects" },
     { href: "/artworks", label: "The Machine", description: "Artworks & Algorithms" },
     { href: "/exhibitions", label: "The Ledger", description: "Exhibitions & NFTs" },
+    { href: "/available", label: "Available Works", description: "Through Toile Blanche Contemporary" },
     { href: "/about", label: "The Practice", description: "" },
   ];
 
@@ -160,9 +161,7 @@ const Header = ({ currentPath = "/" }: HeaderProps) => {
                         Acquire Work
                       </span>
                       <a
-                        href="https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/"
-                        target="_blank"
-                        rel="noopener noreferrer"
+                        href="/available"
                         className="btn-museum"
                       >
                         View Available Works
