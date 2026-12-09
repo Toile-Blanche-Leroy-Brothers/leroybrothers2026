@@ -93,11 +93,11 @@ const label = "font-mono text-xs uppercase tracking-[0.3em] text-muted-foregroun
         {videos.map((v) => (
           <figure>
             <div class="aspect-video bg-muted">
-              <iframe src={`https://player.vimeo.com/video/${v.vimeoId}?dnt=1&title=0&byline=0&portrait=0`} title={v.title} loading="lazy" class="w-full h-full" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
+              <iframe src={v.youtubeId ? `https://www.youtube-nocookie.com/embed/${v.youtubeId}` : `https://player.vimeo.com/video/${v.vimeoId}?dnt=1&title=0&byline=0&portrait=0`} title={v.title} loading="lazy" class="w-full h-full" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
             </div>
             <figcaption class="mt-3">
               <span class="block text-sm font-medium">{v.title}</span>
-              <span class="block text-xs text-muted-foreground">{v.year} · {v.note}</span>
+              <span class="block text-xs text-muted-foreground">{v.year ? `${v.year} · ` : ""}{v.note}</span>
             </figcaption>
           </figure>
         ))}

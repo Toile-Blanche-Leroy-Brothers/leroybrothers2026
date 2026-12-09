@@ -6,7 +6,7 @@
 export interface Publication { title: string; publisher: string; year: number; format: string; note: string; links: { label: string; url: string }[] }
 export interface CriticalText { slug: string; title: string; author: string; authorRole?: string; year: number; summary: string; source?: string; publishedIn?: string }
 export interface PressItem { title: string; outlet: string; date: string; type: string; summary: string; url?: string }
-export interface Video { title: string; vimeoId: string; year: number; note: string }
+export interface Video { title: string; vimeoId?: string; youtubeId?: string; year?: number; note: string }
 
 export const publications: Publication[] = [
   {
@@ -158,6 +158,7 @@ export const press: PressItem[] = [
 ];
 
 export const videos: Video[] = [
+  { title: "Interview with Ilya Lagutenko (Mumiy Troll)", youtubeId: "xxudgqngSqg", note: "The Mumiy Troll frontman on his collaboration with Leroy Brothers." },
   { title: "City Beat on ICS (Shanghai), part 3: featuring Leroy Brothers", vimeoId: "17149323", year: 2010, note: "Interview on the Jing An Sculpture Project, Shanghai." },
   { title: "City Beat on ICS (Shanghai), part 1: the sculpture park", vimeoId: "17149022", year: 2010, note: "The Jing An Sculpture Project, with Arne Quinze, Jan Fabre and Wim Delvoye." },
   { title: "City Beat on ICS (Shanghai), part 2: the foundry", vimeoId: "17149140", year: 2010, note: "Peter Zhao shows the foundry." },
