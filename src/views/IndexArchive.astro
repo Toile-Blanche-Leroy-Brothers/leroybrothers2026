@@ -115,6 +115,11 @@ const decades = Object.keys(projectsByDecade).map(Number).sort((a, b) => b - a);
           href={`/project/${current.slug}#${log.anchor}`}
           class="group block border-r border-b border-border p-8 md:p-10 hover:bg-foreground/[0.03] transition-colors"
         >
+          {log.image && (
+            <div class="aspect-[4/3] bg-muted overflow-hidden mb-6 -mx-2">
+              <img src={log.image} alt={`Log ${log.number}, ${log.title}`} loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+            </div>
+          )}
           <span class="font-mono text-xs uppercase tracking-[0.3em] text-muted-foreground block mb-4">
             Log {log.number}
           </span>

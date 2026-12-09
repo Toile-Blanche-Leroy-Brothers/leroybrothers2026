@@ -162,6 +162,11 @@ Necropolis (Deadhead)
 One fiscal year of floral waste, fossilised.
 In production.
 
+Site Yield (Specimens)
+Lavender, olive prunings and rosemary from the hotel grounds, perspex box, archival label. 30 × 30 × 30 cm each.
+The garden's maintenance waste, boxed and classified as specimens.
+Produced - ongoing.
+
 Petrified Inventory (Day 0)
 500 kg of used hotel linens, sheets, towels, robes, industrial Portland cement, steel rebar. 60 × 60 × 180 cm.
 A single 24-hour occupancy cycle, cast and made permanent.
@@ -172,9 +177,9 @@ LOG 05 - TRANSACTIONAL RESIDUALS
 What guests leave behind, and what leaves with them.
 
 The Sleeper (Impression)
-Carved white alabaster. 50 × 75 × 20 cm. Asset ref: TB-STONE-01.
-A hotel pillow carved in stone, holding the precise impression of a human head.
-Forthcoming.
+Polished stainless steel. 80 × 45 × 20 cm.
+A hotel pillow made permanent in polished steel, holding the precise impression of a human head.
+Produced.
 
 Witness Your Guest
 India ink and graphite on hotel letterpress stationery, cotton rag. Grid of 12 framed works, each 21 × 30 cm.
@@ -187,9 +192,9 @@ Time-fade portraits taken at check-in and check-out. Identity degrades in propor
 In production.
 
 Artifacts of Departure (The Collection)
-Polished bronze, lost-wax cast from original abandoned objects. Installation of 24 unique casts.
-Objects left behind by guests, charging cables, single socks, pharmaceutical containers, children's toys, granted geological permanence.
-Forthcoming.
+Polished bronze, lost-wax cast from original abandoned objects, engraved brass plaque recording ID, date, location, finder and client. Edition of 3 + 1 AP per object. Single casts and Artifacts Tables.
+Objects left behind by guests, sunglasses, headphones, a camera, a book, an inflatable duck, granted geological permanence.
+Produced - ongoing.
 
 LOG 06 - CLOSING AUDIT
 
@@ -201,7 +206,7 @@ The silence of Suite c1 during verified vacancy - recorded, pressed, and sealed 
 In production.
 
 Sediment (The Pathology)
-Dried Grand Cru wine sediment, Château Pétrus, Romanée-Conti, and graphite topography on hot-pressed archival board. Grid of 12 framed works, each 50 × 70 cm.
+Grand Cru wine sediment, pencil and pigment ink on cotton paper. Series of framed works, each 70 × 100 cm.
 The dregs of high-value inventory, preserved and mapped. Each work labelled with inventory source, fiscal cost, and time of death.
 Produced - ongoing.
 
@@ -284,7 +289,11 @@ Brass, legal instruments, hotel infrastructure, labor, capital, Mediterranean su
       "/images/projects/toile-blanche/hotel4.png",
       "/images/projects/toile-blanche/book-linen.png",
       "/images/projects/toile-blanche/hotel5.png",
-      "/images/projects/toile-blanche/hotel6.png"
+      "/images/projects/toile-blanche/hotel6.png",
+      "/images/projects/toile-blanche/works/artifacts-table-ii-baseball-cap-sex-toy-wrapped-condoms-camera.jpg",
+      "/images/projects/toile-blanche/works/the-sleeper.jpg",
+      "/images/projects/toile-blanche/works/sediment-003.jpg",
+      "/images/projects/toile-blanche/works/olive.jpg"
     ],
     thumbnail: "/images/projects/toile-blanche/plaque-2026-04-30.png",
     category: "Institutional Readymade / Durational",

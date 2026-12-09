@@ -2,6 +2,7 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import ImageLightbox from "@/components/ImageLightbox";
 import { getProjectBySlug } from "@/data/projects";
+import { worksForLog } from "@/data/toileBlancheWorks";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
 
 /** Section headings inside projectPageContent, e.g. "LOG 01 - ENTRANCE" or "LEGAL INSTRUMENTS". */
@@ -155,21 +156,65 @@ const ProjectDetail = ({ slug: slugProp }: ProjectDetailProps) => {
               <div className="space-y-6 border-t border-border pt-12">
                 {project.projectPageContent ? (
                   <div className="text-foreground/80 leading-relaxed text-lg prose prose-lg max-w-none">
-                    {splitIntoSections(project.projectPageContent).map((part, i) =>
-                      part.heading ? (
-                        <h2
-                          key={i}
-                          id={slugifyHeading(part.text)}
-                          className="font-mono text-sm uppercase tracking-[0.25em] text-foreground mt-16 mb-6 scroll-mt-32"
-                        >
-                          {part.text}
-                        </h2>
-                      ) : (
-                        <div key={i} className="whitespace-pre-line">
-                          {part.text}
+                    {splitIntoSections(project.projectPageContent).map((part, i, all) => {
+                      if (part.heading) {
+                        return (
+                          <h2
+                            key={i}
+                            id={slugifyHeading(part.text)}
+                            className="font-mono text-sm uppercase tracking-[0.25em] text-foreground mt-16 mb-6 scroll-mt-40"
+                          >
+                            {part.text}
+                          </h2>
+                        );
+                      }
+                      const prev = all[i - 1];
+                      const works = slug === "toile-blanche" && prev?.heading ? worksForLog(slugifyHeading(prev.text)) : [];
+                      return (
+                        <div key={i}>
+                          <div className="whitespace-pre-line">{part.text}</div>
+                          {works.length > 0 && (
+                            <div className="not-prose mt-10 mb-4">
+                              <p className="font-mono text-xs uppercase tracking-[0.25em] text-muted-foreground mb-4">
+                                Produced works ({works.length})
+                              </p>
+                              <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
+                                {works.map((w) => (
+                                  <a
+                                    key={w.image}
+                                    href={w.tbcUrl}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="group block"
+                                  >
+                                    <div className="aspect-square bg-muted overflow-hidden mb-2">
+                                      <img
+                                        src={w.image}
+                                        alt={`Leroy Brothers, ${w.title}, ${w.year}`}
+                                        loading="lazy"
+                                        decoding="async"
+                                        className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                                      />
+                                    </div>
+                                    <p className="text-sm font-medium leading-snug text-foreground">{w.title}</p>
+                                    <p className="text-xs text-muted-foreground leading-snug">
+                                      {[w.medium, w.dimensions].filter(Boolean).join(", ")}
+                                    </p>
+                                  </a>
+                                ))}
+                              </div>
+                              <p className="text-xs text-muted-foreground mt-4">
+                                Available through{" "}
+                                <a href="https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/" target="_blank" rel="noopener noreferrer" className="underline">
+                                  Toile Blanche Contemporary
+                                </a>
+                                .
+                              </p>
+                            </div>
+                          )}
                         </div>
-                      )
-                    )}
+                      );
+                    })}
                   </div>
                 ) : (
                   <p className="text-foreground/80 leading-relaxed text-lg">
