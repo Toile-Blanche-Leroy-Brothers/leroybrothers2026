@@ -20,11 +20,13 @@ export default async function handler(
     return;
   }
 
-  const apiKey = process.env.FLODESK_API_KEY;
+  // FLODESK_API_KEY is the intended name; "Flodesk" is the name the key was first saved under in Vercel.
+  const apiKey = process.env.FLODESK_API_KEY || process.env.Flodesk;
+  // Optional: the Flodesk segment for the Studio Letter. Without it, subscribers go to "All subscribers".
   const segmentId = process.env.FLODESK_SEGMENT_ID;
 
-  if (!apiKey || !segmentId) {
-    console.error("Missing FLODESK_API_KEY or FLODESK_SEGMENT_ID");
+  if (!apiKey) {
+    console.error("Missing FLODESK_API_KEY");
     res.status(500).json({ error: "Newsletter signup is not configured." });
     return;
   }
@@ -39,10 +41,8 @@ export default async function handler(
   }
 
   const auth = Buffer.from(`${apiKey}:`).toString("base64");
-  const payload: { email: string; segment_ids: string[]; first_name?: string } = {
-    email,
-    segment_ids: [segmentId],
-  };
+  const payload: { email: string; segment_ids?: string[]; first_name?: string } = { email };
+  if (segmentId) payload.segment_ids = [segmentId];
   if (firstName) payload.first_name = firstName;
 
   try {

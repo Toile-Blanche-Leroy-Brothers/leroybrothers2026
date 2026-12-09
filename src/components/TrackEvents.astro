@@ -1,0 +1,26 @@
+---
+// Custom events for Vercel Web Analytics (Analytics tab in Vercel, "Events").
+// Counts what the site produces: clicks to the gallery, PDF downloads, emails, Studio Letter sign-ups.
+---
+
+<script>
+  import { track } from "@vercel/analytics";
+
+  document.addEventListener("click", (e) => {
+    const a = (e.target as HTMLElement | null)?.closest("a");
+    if (!a) return;
+    const href = a.getAttribute("href") || "";
+    if (href.includes("toileblanchecontemporary.com")) {
+      track("Click to TBC", { from: location.pathname, to: href.replace(/^https?:\/\/[^/]+/, "") });
+    } else if (href.endsWith(".pdf")) {
+      track("Portfolio download", { from: location.pathname });
+    } else if (href.startsWith("mailto:")) {
+      track("Email click", { from: location.pathname });
+    }
+  });
+
+  // The footer form dispatches this event after a successful Flodesk subscription.
+  window.addEventListener("studio-letter-signup", () => {
+    track("Studio Letter signup", { from: location.pathname });
+  });
+</script>

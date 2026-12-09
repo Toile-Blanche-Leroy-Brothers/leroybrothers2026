@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
-import { supabase } from "@/integrations/supabase/client";
+import { supabase, supabaseConfigured } from "@/integrations/supabase/client";
 import { ArrowRight } from "lucide-react";
 
 interface ContactDialogProps {
@@ -30,6 +30,15 @@ const ContactDialog = ({ children }: ContactDialogProps) => {
         description: "Please fill in all fields.",
         variant: "destructive",
       });
+      return;
+    }
+
+    // Without the Supabase backend configured, hand the message to the visitor's mail app.
+    if (!supabaseConfigured) {
+      const subject = encodeURIComponent(`Message from ${formData.name}`);
+      const body = encodeURIComponent(`${formData.message}\n\n${formData.name}\n${formData.email}`);
+      window.location.href = `mailto:hello@leroybrothers.com?subject=${subject}&body=${body}`;
+      setOpen(false);
       return;
     }
 
