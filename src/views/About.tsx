@@ -23,7 +23,8 @@ const About = () => {
   ];
 
   const soloExhibitions = [
-    { year: "2026", title: "Generative Institution: Protocols & Archival Logs", venue: "Galerie Podgorny and Toile Blanche Contemporary, Saint-Paul de Vence" },
+    { year: "2026", title: "Toile Blanche Session 13: Generative Institution", venue: "Toile Blanche Contemporary, Saint-Paul de Vence (19 Dec 2026 to 28 Feb 2027)" },
+    { year: "2026", title: "Generative Institution: Protocols & Archival Logs", venue: "Galerie Podgorny, Saint-Paul de Vence (15 to 20 Dec 2026)" },
     { year: "2024", title: "Toile Blanche Session 1: Presenting Arora Vale", venue: "Toile Blanche Contemporary, Saint-Paul de Vence" },
     { year: "2021", title: "Segmented Realities", venue: "IFA Gallery, Brussels" },
     { year: "2020", title: "Be Part of Art", venue: "VINCI, Brussels" },
@@ -51,6 +52,7 @@ const About = () => {
   ];
 
   const groupExhibitions = [
+    { year: "2026", title: "Year End Show", venue: "Galerie Podgorny, Saint-Paul de Vence (December 2026)" },
     { year: "2017", title: "Ghost", venue: "STUK Leuven" },
     { year: "2017", title: "Celibataire Divas", venue: "Herkenrode Refuge, Hasselt" },
     { year: "2017", title: "On The Go (not comparable)", venue: "Zaal 29, MAart KunstRoute" },
