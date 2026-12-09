@@ -23,7 +23,8 @@ const About = () => {
   ];
 
   const soloExhibitions = [
-    { year: "2024", title: "Presenting Arora Vale", venue: "Toile Blanche Contemporary, Saint-Paul de Vence" },
+    { year: "2026", title: "Generative Institution: Protocols & Archival Logs", venue: "Galerie Podgorny and Toile Blanche Contemporary, Saint-Paul de Vence" },
+    { year: "2024", title: "Toile Blanche Session 1: Presenting Arora Vale", venue: "Toile Blanche Contemporary, Saint-Paul de Vence" },
     { year: "2021", title: "Segmented Realities", venue: "IFA Gallery, Brussels" },
     { year: "2020", title: "Be Part of Art", venue: "VINCI, Brussels" },
     { year: "2019", title: "Variations on an Existing Theme", venue: "Lightroom 35, Ghent" },
@@ -166,7 +167,10 @@ const About = () => {
                   Leroy Brothers is a Belgian art collective founded in 1997 by three brothers: Nicolas (b. 1979), Gilles (b. 1978), and Gregory (b. 1975). Individual authorship was dissolved at founding. All work is signed collectively.
                 </p>
                 <p>
-                  The practice began with four-handed painting and shifted in 2003 toward systems-based work involving networks, platforms, algorithms, and institutional structures. Since then, the collective has built functional social media platforms, manufactured fictional artists, outsourced production to Dafen Village, operated a hotel as a durational artwork, and placed five AI systems in permanent autonomous conversation.
+                  The practice began with four-handed painting and shifted in 2003 toward systems-based work involving networks, platforms, algorithms, and institutional structures. Since then, the collective has built functional social media platforms, manufactured fictional artists, outsourced production to Dafen Village, and placed five AI systems in permanent autonomous conversation.
+                </p>
+                <p>
+                  On 30 April 2026 the practice reached the institution itself. The brothers designated Toile Blanche, the hotel they have operated in Saint-Paul-de-Vence since 2004, an institutional readymade. Twenty-two suites, two restaurants, staff, guests, debt and waste became one durational work. After three decades of taking apart the systems that make art and artists, the institution became the medium.
                 </p>
                 <p>
                   The work does not illustrate these subjects. It operates within them.
@@ -302,6 +306,14 @@ const About = () => {
                 className="inline-flex items-center gap-3 font-mono text-xs uppercase tracking-[0.25em] border border-background px-8 py-4 hover:bg-background hover:text-foreground transition-all duration-500"
               >
                 Contact Studio
+                <ArrowUpRight className="w-4 h-4" />
+              </a>
+              <a 
+                href="/downloads/leroy-brothers-toile-blanche-portfolio.pdf"
+                download
+                className="inline-flex items-center gap-3 font-mono text-xs uppercase tracking-[0.25em] border border-background px-8 py-4 mt-4 md:mt-0 md:ml-4 hover:bg-background hover:text-foreground transition-all duration-500"
+              >
+                Portfolio (PDF)
                 <ArrowUpRight className="w-4 h-4" />
               </a>
             </div>

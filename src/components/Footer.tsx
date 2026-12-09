@@ -64,13 +64,13 @@ const Footer = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24 items-center">
             <div>
               <span className="font-mono text-xs uppercase tracking-[0.3em] text-background/50 block mb-4">
-                Join the Network
+                Studio Letter
               </span>
               <h3 className="font-display text-3xl md:text-4xl font-bold mb-4">
-                Subscribe to Updates
+                One work. One story. Once a month.
               </h3>
               <p className="text-background/60 text-sm max-w-md">
-                Updates on new work and exhibitions.
+                Written by the studio. New works, editions and exhibitions, sent to subscribers before they are public.
               </p>
             </div>
             
