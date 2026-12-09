@@ -51,7 +51,7 @@ export const toileBlancheWorks: TBWork[] = [
     "year": 2026,
     "series": "Artifacts of Departure",
     "log": "log-05-transactional-residuals",
-    "medium": "Bronze & Copper plaque",
+    "medium": "Bronze & brass plaque",
     "dimensions": "",
     "image": "/images/projects/toile-blanche/works/artifacts-table-i-sunglasses-ball-pen-headphones.jpg",
     "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/9532-leroy-brothers-artifacts-table-i-sunglasses-ball-pen-2026/"
@@ -61,7 +61,7 @@ export const toileBlancheWorks: TBWork[] = [
     "year": 2026,
     "series": "Artifacts of Departure",
     "log": "log-05-transactional-residuals",
-    "medium": "Bronze & Copper plaque",
+    "medium": "Bronze & brass plaque",
     "dimensions": "120 × 70 × 87 cm",
     "image": "/images/projects/toile-blanche/works/artifacts-table-ii-baseball-cap-sex-toy-wrapped-condoms-camera.jpg",
     "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/9531-leroy-brothers-artifacts-table-ii-baseball-cap-sex-2026/"
@@ -71,7 +71,7 @@ export const toileBlancheWorks: TBWork[] = [
     "year": 2026,
     "series": "Artifacts of Departure",
     "log": "log-05-transactional-residuals",
-    "medium": "Bronze & Copper plaque",
+    "medium": "Bronze & brass plaque",
     "dimensions": "",
     "image": "/images/projects/toile-blanche/works/artifacts-table-iii-book-adapter-espadrille.jpg",
     "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/9530-leroy-brothers-artifacts-table-iii-book-adapter-espadrille-2026/"
@@ -81,7 +81,7 @@ export const toileBlancheWorks: TBWork[] = [
     "year": 2026,
     "series": "Artifacts of Departure",
     "log": "log-05-transactional-residuals",
-    "medium": "Bronze & Copper plaque",
+    "medium": "Bronze & brass plaque",
     "dimensions": "22 × 15 × 5 cm",
     "image": "/images/projects/toile-blanche/works/01082026-gsa-book.jpg",
     "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/9533-leroy-brothers-01082026-gsa-book-2026/"
@@ -91,7 +91,7 @@ export const toileBlancheWorks: TBWork[] = [
     "year": 2026,
     "series": "Artifacts of Departure",
     "log": "log-05-transactional-residuals",
-    "medium": "Bronze & Copper plaque",
+    "medium": "Bronze & brass plaque",
     "dimensions": "14 × 14 × 4 cm",
     "image": "/images/projects/toile-blanche/works/030226-c1-sunglasses.jpg",
     "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/9529-leroy-brothers-030226-c1-sunglasses-2026/"
@@ -101,7 +101,7 @@ export const toileBlancheWorks: TBWork[] = [
     "year": 2026,
     "series": "Artifacts of Departure",
     "log": "log-05-transactional-residuals",
-    "medium": "Bronze & Copper plaque",
+    "medium": "Bronze & brass plaque",
     "dimensions": "29 × 12 × 9 cm",
     "image": "/images/projects/toile-blanche/works/09082026-pg-espadrille.jpg",
     "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/9527-leroy-brothers-09082026-pg-espadrille-2026/"
@@ -111,7 +111,7 @@ export const toileBlancheWorks: TBWork[] = [
     "year": 2026,
     "series": "Artifacts of Departure",
     "log": "log-05-transactional-residuals",
-    "medium": "Bronze & Copper plaque",
+    "medium": "Bronze & brass plaque",
     "dimensions": "10 × 4 × 4 cm",
     "image": "/images/projects/toile-blanche/works/12042026-j3-sex-toy.jpg",
     "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/9528-leroy-brothers-12042026-j3-sex-toy-2026/"
@@ -121,7 +121,7 @@ export const toileBlancheWorks: TBWork[] = [
     "year": 2026,
     "series": "Artifacts of Departure",
     "log": "log-05-transactional-residuals",
-    "medium": "Bronze & Copper plaque",
+    "medium": "Bronze & brass plaque",
     "dimensions": "14 × 8 × 9 cm",
     "image": "/images/projects/toile-blanche/works/15122026-c1-camera.jpg",
     "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/9524-leroy-brothers-15122026-c1-camera-2026/"
@@ -131,7 +131,7 @@ export const toileBlancheWorks: TBWork[] = [
     "year": 2026,
     "series": "Artifacts of Departure",
     "log": "log-05-transactional-residuals",
-    "medium": "Bronze & Copper plaque",
+    "medium": "Bronze & brass plaque",
     "dimensions": "40 × 40 × 58 cm",
     "image": "/images/projects/toile-blanche/works/15122026-c1-deflated-duck.jpg",
     "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/9526-leroy-brothers-15122026-c1-deflated-duck-2026/"
@@ -141,7 +141,7 @@ export const toileBlancheWorks: TBWork[] = [
     "year": 2026,
     "series": "Artifacts of Departure",
     "log": "log-05-transactional-residuals",
-    "medium": "Bronze & Copper plaque",
+    "medium": "Bronze & brass plaque",
     "dimensions": "14 × 14 × 2 cm",
     "image": "/images/projects/toile-blanche/works/21062026-h1-wrapped-condoms.jpg",
     "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/9525-leroy-brothers-21062026-h1-wrapped-condoms-2026/"
@@ -151,7 +151,7 @@ export const toileBlancheWorks: TBWork[] = [
     "year": 2026,
     "series": "Artifacts of Departure",
     "log": "log-05-transactional-residuals",
-    "medium": "Bronze & Copper plaque",
+    "medium": "Bronze & brass plaque",
     "dimensions": "25 × 17 × 13 cm",
     "image": "/images/projects/toile-blanche/works/23072026-i1-baseball-cap.jpg",
     "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/9523-leroy-brothers-23072026-i1-baseball-cap-2026/"
@@ -161,7 +161,7 @@ export const toileBlancheWorks: TBWork[] = [
     "year": 2026,
     "series": "Artifacts of Departure",
     "log": "log-05-transactional-residuals",
-    "medium": "Bronze & Copper plaque",
+    "medium": "Bronze & brass plaque",
     "dimensions": "20 × 22 × 12 cm",
     "image": "/images/projects/toile-blanche/works/31070014-i1-headphones.jpg",
     "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/9521-leroy-brothers-31070014-i1-headphones-2026/"
@@ -171,7 +171,7 @@ export const toileBlancheWorks: TBWork[] = [
     "year": 2026,
     "series": "Artifacts of Departure",
     "log": "log-05-transactional-residuals",
-    "medium": "Bronze & Copper plaque",
+    "medium": "Bronze & brass plaque",
     "dimensions": "17 × 2 × 2 cm",
     "image": "/images/projects/toile-blanche/works/31072026-lr-ball-pen.jpg",
     "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/9522-leroy-brothers-31072026-lr-ball-pen-2026/"

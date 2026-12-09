@@ -192,7 +192,7 @@ Time-fade portraits taken at check-in and check-out. Identity degrades in propor
 In production.
 
 Artifacts of Departure (The Collection)
-Polished bronze, lost-wax cast from original abandoned objects, engraved plaque recording ID, date, location, finder and client. Edition of 3 per object. Single casts and Artifacts Tables.
+Polished bronze, lost-wax cast from original abandoned objects, engraved brass plaque recording ID, date, location, finder and client. Edition of 3 + 1 AP per object. Single casts and Artifacts Tables.
 Objects left behind by guests, sunglasses, headphones, a camera, a book, an inflatable duck, granted geological permanence.
 Produced - ongoing.
 
