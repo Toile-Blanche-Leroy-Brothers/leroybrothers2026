@@ -9,6 +9,8 @@ export interface TBLog {
   summary: string;
   works: string[];
   anchor: string;
+  /** Photo of a produced work, shown on the homepage tile */
+  image?: string;
 }
 
 export const toileBlancheLogs: TBLog[] = [
@@ -44,8 +46,10 @@ export const toileBlancheLogs: TBLog[] = [
       "Solar Erosion (Suite i3)",
       "Necropolis (Deadhead)",
       "Petrified Inventory (Day 0)",
+      "Site Yield (Specimens)",
     ],
     anchor: "log-04-maintenance-waste",
+    image: "/images/projects/toile-blanche/works/olive.jpg",
   },
   {
     number: "05",
@@ -58,6 +62,7 @@ export const toileBlancheLogs: TBLog[] = [
       "Artifacts of Departure (The Collection)",
     ],
     anchor: "log-05-transactional-residuals",
+    image: "/images/projects/toile-blanche/works/15122026-c1-deflated-duck.jpg",
   },
   {
     number: "06",
@@ -65,6 +70,7 @@ export const toileBlancheLogs: TBLog[] = [
     summary: "The fiscal year, closed and archived.",
     works: ["Suite Tone (Suite c1)", "Sediment (The Pathology)", "Couvert (The Reduction)", "Couvert (The Breakage)"],
     anchor: "log-06-closing-audit",
+    image: "/images/projects/toile-blanche/works/sediment-001.jpg",
   },
 ];
 
