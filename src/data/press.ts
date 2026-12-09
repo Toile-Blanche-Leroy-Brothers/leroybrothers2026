@@ -3,7 +3,7 @@
  * Critical texts: the full text lives in src/content/texts/<slug>.md. A text gets its own
  * page on this site only when that file has content; until then the list links to `source`.
  */
-export interface Publication { title: string; publisher: string; year: number; format: string; note: string; url?: string; urlLabel?: string }
+export interface Publication { title: string; publisher: string; year: number; format: string; note: string; links: { label: string; url: string }[] }
 export interface CriticalText { slug: string; title: string; author: string; authorRole?: string; year: number; summary: string; source?: string }
 export interface PressItem { title: string; outlet: string; date: string; type: string; summary: string; url?: string }
 export interface Video { title: string; vimeoId: string; year: number; note: string }
@@ -15,17 +15,19 @@ export const publications: Publication[] = [
     year: 2019,
     format: "Monograph, hardcover, colour reproductions",
     note: "Monograph on the first two decades of the collective.",
-    url: "https://online.fliphtml5.com/mxrbl/gnqe/",
-    urlLabel: "Read online",
+    links: [{ label: "Read online", url: "https://online.fliphtml5.com/mxrbl/gnqe/" }],
   },
   {
     title: "How To Be A Successful Contemporary Artist From A To Z",
     publisher: "Leroy Brothers / Art Labor Gallery, Shanghai",
     year: 2011,
-    format: "Artist book, 26 chapters",
-    note: "A satirical self-help guide to the art world, published as part of the installation of the same name.",
-    url: "/project/successful-artist",
-    urlLabel: "About the project",
+    format: "Book, 26 chapters, ISBN 9081718002",
+    note: "A satirical self-help guide to the art world, one chapter per letter, published with the installation of the same name. Endorsed by Wim Delvoye.",
+    links: [
+      { label: "Read on Medium", url: "https://medium.com/how-to-be-a-successful-contemporary-artist-from-a" },
+      { label: "Buy the book", url: "https://www.amazon.com/dp/9081718002" },
+      { label: "The project", url: "/project/successful-artist" },
+    ],
   },
 ];
 
