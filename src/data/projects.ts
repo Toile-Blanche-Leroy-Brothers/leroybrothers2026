@@ -371,8 +371,7 @@ We are close to reading the "Tags" and graffiti that now anonymously adorn city 
       "/images/catalogue/leroy-leroy-a-child-is-born-1999.jpg"
     ],
     thumbnail: "/images/leroy-leroy/two-red-heads.jpg",
-    category: "Painting",
-    externalLink: "https://leroybrothers.com/leroy-leroy/"
+    category: "Painting"
   },
   {
     id: "2",
@@ -403,7 +402,6 @@ We are close to reading the "Tags" and graffiti that now anonymously adorn city 
     ],
     thumbnail: "/images/projects/brand-your-lifestyle/brand-art-4.jpg",
     category: "Mixed Media",
-    externalLink: "https://leroybrothers.com/brand-your-lifestyle/",
     exploreContent: `"In 1999, we created a series of adverts as a device to promote our paintings, and these in turn became artworks. In 1999 too, we introduced the logo — a representation of our former artist name Leroy + Leroy. The logo became our signature, and along with the first adverts, it opened the way for a project called Brand Art."
 
 The standard commercial sequence runs: product is manufactured, advertisement is produced to sell it. Brand Art inverted this. The sunglasses, fragrances, and jewelry were designed and produced solely to exist within the advertisement. The image was the raison d'être. The objects were props inside their own promotion.
@@ -446,8 +444,7 @@ Paintings and video. 2004–2008.`,
     ],
     thumbnail: "/images/catalogue/myspace-jamie.jpg",
     category: "Painting",
-    featured: true,
-    externalLink: "https://leroybrothers.com/myspace-portraits/"
+    featured: true
   },
   {
     id: "4",
@@ -481,8 +478,7 @@ Gallery, production studio, trend operation. Ghent, 2004–2006.`,
       "/images/catalogue/artmann-7.jpg"
     ],
     thumbnail: "/images/catalogue/artmann-11.jpg",
-    category: "Conceptual Art / Installation",
-    externalLink: "https://leroybrothers.com/artmann/"
+    category: "Conceptual Art / Installation"
   },
   {
     id: "5",
@@ -517,8 +513,7 @@ Ink on paper. Dafen Village, Shenzhen, China. 2008.`,
       "/images/projects/dafen-docu/exhibition-2.jpg"
     ],
     thumbnail: "/images/projects/dafen-docu/dafen-9.jpg",
-    category: "Documentary / Painting",
-    externalLink: "https://leroybrothers.com/dafen/"
+    category: "Documentary / Painting"
   },
   {
     id: "6",
@@ -584,8 +579,7 @@ Shortlisted, New Technological Art Award, Liedts-Meesen Foundation, Ghent, 2008.
     ],
     thumbnail: "/images/axel-king/ak-painting-1.jpg",
     category: "Conceptual Art",
-    featured: true,
-    externalLink: "https://leroybrothers.com/axel-king/"
+    featured: true
   },
   {
     id: "7",
@@ -634,8 +628,7 @@ All this stands on the important pillars of collective intelligence (as it is of
       "/images/catalogue/bdr-tist-symbiotic-cloud-intelligence-2012.jpg"
     ],
     thumbnail: "/images/projects/bd-rtst/bd-rtst-main.jpg",
-    category: "Social Media Art",
-    externalLink: "https://leroybrothers.com/bd-rtst/"
+    category: "Social Media Art"
   },
   {
     id: "8",
@@ -668,8 +661,7 @@ Marble, heat sinks, computer chips, circuit drawings. Produced 2010. Exhibited A
       "/images/projects/symbiotic-cloud/symbiotic-8.png"
     ],
     thumbnail: "/images/projects/symbiotic-cloud/symbiotic-brain-thumb.jpg",
-    category: "Installation / Technology",
-    externalLink: "https://leroybrothers.com/symbiotic-cloud/"
+    category: "Installation / Technology"
   },
   {
     id: "9",
@@ -696,8 +688,7 @@ Bronze. Shanghai World Expo, Jing An Sculpture Park, 2010.`,
       "/images/projects/lernaean-strouthion/strouthion-8.jpg"
     ],
     thumbnail: "/images/projects/lernaean-strouthion/strouthion-7.jpg",
-    category: "Sculpture",
-    externalLink: "https://leroybrothers.com/lernaean-strouthion/"
+    category: "Sculpture"
   },
   {
     id: "10",
@@ -727,8 +718,7 @@ Mixed media installation. 2012.`,
       "/images/projects/celebrity-culture/celebrity-9.jpg"
     ],
     thumbnail: "/images/projects/celebrity-culture/celebrity-3.jpg",
-    category: "Mixed Media / Installation",
-    externalLink: "https://leroybrothers.com/celebrity-culture/"
+    category: "Mixed Media / Installation"
   },
   {
     id: "11",
@@ -772,8 +762,7 @@ Marble pedestal. Ongoing since 2013.`,
     thumbnail: "/images/projects/the-kiss/kiss-main.jpg",
     thumbnailPosition: "bottom",
     category: "Photography / Social Sculpture",
-    featured: true,
-    externalLink: "https://leroybrothers.com/the-kiss/"
+    featured: true
   },
   {
     id: "12",
@@ -802,8 +791,7 @@ Wim Delvoye, upon reading the publication, stated that he wished such a guide ha
       "/images/projects/successful-artist/successful-8.jpg"
     ],
     thumbnail: "/images/projects/successful-artist/successful-1.jpg",
-    category: "Installation / Publication",
-    externalLink: "https://leroybrothers.com/successful-artist/"
+    category: "Installation / Publication"
   },
   {
     id: "13",
@@ -829,8 +817,7 @@ Three sculptures. 2012.`,
       "/images/projects/art-money/art-money-5.jpg"
     ],
     thumbnail: "/images/projects/art-money/art-money-5.jpg",
-    category: "Sculpture / Installation",
-    externalLink: "https://leroybrothers.com/art-money/"
+    category: "Sculpture / Installation"
   },
   {
     id: "14",
@@ -947,7 +934,6 @@ First exhibited 2013. Active through 2019. Six cities.`,
     ],
     thumbnail: "/images/projects/gif-it-to-me/gif-1.gif",
     category: "Digital Art / Generative",
-    externalLink: "https://leroybrothers.com/gif-it-to-me/",
     exploreContent: `Witness Your World ran from 2012 to 2019. When the platform closed its exhibition cycle, the data stream it had generated — thousands of user-submitted images, texts, and emotional fragments — remained as operational residue.
 
 GIF it to me is what was built from that residue. An algorithm processes the archived Witness Your World data and generates GIFs continuously and automatically. No editorial decision is made. The machine determines output. The work runs without intervention.
@@ -1027,8 +1013,7 @@ Ongoing. 2023–present.`,
       "/images/nfts/vandalize-system-cycle.gif"
     ],
     thumbnail: "/images/nfts/art-addict.gif",
-    category: "NFT / Digital Art",
-    externalLink: "https://leroybrothers.com/nfts/"
+    category: "NFT / Digital Art"
   }
 ];
 
