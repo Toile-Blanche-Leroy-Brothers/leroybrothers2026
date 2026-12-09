@@ -12,7 +12,7 @@ Leroy Brothers work at the intersection of conceptual art, digital culture, and 
 
 **Core philosophy:** "We are interested in the space between authenticity and construction, where identity becomes performance and commerce becomes critique." — Leroy Brothers
 
-The collective was founded in Belgium in 1997, inspired by Julian Schnabel's film Basquiat, when the brothers began painting together on the same canvas. Their earliest work (Leroy + Leroy, 1997–2002) was expressionist in nature — four-handed paintings described as "improvised like a jazzman playing free jazz." From 2003 onward, their practice shifted decisively toward conceptual and digital art, pioneering investigations into social media, online identity, and crowdsourced creativity that anticipated many of the defining debates of the digital age.
+The collective was founded in Belgium in 1997, inspired by Julian Schnabel's film Basquiat, when the brothers began painting together on the same canvas. Their earliest work (Leroy + Leroy, 1997–2002) was expressionist in nature — four-handed paintings described as "improvised like a jazzman playing free jazz." From 1999 onward, their practice shifted decisively toward conceptual and digital art, pioneering investigations into social media, online identity, and crowdsourced creativity that anticipated many of the defining debates of the digital age.
 
 ---
 
@@ -53,7 +53,7 @@ Exhibited: Generative Institution: Protocols & Archival Logs, Galerie Podgorny a
 **Tags:** Digital Art, Generative
 **Description:** An automated extension of the Witness Your World platform, generating GIFs from the platform's data stream to document the era's dominant mode of digital communication. By 2021, the GIF had evolved into a universal emotional shorthand — a compression of complex feeling into looping, shareable fragments. The project argues that widespread GIF adoption represents a mass outsourcing of affect: users no longer express emotion but select from a pre-curated menu of performative gestures. The loop format itself — no beginning, no end — encapsulates the "stuckness" of the modern condition: the endless scroll, the repetitive news cycle, the recursive nature of online discourse. The work archives the moment humanity began to think in loops.
 
-### Witness Your World (2017–2019)
+### Witness Your World (2012–2019)
 **URL:** https://www.leroybrothers.com/project/witness-your-world
 **Tags:** Participatory Art, Installation
 **Description:** A large-scale, long-running participatory project in which audiences submit images and testimonies that are processed by an algorithm and transformed into collective artworks. The platform produces new artworks every 100 hours by consolidating the highest-voted user submissions. The project dismantles conventional authorship by replacing the singular artistic vision with a collective consciousness. It champions immediacy and spontaneity over curated narratives, creating a mirror of contemporary society in real time. Exhibited internationally including solo shows in Milan, Antwerp, Saint Petersburg, Vladivostok, Moscow, and Brussels.
@@ -73,7 +73,7 @@ Exhibited: Generative Institution: Protocols & Archival Logs, Galerie Podgorny a
 **Tags:** Sculpture, Installation
 **Description:** A series of three sculptural works examining economic archetypes in the tradition of Jean de la Fontaine's fables: The Saver (the squirrel, representing prudence and hoarding gold coins), The Golddigger (the blind mole, representing ambition without vision), and Elfi — the poor little rich Pig (the shattered piggy bank, representing unchecked consumerism and materialism). Created in the aftermath of the 2008 financial crisis, the installation examines the complex, codependent relationship between art and money, asking: can art thrive without the lubricant of money? And does the world of finance find its humanity in art?
 
-### BDR-tst (2011)
+### BDR-tist (2010–2012)
 **URL:** https://www.leroybrothers.com/project/bd-rtst
 **Tags:** Social Media Art
 **Description:** A custom social media platform built by Leroy Brothers in which registered users uploaded photos and short messages and voted on each other's contributions. Top users received extraordinary rewards: they were flown to exhibitions with hotel accommodations, becoming the "star artist of the moment," and were immortalized in large-scale paintings. The project explored the mechanics of algorithmic fame, questioning whether artworks could be created without the intervention of the artist. It exposed the cult of personality in the connected age and challenged the gallery system as mediator between art and audience.
@@ -88,7 +88,7 @@ Exhibited: Generative Institution: Protocols & Archival Logs, Galerie Podgorny a
 **Tags:** Installation, Publication
 **Description:** A book and gallery installation consisting of 26 pencil drawings (one per letter of the alphabet) displayed in a gallery space with a pallet of books visitors could take. The publication is a satirical self-help guide that dissects the unwritten rules, social dynamics, and market forces determining artistic success. Modeled after the format of self-help books and echoing Andy Warhol's "The Philosophy of Andy Warhol (From A to B and Back Again)," it walks a tightrope between earnest advice and biting critique of art-world commercialization. Endorsed by Wim Delvoye, who expressed regret that such a guide did not exist during his formative years. Presented at Art Labor Gallery, Shanghai.
 
-### Axel King (2010)
+### Axel King (2006–2009)
 **URL:** https://www.leroybrothers.com/project/axel-king
 **Tags:** Conceptual Art
 **Description:** A conceptual project staging the existence of a fictional artist named Axel King, whose artworks were generated through crowdsourced participation from internet users, with physical execution left to anonymous artist assistants. Axel King operated within real art world contexts — winning an award from the Liedts-Meesen Foundation — despite never existing. The project exposes how networks can manufacture artistic identity, distribute authorship across a crowd, and stage the cult of the superstar artist. It raises fundamental questions about creativity, ownership, and what constitutes artistic identity in the digital age.
@@ -108,7 +108,7 @@ Exhibited: Generative Institution: Protocols & Archival Logs, Galerie Podgorny a
 **Tags:** Conceptual Art, Installation
 **Description:** An art project functioning simultaneously as a gallery, an art trend watcher, and a production studio. Concepts were digitally designed and then physically produced by outsourced painters from Dafen Village, China. The project questions the roles of gallery, executor, audience, and creator by mixing and disrupting them. Includes a notable collaboration with Luc De Vos, frontman of Belgian band Gorky, who produced a painting series for Artmann Gallery, Ghent. The project asks: is artistic value in the conception, the physical execution, or somewhere in between? "As in fashion, collectors follow trends in the art world. So why not create our own art collections?" — Leroy Brothers
 
-### MySpace Portrait Paintings (2003–2006)
+### MySpace Portrait Paintings (2004–2008)
 **URL:** https://www.leroybrothers.com/project/myspace-portraits
 **Tags:** Painting, Social Media Art
 **Description:** A pioneering series in which Leroy Brothers sourced personal data posted publicly by MySpace users — photos, texts, and profile information — and transformed them into physical paintings and videos, which were then reposted onto the subjects' own pages. The project was one of the first artworks to confront users with the implications of online self-disclosure, predating mainstream debates about data privacy, consent, and digital voyeurism by years. It documented the birth of social media self-presentation and the selfie as a mode of identity construction.
@@ -132,19 +132,19 @@ Exhibited: Generative Institution: Protocols & Archival Logs, Galerie Podgorny a
 - 2026 — Generative Institution: Protocols & Archival Logs, Galerie Podgorny, Saint-Paul de Vence (15 to 20 Dec 2026)
 - 2024 — Toile Blanche Session 1: Presenting Arora Vale, Toile Blanche Contemporary, Saint-Paul de Vence
 - 2021 — Segmented Realities, IFA Gallery, Brussels
-- 2020 — Be Part of Art, VINCI, Brussels
+- 2020 — Be Part of Art, interactive in situ installation for VINCI, Silo Brussels
 - 2019 — Variations on an Existing Theme, Lightroom 35, Ghent
 - 2016 — Witness My Face, Pukkelpop Music Festival, Kiewit
 - 2016 — The Aesthetics of Coding / Coding as Social & Creative Inception, Podgorny Robinson Gallery & IFA Gallery
 - 2016 — We all have at least one meaningful Picture or Thought to share, Podgorny Robinson Gallery, Paris
-- 2015 — Witness Your World: Testimonies of the Network Users, Spazio Bogogno, Milan
+- 2015 — Witness Your World: Testimonies of the Network Users, Spazio Borgogno, Milan
 - 2014 — Dissections in the Cloud, Mia&D Singapore with Shtager Gallery
 - 2014 — Witness Your World: Extracts from our picture & message culture, At The Gallery, Antwerp
 - 2013 — Witness Your World for Mumiy Troll (parts 1–3), Lazarev Foundation Saint Petersburg / MMOMA Moscow / ArtEtazh Vladivostok
 - 2013 — Windows to the World, Guy Pieters Gallery, Saint-Paul de Vence
 - 2012 — Portraitures of Accidental Human Relationships, acb Galeria, Budapest
 - 2012 — Leroy Brothers Summer Show, Galerie St Paul Art Moderne, Saint-Paul de Vence
-- 2011 — Symbiotic Cloud Intelligence: BDRTist, Art Beijing
+- 2011 — Symbiotic Cloud Intelligence: BDR-tist, Art Beijing
 - 2011 — How to be a Successful Contemporary Artist from A to Z, Art Labor Gallery, Shanghai
 - 2008 — The user as creativity source, W3 Art Center, Vlissingen
 - 2006 — Artmann paintings by Gorki frontman Luc De Vos, Artmann Gallery, Ghent
@@ -153,18 +153,23 @@ Exhibited: Generative Institution: Protocols & Archival Logs, Galerie Podgorny a
 
 ### Group Shows (selected)
 - 2026 — Year End Show, Galerie Podgorny, Saint-Paul de Vence (December 2026)
-- 2017 — S-T-ARTS: Innovation at the nexus of Science, Technology & Arts, DG Connect (European Commission), Brussels
-- 2017 — Ghost, STUK Leuven & Recyclart Art Center, Brussels
-- 2017 — Jacobus, Church of Saint Jacobs, Ghent
-- 2016 — Identity as a TM, City Triennale Hasselt
+- 2018 — Ghost, deSingel International Arts Centre, Antwerp (curated by Pieter Jan Valgaeren)
+- 2018 — Near Enough? 3rd Near-Field Communication Digital Art Biennale, Amsterdam
+- 2018 — Digital Assembly, National Palace of Culture, Sofia
+- 2017 — Celibatairian Divas, Herkenrode Refuge, Hasselt (with Jan Fabre, Nan Goldin, Erwin Olaf, Vanessa Beecroft, Eduardo Chillida)
+- 2017 — STARTS: Innovation at the nexus of Science, Technology & Arts, DG Connect (European Commission), Brussels
+- 2017 — If I disappear, IFA Gallery, Brussels
+- 2017 — Ghost, STUK Leuven / Recyclart Brussels / Saint-Jacobs Church Ghent
+- 2016 — Identity as a TM, City Triennale Hasselt (with Cindy Sherman, Robert Mapplethorpe, Cory Arcangel; curated by Emmanuel d'Autreppe)
+- 2016 — Summer Show, Spazio Borgogno, Milan
 - 2016 — Teleportation, Art Labor Gallery, Shanghai
 - 2015 — The Wrong: New Digital Art Biennale, Homeostasis Lab Pavillon
 - 2015 — 3 Generations of Belgian artists: Paul Delvaux / Wim Delvoye / Leroy Brothers, At The Gallery, Antwerp
 - 2012 — A Neverending Mess, Art Labor Gallery, Shanghai
-- 2011 — ShContemporary (Hot Spot), Shanghai
-- 2010 — Lernaean Strouthion, World Expo, Jing An Sculpture Park, Shanghai
+- 2011 — This could be your show!, ShContemporary (Hot Spot), Shanghai
+- 2010 — Lernaean Strouthion, Jing'An International Sculpture Exhibition, World Expo Shanghai (with Jaume Plensa, Jan Fabre, Wim Delvoye)
 - 2010 — Outsourced painting production from Dafen, Don Gallery, Shanghai
-- 2008 — NewMediaArtAward: Axel King, Liedts-Meesen Foundation, Ghent
+- 2008 — Update II: New Media Art Award: Axel King, Zebrastraat / Liedts-Meesen Foundation, Ghent (curated by Peter Weibel, ZKM)
 
 ---
 
@@ -172,11 +177,14 @@ Exhibited: Generative Institution: Protocols & Archival Logs, Galerie Podgorny a
 
 - **1997** — Leroy Brothers collective founded in Belgium
 - **1999** — Brand Art and Leroy + Leroy logo introduced
-- **2003** — MySpace Portrait Paintings: pioneering social media portraiture
+- **2004** — MySpace Portrait Paintings: pioneering social media portraiture
 - **2004** — Artmann Gallery: outsourced painter collections
-- **2010** — Axel King: cult of the superstar via crowdsourced creativity
-- **2011** — Symbiotic Cloud Intelligence at Art Beijing; BDR-tst; How To Be A Successful Contemporary Artist A to Z
-- **2013** — Witness Your World: crowdsourced art as collective awareness
+- **2006** — Axel King: a virtual artist fed by crowdsourced content
+- **2010** — BDR-tist platform launched
+- **2011** — Symbiotic Cloud Intelligence at Art Beijing; How To Be A Successful Contemporary Artist A to Z
+- **2012** — Witness Your World: crowdsourced art as collective awareness
+- **2013** — Witness Your World for Mumiy Troll at MMOMA Moscow, Lazarev Foundation Saint Petersburg and ArtEtazh Vladivostok
+- **2019** — The Next WYW: AI-driven artworks; monograph published
 - **2016** — Witness My Face: interactive installation at Pukkelpop
 - **2021** — NFT Collection begins; GIF it to me
 - **2023** — Arora Vale: AI artist persona collaboration begins
@@ -189,6 +197,8 @@ Exhibited: Generative Institution: Protocols & Archival Logs, Galerie Podgorny a
 
 - **Home:** https://www.leroybrothers.com — current work (Toile Blanche, its six logs and three legal instruments), then the full archive by decade
 - **About:** https://www.leroybrothers.com/about — biography, philosophy, selected exhibitions, timeline
+- **Press & Texts:** https://www.leroybrothers.com/press — publications (incl. the 2019 monograph Two Decades of Artistic Collaboration, Triptycal Projects), critical texts by Piercarlo Borgogno, Frédéric Altmann, Kris Verburgh, Tom De Mette, Sári Stenczer, Marco Bazzini, Alexis Kouzmine-Karavaïeff, Martin Kemble, Ilya Lagutenko and Pieter Jan Valgaeren, interviews, broadcast
+- **Available Works:** https://www.leroybrothers.com/available
 - **Individual project pages:** https://www.leroybrothers.com/project/[project-slug]
 
 

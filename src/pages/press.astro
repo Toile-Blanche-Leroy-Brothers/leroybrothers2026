@@ -1,0 +1,118 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import { publications, criticalTexts, press, videos } from "@/data/press";
+
+const files = import.meta.glob("/src/content/texts/*.md", { query: "?raw", import: "default", eager: true }) as Record<string, string>;
+const hosted = (slug: string) => Boolean((files[`/src/content/texts/${slug}.md`] || "").replace(/^---\s*\n(?:---\s*\n)?/, "").trim());
+const label = "font-mono text-xs uppercase tracking-[0.3em] text-muted-foreground";
+---
+
+<Layout
+  title="Press & Texts | Leroy Brothers"
+  description="Publications, critical texts, interviews and video on Leroy Brothers, plus a press kit with portfolio and biography."
+>
+  <section class="px-6 md:px-12 pt-32 pb-16 md:pt-40 md:pb-24">
+    <div class="max-w-content mx-auto">
+      <span class={`${label} block mb-4`}>The Practice</span>
+      <h1 class="font-display text-5xl md:text-7xl font-bold tracking-tight mb-6">Press &amp; Texts</h1>
+      <p class="text-lg md:text-xl text-muted-foreground max-w-2xl leading-relaxed">Publications, critical texts, interviews and broadcasts. For press enquiries and high-resolution images, write to <a href="mailto:hello@leroybrothers.com" class="underline">hello@leroybrothers.com</a>.</p>
+    </div>
+  </section>
+
+  <section class="px-6 md:px-12 pb-20">
+    <div class="max-w-content mx-auto">
+      <h2 class={`${label} border-t border-foreground pt-6 mb-10`}>Publications</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+        {publications.map((p) => (
+          <div>
+            <p class="font-mono text-xs text-muted-foreground mb-2">{p.year}</p>
+            <h3 class="font-display text-2xl font-semibold tracking-tight mb-2">{p.title}</h3>
+            <p class="text-sm text-muted-foreground mb-3">{p.publisher} · {p.format}</p>
+            <p class="text-base mb-4">{p.note}</p>
+            <div class="flex flex-wrap gap-x-6 gap-y-2">
+              {p.links.map((l) => (
+                <a href={l.url} target={l.url.startsWith("http") ? "_blank" : undefined} rel="noopener noreferrer" class="font-mono text-xs uppercase tracking-[0.2em] underline">{l.label}{l.url.startsWith("http") ? " ↗" : ""}</a>
+              ))}
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="px-6 md:px-12 pb-20">
+    <div class="max-w-content mx-auto">
+      <h2 class={`${label} border-t border-foreground pt-6 mb-10`}>Critical Texts</h2>
+      <div class="divide-y divide-border">
+        {criticalTexts.map((t) => {
+          const href = hosted(t.slug) ? `/texts/${t.slug}` : t.source;
+          const inner = (
+            <>
+              <span class="md:col-span-2 font-mono text-xs text-muted-foreground">{t.year}</span>
+              <span class="md:col-span-7">
+                <span class="block font-display text-xl font-semibold tracking-tight group-hover:text-muted-foreground transition-colors">{t.title}{href && !hosted(t.slug) ? " ↗" : ""}</span>
+                <span class="block text-sm text-muted-foreground mt-2">{t.summary}</span>
+                {t.publishedIn && <span class="block font-mono text-xs text-muted-foreground mt-2">{t.publishedIn}</span>}
+              </span>
+              <span class="md:col-span-3 text-sm md:text-right">{t.author}{t.authorRole && <span class="block text-muted-foreground">{t.authorRole}</span>}</span>
+            </>
+          );
+          return href ? (
+            <a href={href} target={hosted(t.slug) ? undefined : "_blank"} rel="noopener noreferrer" class="group grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-8 py-8">{inner}</a>
+          ) : (
+            <div class="group grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-8 py-8">{inner}</div>
+          );
+        })}
+
+      </div>
+    </div>
+  </section>
+
+  <section class="px-6 md:px-12 pb-20">
+    <div class="max-w-content mx-auto">
+      <h2 class={`${label} border-t border-foreground pt-6 mb-10`}>Press &amp; Interviews</h2>
+      <div class="divide-y divide-border">
+        {press.map((p) => (
+          <a href={p.url} target="_blank" rel="noopener noreferrer" class="group grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-8 py-8">
+            <span class="md:col-span-2 font-mono text-xs text-muted-foreground">{p.date}</span>
+            <span class="md:col-span-7">
+              <span class="block font-display text-xl font-semibold tracking-tight group-hover:text-muted-foreground transition-colors">{p.title} ↗</span>
+              <span class="block text-sm text-muted-foreground mt-2">{p.summary}</span>
+            </span>
+            <span class="md:col-span-3 text-sm md:text-right">{p.outlet}<span class="block text-muted-foreground">{p.type}</span></span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="px-6 md:px-12 pb-20">
+    <div class="max-w-content mx-auto">
+      <h2 class={`${label} border-t border-foreground pt-6 mb-10`}>Broadcast &amp; Video</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+        {videos.map((v) => (
+          <figure>
+            <div class="aspect-video bg-muted">
+              <iframe src={v.youtubeId ? `https://www.youtube-nocookie.com/embed/${v.youtubeId}` : `https://player.vimeo.com/video/${v.vimeoId}?dnt=1&title=0&byline=0&portrait=0`} title={v.title} loading="lazy" class="w-full h-full" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
+            </div>
+            <figcaption class="mt-3">
+              <span class="block text-sm font-medium">{v.title}</span>
+              <span class="block text-xs text-muted-foreground">{v.year ? `${v.year} · ` : ""}{v.note}</span>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="px-6 md:px-12 pb-32">
+    <div class="max-w-content mx-auto">
+      <h2 class={`${label} border-t border-foreground pt-6 mb-10`}>Press Kit</h2>
+      <div class="flex flex-col sm:flex-row gap-4">
+        <a href="/downloads/leroy-brothers-toile-blanche-portfolio.pdf" download class="btn-museum inline-flex justify-center"><span>Portfolio (PDF)</span></a>
+        <a href="/about" class="btn-museum inline-flex justify-center"><span>Biography &amp; Exhibitions</span></a>
+        <a href="mailto:hello@leroybrothers.com?subject=Press%20images" class="btn-museum inline-flex justify-center"><span>Request HD images</span></a>
+      </div>
+    </div>
+  </section>
+</Layout>

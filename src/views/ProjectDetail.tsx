@@ -354,6 +354,40 @@ const ProjectDetail = ({ slug: slugProp }: ProjectDetailProps) => {
         </motion.section>
       )}
 
+      {/* Video */}
+      {project.videos && project.videos.length > 0 && (
+        <section className="px-6 md:px-12 py-16 md:py-24 border-t border-border">
+          <div className="max-w-content mx-auto">
+            <div className="flex items-baseline justify-between mb-12">
+              <h2 className="font-display text-2xl md:text-3xl font-semibold">Video</h2>
+              <span className="font-mono text-xs text-muted-foreground uppercase tracking-[0.2em]">
+                {project.videos.length} {project.videos.length === 1 ? "Film" : "Films"}
+              </span>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+              {project.videos.map((v) => (
+                <figure key={v.youtubeId}>
+                  <div className="aspect-video bg-muted">
+                    <iframe
+                      src={`https://www.youtube-nocookie.com/embed/${v.youtubeId}`}
+                      title={`${project.title}: ${v.title}`}
+                      loading="lazy"
+                      className="w-full h-full"
+                      allow="fullscreen; picture-in-picture"
+                      allowFullScreen
+                    />
+                  </div>
+                  <figcaption className="mt-3">
+                    <span className="block text-sm font-medium">{v.title}</span>
+                    {v.note && <span className="block text-xs text-muted-foreground">{v.note}</span>}
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
       {/* Lightbox */}
       <ImageLightbox
         images={project.images}
