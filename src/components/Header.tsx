@@ -41,7 +41,7 @@ const Header = ({ currentPath = "/" }: HeaderProps) => {
 
   const navLinks = [
     { href: "/", label: "The Archive", description: "All Projects" },
-    { href: "/exhibitions", label: "The Ledger", description: "Exhibitions & NFTs" },
+    { href: "/exhibitions", label: "Exhibitions", description: "Installation views since 1997" },
     { href: "/available", label: "Available Works", description: "Through Toile Blanche Contemporary" },
     { href: "/about", label: "The Practice", description: "" },
     { href: "/press", label: "Press & Texts", description: "Publications, essays, interviews" },

@@ -160,7 +160,7 @@ const Footer = () => {
                 href="/exhibitions" 
                 className="text-sm text-background/70 hover:text-background transition-colors"
               >
-                The Ledger
+                Exhibitions
               </a>
               <a 
                 href="/about" 

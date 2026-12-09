@@ -1,7 +1,7 @@
 ---
 import Layout from "@/layouts/Layout.astro";
 import ExhibitionGallery from "@/views/ExhibitionGallery";
-import { exhibitions } from "@/data/exhibitions";
+import { exhibitionsWithPhotos as exhibitions } from "@/data/exhibitions";
 
 export function getStaticPaths() {
   return exhibitions.map((exhibition) => ({
@@ -15,7 +15,7 @@ const { exhibition } = Astro.props;
 
 <Layout
   title={`${exhibition.title} | Leroy Brothers`}
-  description={exhibition.location ? `${exhibition.title} — ${exhibition.location}` : exhibition.title}
+  description={`${exhibition.title}, ${exhibition.venue}, ${exhibition.year}. Installation views.`}
   ogImage={exhibition.coverImage}
 >
   <ExhibitionGallery slug={exhibition.slug} client:load />
