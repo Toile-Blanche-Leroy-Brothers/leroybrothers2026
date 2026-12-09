@@ -3,6 +3,7 @@ import { motion } from "framer-motion";
 import ImageLightbox from "@/components/ImageLightbox";
 import { getProjectBySlug } from "@/data/projects";
 import { worksForLog } from "@/data/toileBlancheWorks";
+import { artworkCategories } from "@/data/artworks";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
 
 /** Section headings inside projectPageContent, e.g. "LOG 01 - ENTRANCE" or "LEGAL INSTRUMENTS". */
@@ -40,6 +41,7 @@ const ProjectDetail = ({ slug: slugProp }: ProjectDetailProps) => {
   const slug = slugProp ?? "";
   const project = slug ? getProjectBySlug(slug) : undefined;
   
+  const [seriesLightbox, setSeriesLightbox] = useState<{ images: string[]; index: number } | null>(null);
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const [lightboxIndex, setLightboxIndex] = useState(0);
 
@@ -352,6 +354,51 @@ const ProjectDetail = ({ slug: slugProp }: ProjectDetailProps) => {
             </div>
           </div>
         </motion.section>
+      )}
+
+      {/* Series (Witness Your World outputs, formerly /artworks) */}
+      {project.slug === "witness-your-world" && (
+        <section id="series" className="px-6 md:px-12 py-16 md:py-24 border-t border-border scroll-mt-32">
+          <div className="max-w-content mx-auto">
+            <div className="flex items-baseline justify-between mb-12">
+              <h2 className="font-display text-2xl md:text-3xl font-semibold">Series</h2>
+              <span className="font-mono text-xs text-muted-foreground uppercase tracking-[0.2em]">
+                {artworkCategories.length} series from the platform
+              </span>
+            </div>
+            <div className="space-y-16">
+              {artworkCategories.map((c) => {
+                const all = [...c.artworks, ...c.exhibitionViews];
+                return (
+                  <div key={c.id} id={`series-${c.id}`} className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12">
+                    <div className="lg:col-span-4">
+                      <h3 className="font-display text-xl font-semibold mb-1">{c.title}</h3>
+                      {c.years && <p className="font-mono text-xs text-muted-foreground mb-3">{c.years}</p>}
+                      <p className="text-sm text-foreground/80 leading-relaxed mb-2">{c.description}</p>
+                      {c.medium && <p className="text-sm text-muted-foreground">{c.medium}</p>}
+                    </div>
+                    <div className="lg:col-span-8 grid grid-cols-3 md:grid-cols-4 gap-1">
+                      {all.slice(0, 8).map((img, i) => (
+                        <button key={img} type="button" onClick={() => setSeriesLightbox({ images: all, index: i })} className="aspect-square overflow-hidden bg-muted">
+                          <img src={img} alt={`Leroy Brothers, ${c.title}${c.years ? `, ${c.years}` : ""}`} loading="lazy" decoding="async" className="w-full h-full object-cover transition-transform duration-500 hover:scale-105" />
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+          <ImageLightbox
+            images={seriesLightbox?.images ?? []}
+            currentIndex={seriesLightbox?.index ?? 0}
+            isOpen={seriesLightbox !== null}
+            onClose={() => setSeriesLightbox(null)}
+            onNext={() => setSeriesLightbox((s) => s && { ...s, index: (s.index + 1) % s.images.length })}
+            onPrev={() => setSeriesLightbox((s) => s && { ...s, index: (s.index - 1 + s.images.length) % s.images.length })}
+            title={project.title}
+          />
+        </section>
       )}
 
       {/* Video */}

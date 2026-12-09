@@ -148,6 +148,30 @@ export const criticalTexts: CriticalText[] = [
 
 export const press: PressItem[] = [
   {
+    title: "Toile Blanche Is Reimagining the Riviera Hotel as a Living Contemporary Art Space",
+    outlet: "Hinton Magazine",
+    date: "2026",
+    type: "Feature",
+    summary: "The Belgian artist trio behind Toile Blanche and the hotel as an immersive artistic environment.",
+    url: "https://www.hintonmagazine.com/post/toile-blanche-is-reimagining-the-riviera-hotel-as-a-living-contemporary-art-space",
+  },
+  {
+    title: "Toile Blanche",
+    outlet: "The London Standard",
+    date: "11 October 2025",
+    type: "Feature",
+    summary: "Three siblings who are both artists and hoteliers.",
+    url: "https://www.toileblanche.com/assets/press/2025-10-11_TheLondonStandard_UK_Online.pdf",
+  },
+  {
+    title: "Best hotels in the South of France",
+    outlet: "Mr & Mrs Smith",
+    date: "2025",
+    type: "Guide",
+    summary: "Toile Blanche and the Leroy brothers, artists and hoteliers in equal measure.",
+    url: "https://mrandmrssmith.com/editorial/travel-guides/best-hotels-south-of-france",
+  },
+  {
     title: "Toile Blanche",
     outlet: "Time Out Paris",
     date: "16 June 2025",

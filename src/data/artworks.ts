@@ -2,6 +2,9 @@ export interface ArtworkCategory {
   id: string;
   title: string;
   description: string;
+  /** Years and medium, from the 2019 monograph where known */
+  years?: string;
+  medium?: string;
   artworks: string[];
   exhibitionViews: string[];
 }
@@ -10,7 +13,9 @@ export const artworkCategories: ArtworkCategory[] = [
   {
     id: "compositions",
     title: "Compositions",
-    description: "Mixed media compositions exploring digital culture and contemporary society.",
+    description: "Nine-panel grids built from the highest-voted user images and messages, shown at acb Galeria (Budapest), ArtEtazh (Vladivostok) and MMOMA (Moscow).",
+    years: "2012–2013",
+    medium: "Lambda prints on aluminium in acrylic boxes, up to 180 × 180 cm",
     artworks: [
       "/images/artworks/compositions/composition-1.png",
       "/images/artworks/compositions/composition-2.png",
@@ -37,7 +42,8 @@ export const artworkCategories: ArtworkCategory[] = [
   {
     id: "dissections",
     title: "Dissections",
-    description: "Analytical deconstructions of imagery and visual language.",
+    description: "Shown in Dissections in the Cloud, Mia&D Singapore with Shtager Gallery, 2014.",
+    years: "2014",
     artworks: [
       "/images/artworks/dissections/dissection-1.jpg",
       "/images/artworks/dissections/dissection-2.jpg",
@@ -59,7 +65,8 @@ export const artworkCategories: ArtworkCategory[] = [
   {
     id: "msg-paintings",
     title: "MSG Paintings",
-    description: "Paintings inspired by digital messaging culture and online communication.",
+    description: "Single user messages set as text panels, shown as Msg's at Spazio Borgogno, Milan, 2015.",
+    years: "2015",
     artworks: [
       "/images/artworks/msg-paintings/msg-1.jpg",
       "/images/artworks/msg-paintings/msg-2.jpg",
@@ -79,7 +86,9 @@ export const artworkCategories: ArtworkCategory[] = [
   {
     id: "user-portraits",
     title: "User Portraits",
-    description: "Portrait studies of digital identities and online personas.",
+    description: "Portraits of the platform's top users, with their own words.",
+    years: "2015",
+    medium: "Chinese ink on canvas, 200 × 250 cm",
     artworks: [
       "/images/artworks/user-portraits/portrait-1.jpg",
       "/images/artworks/user-portraits/portrait-2.jpg",
@@ -94,7 +103,9 @@ export const artworkCategories: ArtworkCategory[] = [
   {
     id: "transfer-paintings",
     title: "Transfer Paintings",
-    description: "Works exploring the transfer of imagery between media and contexts.",
+    description: "User images transferred by hand onto canvas, as in Transfer #422.",
+    years: "2015",
+    medium: "Transfer of print and acrylic on canvas, up to 150 × 200 cm",
     artworks: [
       "/images/artworks/transfer-paintings/transfer-1.jpg",
       "/images/artworks/transfer-paintings/transfer-2.jpg",
@@ -116,7 +127,9 @@ export const artworkCategories: ArtworkCategory[] = [
   {
     id: "decompositions",
     title: "Decompositions",
-    description: "Explorations of decay, entropy, and the breakdown of digital imagery.",
+    description: "User images broken down by Voronoi decomposition until only the words from the image recognition remain. Shown at IFA Gallery, Brussels, 2016.",
+    years: "2016",
+    medium: "Pigment print on fine art canvas, up to 120 × 180 cm",
     artworks: [
       "/images/artworks/decompositions/decomposition-1.jpg",
       "/images/artworks/decompositions/decomposition-2.jpg",
@@ -132,7 +145,9 @@ export const artworkCategories: ArtworkCategory[] = [
   {
     id: "segmentations",
     title: "Segmentations",
-    description: "Fragmented realities exploring the boundaries between digital and physical perception.",
+    description: "Shown in Segmented Realities, IFA Gallery, Brussels, 2021.",
+    years: "2021",
+    medium: "Inkjet print on Dibond with epoxy, issued with an NFT",
     artworks: [
       "/images/artworks/segmentations/segmentation-1.jpg",
       "/images/artworks/segmentations/segmentation-2.jpg",
@@ -148,7 +163,7 @@ export const artworkCategories: ArtworkCategory[] = [
   {
     id: "overlays",
     title: "Overlays",
-    description: "Layered visual narratives blending multiple realities, texts, and found imagery into cohesive compositions.",
+    description: "Layered compositions of several users' images and texts.",
     artworks: [
       "/images/artworks/overlays/overlay-1.jpg",
       "/images/artworks/overlays/overlay-2.jpg",
