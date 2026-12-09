@@ -148,12 +148,60 @@ export const criticalTexts: CriticalText[] = [
 
 export const press: PressItem[] = [
   {
+    title: "Toile Blanche",
+    outlet: "Time Out Paris",
+    date: "16 June 2025",
+    type: "Feature",
+    summary: "Toile Blanche as a family affair of three Belgian artist brothers, in the tradition of art, hospitality and food in Saint-Paul-de-Vence.",
+    url: "https://www.timeout.fr/paris/hotels/toile-blanche",
+  },
+  {
+    title: "Toile Blanche : un havre de paix à Saint-Paul-de-Vence",
+    outlet: "ELLE Belgique",
+    date: "11 February 2025",
+    type: "Feature",
+    summary: "The three Leroy brothers, Belgian artists and hoteliers, and the 200-year-old farm they turned into an art hotel with exhibitions and cultural events.",
+    url: "https://www.elle.be/fr/445500-toile-blanche-un-havre-de-paix-a-saint-paul-de-vence.html",
+  },
+  {
+    title: "Toile Blanche: Art and hospitality",
+    outlet: "Côte Magazine",
+    date: "October 2024",
+    type: "Feature",
+    summary: "The brothers on 25 years as a collective of digital artists and on running a hotel as an extension of the practice.",
+    url: "https://cotemagazine.com/en/escapade/item/16447-toile-blanche",
+  },
+  {
+    title: "Blank Canvas: Works in Progress at Toile Blanche in Provence",
+    outlet: "Tablet Hotels Magazine",
+    date: "14 June 2024",
+    type: "Feature",
+    summary: "The hotel as a blank canvas for a Post-Internet art collective.",
+    url: "https://www.tablethotels.com/magazine/en/2024/06/blank-canvas",
+  },
+  {
     title: "10 Questions with Leroy Brothers",
     outlet: "Al-Tiba9 Contemporary Art",
     date: "30 November 2021",
     type: "Interview",
     summary: "Witness Your World, algorithms and NFTs, the artist's role and the commercialisation of art, and the 2021 solo show in Brussels.",
     url: "https://www.altiba9.com/artist-interviews/collective-leroy-brothers-witness-your-world-platform",
+  },
+  {
+    title: "Crowd-sourced Mumiy Troll album covers to go on show at MMOMA",
+    outlet: "The Calvert Journal",
+    date: "7 November 2013",
+    type: "News",
+    summary: "The Witness Your World competition for the cover of Mumiy Troll's album SOS Matrosu, and the exhibition of the submissions at the Moscow Museum of Modern Art.",
+    url: "https://www.calvertjournal.com/news/show/1736/crowd-sourced-mumiy-troll-album-covers-to-go-on-show-at-mmoma",
+  },
+  {
+    title: "Тема недели: Музей современного искусства «Артэтаж» (Итоги 2013)",
+    outlet: "Vladivostok3000",
+    date: "2013",
+    type: "News (Russian)",
+    summary: "Year review of the ArtEtazh museum: Ilya Lagutenko presented SOS Matrosu at a Leroy Brothers exhibition during V-ROX, which then travelled to Moscow and Saint Petersburg.",
+    url: "http://vladivostok3000.ru/culture/1064-tema-nedeli-muzej-sovremennogo-iskusstva-artetazh/",
   },
 ];
 

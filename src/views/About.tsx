@@ -73,7 +73,7 @@ const About = () => {
     { year: "2011", title: "The best of 5 Years Art Labor", venue: "Art Labor Gallery, Shanghai. With Koen Vanmechelen" },
     { year: "2010", title: "Lernaean Strouthion: extraction from Axel King", venue: "Jing'An International Sculpture Exhibition, World Expo, Shanghai. With Jaume Plensa, Jan Fabre, Wim Delvoye, the Gao Brothers" },
     { year: "2010", title: "Outsourced painting production from Dafen", venue: "Don Gallery, Shanghai" },
-    { year: "2008", title: "Update II: New Media Art Award: Axel King", venue: "Zebrastraat / Liedts-Meesen Foundation, Ghent. Curated by Peter Weibel (ZKM)" },
+    { year: "2008", title: "Update_2: New Technological Art Award (shortlisted, Axel King)", venue: "Zebrastraat / Liedts-Meesen Foundation, Ghent" },
   ];
 
   return (

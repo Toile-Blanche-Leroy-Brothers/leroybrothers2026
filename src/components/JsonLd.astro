@@ -1,23 +1,48 @@
 ---
-const site = Astro.site ?? "https://www.leroybrothers.com";
+const site = "https://www.leroybrothers.com";
+const org = `${site}/#organization`;
+const isPress = Astro.url.pathname.startsWith("/press");
 
 const schema = {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "Organization",
-      "@id": `${site}/#organization`,
+      "@id": org,
       name: "Leroy Brothers",
+      alternateName: ["Leroy + Leroy", "LplusL"],
       url: site,
       logo: `${site}/images/logo-leroy-brothers-128.png`,
-      description: "Belgian art practice. AI art, digital culture, and institutional work since 1997.",
+      description: "Belgian contemporary art collective of the brothers Gregory, Gilles and Nicolas Leroy, active since 1997.",
+      foundingDate: "1997",
+      foundingLocation: { "@type": "Place", name: "Ghent, Belgium" },
+      founder: [
+        { "@type": "Person", name: "Gregory Leroy", birthDate: "1975" },
+        { "@type": "Person", name: "Gilles Leroy", birthDate: "1978" },
+        { "@type": "Person", name: "Nicolas Leroy", birthDate: "1979" },
+      ],
+      sameAs: [
+        "https://www.instagram.com/leroybrothers/",
+        "https://www.artsy.net/artist/leroy-brothers",
+        "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/",
+      ],
     },
     {
       "@type": "WebSite",
       name: "Leroy Brothers",
       url: site,
-      publisher: { "@id": `${site}/#organization` },
+      publisher: { "@id": org },
     },
+    ...(isPress
+      ? [{
+          "@type": "Book",
+          name: "Leroy Brothers: Two Decades of Artistic Collaboration",
+          isbn: "9782956811008",
+          datePublished: "2019",
+          publisher: { "@type": "Organization", name: "Triptycal Projects" },
+          about: { "@id": org },
+        }]
+      : []),
   ],
 };
 ---
