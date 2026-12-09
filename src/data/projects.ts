@@ -416,11 +416,11 @@ Mixed media. 1999–2003.`
     id: "3",
     title: "MySpace Portrait Paintings",
     slug: "myspace-portraits",
-    year: "2003",
-    yearEnd: "2006",
-    tagline: "Public profile data translated into paintings and video, returned to subjects' pages. 2003–2006.",
+    year: "2004",
+    yearEnd: "2008",
+    tagline: "Public profile data translated into paintings and video, returned to subjects' pages. 2004–2008.",
     description: "Leroy Brothers sourced photographs, texts, and profile details from MySpace, produced paintings and videos, and reposted them to the subjects' own pages. The gap between what users understood they were doing and what could be done with their data was the medium.",
-    exploreContent: `In 2003, MySpace users were posting personal photographs, biographical details, and interior monologues onto public profiles with no established framework for understanding what public meant in a networked context. The platform had no privacy defaults worth noting. The data was available. The subjects had put it there themselves.
+    exploreContent: `In 2004, MySpace users were posting personal photographs, biographical details, and interior monologues onto public profiles with no established framework for understanding what public meant in a networked context. The platform had no privacy defaults worth noting. The data was available. The subjects had put it there themselves.
 
 Leroy Brothers sourced this material — photographs, texts, profile details — and used it to produce paintings and videos. The works were then reposted directly onto the subjects' own MySpace pages. The subjects encountered paintings of themselves, made from data they had published, returned to the space where they had published it, without having been asked.
 
@@ -431,7 +431,7 @@ The work ran from 2003 to 2006 — before Facebook reached mass adoption, before
 "The MySpace Angle, today known as the selfie, became a new way of self-portraying."
 — Urban Dictionary
 
-Paintings and video. 2003–2006.`,
+Paintings and video. 2004–2008.`,
     images: [
       "/images/catalogue/myspace-jamie.jpg",
       "/images/catalogue/myspace-jenny.jpg",
@@ -520,13 +520,13 @@ Ink on paper. Dafen Village, Shenzhen, China. 2008.`,
     id: "6",
     title: "Axel King",
     slug: "axel-king",
-    year: "2008",
-    yearEnd: "2010",
+    year: "2006",
+    yearEnd: "2009",
     tagline: "Fictional artist. Real award. Liedts-Meesen Foundation NewMediaArtAward, Ghent, 2008.",
     description: "Axel King had a name, a biography, a body of work, and an institutional profile. He did not exist. Works were produced through crowdsourcing and anonymous execution. In 2008, Axel King received the NewMediaArtAward from the Liedts-Meesen Foundation, Ghent. The award was accepted.",
     operationalDescription: `Axel King had a name, a biography, a body of work, and an institutional profile. He did not exist. The works attributed to him were produced through open crowdsourcing — internet users submitted images, texts, and ideas that were processed into compositions, then physically executed by anonymous assistants. In 2008, Axel King received the NewMediaArtAward from the Liedts-Meesen Foundation, Ghent. The award was accepted.
 
-Project active 2008–2010.`,
+Project active 2006–2009.`,
     criticalWriting: [{
       attribution: "The following text was written by Tom De Mette, philosopher at the Faculty of Psychology and Education Sciences, Vrije Universiteit Brussel, and published in the Leroy Brothers catalogue, 2008.",
       text: `UBIQUITOUS KINGDOM
@@ -571,7 +571,7 @@ In 2008, Axel King received the NewMediaArtAward from the Liedts-Meesen Foundati
 
 The question the project poses is administrative before it is philosophical: what exactly did the Liedts-Meesen Foundation award? The crowdsourced submissions? The anonymous execution? The system that produced the output? The name on the entry form? The work does not answer this. The foundation's records do.
 
-Liedts-Meesen Foundation NewMediaArtAward, Ghent, 2008. Project active 2008–2010.`,
+Liedts-Meesen Foundation NewMediaArtAward, Ghent, 2008. Project active 2006–2009.`,
     images: [
       "/images/axel-king/ak-painting-1.jpg",
       "/images/axel-king/ak-painting-2.jpg",
@@ -584,18 +584,19 @@ Liedts-Meesen Foundation NewMediaArtAward, Ghent, 2008. Project active 2008–20
   },
   {
     id: "7",
-    title: "BDR-tst",
+    title: "BDR-tist",
     slug: "bd-rtst",
-    year: "2011",
-    tagline: "Social platform where user votes determined artistic output and physical reward. 2011.",
+    year: "2010",
+    yearEnd: "2012",
+    tagline: "Social platform where user votes determined artistic output and physical reward. 2010–2012.",
     description: "A web platform built by Leroy Brothers in 2010. Registered users uploaded photographs and short texts, voted on each other's submissions, and determined through collective ranking which contributions became the basis for physical artworks. The top-ranked users were flown to exhibitions, accommodated, and credited as co-authors. Exhibited: Art Beijing, 2011.",
     operationalDescription: `A web platform built by Leroy Brothers in 2010. Registered users uploaded photographs and short texts, voted on each other's submissions, and determined through collective ranking which contributions became the basis for physical artworks. The top-ranked users were flown to exhibitions, accommodated, and credited as co-authors. The artists set the system parameters and withdrew from editorial control.
 
-The platform ran the question the collective had been building toward since the MySpace portraits: can an artwork be produced without the intervention of the artist? BDR-tst was not a rhetorical question. It was a functioning test.
+The platform ran the question the collective had been building toward since the MySpace portraits: can an artwork be produced without the intervention of the artist? BDR-tist was not a rhetorical question. It was a functioning test.
 
 Exhibited: Art Beijing, 2011.`,
     criticalWriting: [{
-      attribution: "The following text was written by Sári Stenczer, art historian, curator, and critic, on the occasion of the BDR-tst exhibition.",
+      attribution: "The following text was written by Sári Stenczer, art historian, curator, and critic, on the occasion of the BDR-tist exhibition.",
       note: "The platform launched in 2010; the Art Beijing exhibition took place in 2011.",
       text: `The art collective Leroy Brothers has been in operation since 1997 and is more similar to a 21st century family business than a visual art group. They surf the technological and economic waves of the postmodern world and enthusiastically advocate the democratization of contemporary visual art on the 2.0 waters of the web. These Belgian brothers (...) think that today creativity is far from sufficient in becoming a successful artist; organization, a businesslike approach, and participation in social life are just as important. "You have to be present everywhere," they say. And since they are three, this is relatively easy to achieve for the Leroy Brothers.
 
@@ -828,16 +829,16 @@ Three sculptures. 2012.`,
     id: "14",
     title: "Witness Your World",
     slug: "witness-your-world",
-    year: "2013",
+    year: "2012",
     yearEnd: "2019",
-    tagline: "Participatory platform producing collective works from user submissions every 100 hours. Exhibited internationally 2013–2019.",
-    description: "A participatory platform producing new collective artworks every 100 hours from user-submitted images and texts. The algorithm determined composition; the crowd determined content; the artists determined the parameters. Exhibited Saint Petersburg, Vladivostok, Moscow, Milan, Antwerp, Brussels. Active 2013–2019.",
+    tagline: "Participatory platform producing collective works from user submissions every 100 hours. Exhibited internationally 2012–2019.",
+    description: "A participatory platform producing new collective artworks every 100 hours from user-submitted images and texts. The algorithm determined composition; the crowd determined content; the artists determined the parameters. Exhibited Saint Petersburg, Vladivostok, Moscow, Milan, Antwerp, Brussels. Active 2012–2019.",
     operationalDescription: `A participatory platform producing new collective artworks every 100 hours from user-submitted images and texts. Users submitted images and short texts; an algorithm processed submissions and consolidated the highest-voted contributions into a single collective artwork. Every 100 hours the artwork was replaced by a new one. The artists set the parameters and withdrew.
 
-Exhibited internationally 2013–2019: Saint Petersburg, Vladivostok, Moscow, Milan, Antwerp, Brussels. The platform is closed. The archive remains.`,
+Exhibited internationally 2012–2019: Saint Petersburg, Vladivostok, Moscow, Milan, Antwerp, Brussels. The platform is closed. The archive remains.`,
     criticalWriting: [
       {
-        attribution: "The following text was written by Pieter Jan Valgaeren, research professor at Erasmus University Rotterdam and artistic director of Stadstriennale Hasselt-Genk, and published in the Leroy Brothers catalogue, 2013.",
+        attribution: "The following text was written by Pieter Jan Valgaeren, research professor at Erasmus University Rotterdam and artistic director of Stadstriennale Hasselt-Genk, and published in the Leroy Brothers monograph (Triptycal Projects, 2019).",
         text: `ART FOR THE PEOPLE
 Pieter Jan Valgaeren
 
@@ -920,7 +921,7 @@ First exhibited 2013. Active through 2019. Six cities.`,
     thumbnail: "/images/projects/gif-it-to-me/gif-1.gif",
     category: "Digital Art / Generative",
     externalLink: "https://leroybrothers.com/gif-it-to-me/",
-    exploreContent: `Witness Your World ran from 2013 to 2019. When the platform closed its exhibition cycle, the data stream it had generated — thousands of user-submitted images, texts, and emotional fragments — remained as operational residue.
+    exploreContent: `Witness Your World ran from 2012 to 2019. When the platform closed its exhibition cycle, the data stream it had generated — thousands of user-submitted images, texts, and emotional fragments — remained as operational residue.
 
 GIF it to me is what was built from that residue. An algorithm processes the archived Witness Your World data and generates GIFs continuously and automatically. No editorial decision is made. The machine determines output. The work runs without intervention.
 
