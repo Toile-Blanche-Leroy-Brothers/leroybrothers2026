@@ -47,6 +47,16 @@ export const toileBlancheWorks: TBWork[] = [
     "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/9540-leroy-brothers-rosemary-2026/"
   },
   {
+    "title": "Artifacts Table III: Book / Adapter / Espadrille (installation view)",
+    "year": 2026,
+    "series": "Artifacts of Departure",
+    "log": "log-05-transactional-residuals",
+    "medium": "Bronze & brass plaque, steel table",
+    "dimensions": "",
+    "image": "/images/projects/toile-blanche/works/installation-artifacts-table-iii-front.jpg",
+    "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/9530-leroy-brothers-artifacts-table-iii-book-adapter-espadrille-2026/"
+  },
+  {
     "title": "Artifacts Table I: Sunglasses / Ball pen / Headphones",
     "year": 2026,
     "series": "Artifacts of Departure",

@@ -20,6 +20,7 @@ export const toileBlancheLogs: TBLog[] = [
     summary: "Threshold hardware: the signature, the access protocols, and one deliberate gap in the data.",
     works: ["Suite X (The Gap)", "The Plaque (The Signature)", "Access (Protocol)", "Total Access (Sealed)"],
     anchor: "log-01-entrance",
+    image: "/images/projects/toile-blanche/plaque-2026-04-30.png",
   },
   {
     number: "02",
