@@ -4,6 +4,33 @@ import ImageLightbox from "@/components/ImageLightbox";
 import { getProjectBySlug } from "@/data/projects";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
 
+/** Section headings inside projectPageContent, e.g. "LOG 01 - ENTRANCE" or "LEGAL INSTRUMENTS". */
+const HEADING_RE = /^(LOG \d{2} - .+|LEGAL INSTRUMENTS|THE SYSTEM - SIX LOGS)$/;
+
+/** "LOG 01 - ENTRANCE" -> "log-01-entrance". Used as anchor ids, linked from the homepage. */
+export const slugifyHeading = (text: string): string =>
+  text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
+const splitIntoSections = (content: string): { heading: boolean; text: string }[] => {
+  const parts: { heading: boolean; text: string }[] = [];
+  let buffer: string[] = [];
+  const flush = () => {
+    const text = buffer.join("\n").trim();
+    if (text) parts.push({ heading: false, text });
+    buffer = [];
+  };
+  for (const line of content.split("\n")) {
+    if (HEADING_RE.test(line.trim())) {
+      flush();
+      parts.push({ heading: true, text: line.trim() });
+    } else {
+      buffer.push(line);
+    }
+  }
+  flush();
+  return parts;
+};
+
 interface ProjectDetailProps {
   slug?: string;
 }
@@ -127,10 +154,22 @@ const ProjectDetail = ({ slug: slugProp }: ProjectDetailProps) => {
               
               <div className="space-y-6 border-t border-border pt-12">
                 {project.projectPageContent ? (
-                  <div 
-                    className="text-foreground/80 leading-relaxed text-lg whitespace-pre-line prose prose-lg max-w-none"
-                  >
-                    {project.projectPageContent}
+                  <div className="text-foreground/80 leading-relaxed text-lg prose prose-lg max-w-none">
+                    {splitIntoSections(project.projectPageContent).map((part, i) =>
+                      part.heading ? (
+                        <h2
+                          key={i}
+                          id={slugifyHeading(part.text)}
+                          className="font-mono text-sm uppercase tracking-[0.25em] text-foreground mt-16 mb-6 scroll-mt-32"
+                        >
+                          {part.text}
+                        </h2>
+                      ) : (
+                        <div key={i} className="whitespace-pre-line">
+                          {part.text}
+                        </div>
+                      )
+                    )}
                   </div>
                 ) : (
                   <p className="text-foreground/80 leading-relaxed text-lg">
