@@ -30,6 +30,11 @@
   ],
   "redirects": [
     {
+      "source": "/artworks",
+      "destination": "/project/witness-your-world#series",
+      "permanent": true
+    },
+    {
       "source": "/projects/nft-collection-a-to-z",
       "destination": "/project/nft-collection",
       "permanent": true

@@ -1,4 +1,5 @@
 import { useRef } from "react";
+import { soloExhibitions, groupExhibitions } from "@/data/exhibitions";
 import { motion } from "framer-motion";
 import { ArrowUpRight, ArrowRight } from "lucide-react";
 
@@ -22,59 +23,6 @@ const About = () => {
     { year: "2026", title: "Toile Blanche" },
   ];
 
-  const soloExhibitions = [
-    { year: "2026", title: "Toile Blanche Session 13: Generative Institution", venue: "Toile Blanche Contemporary, Saint-Paul de Vence (19 Dec 2026 to 28 Feb 2027)" },
-    { year: "2026", title: "Generative Institution: Protocols & Archival Logs", venue: "Galerie Podgorny, Saint-Paul de Vence (15 to 20 Dec 2026)" },
-    { year: "2024", title: "Toile Blanche Session 1: Presenting Arora Vale", venue: "Toile Blanche Contemporary, Saint-Paul de Vence" },
-    { year: "2021", title: "Segmented Realities", venue: "IFA Gallery, Brussels" },
-    { year: "2020", title: "Be Part of Art", venue: "Interactive in situ installation for VINCI, Silo Brussels" },
-    { year: "2019", title: "Variations on an Existing Theme", venue: "Lightroom 35, Ghent" },
-    { year: "2016", title: "Witness My Face", venue: "Pukkelpop Music Festival, Kiewit" },
-    { year: "2016", title: "The Aesthetics of Coding", venue: "Podgorny Robinson Gallery, Saint-Paul de Vence" },
-    { year: "2016", title: "We all have at least one meaningful Picture or Thought to share", venue: "Podgorny Robinson Gallery, Paris" },
-    { year: "2016", title: "Coding as Social & Creative Inception", venue: "IFA Gallery, Brussels" },
-    { year: "2015", title: "Witness Your World: Testimonies of the Network Users", venue: "Spazio Borgogno, Milan" },
-    { year: "2014", title: "Dissections in the Cloud", venue: "Mia&D Singapore with Shtager Gallery" },
-    { year: "2014", title: "Witness Your World: Extracts from our picture & message culture", venue: "At The Gallery, Antwerp" },
-    { year: "2013", title: "Witness Your World for Mumiy Troll – part 3", venue: "Lazarev Foundation, Saint Petersburg" },
-    { year: "2013", title: "Witness Your World for Mumiy Troll – part 2", venue: "MMOMA Moscow Museum of Modern Art" },
-    { year: "2013", title: "Windows to the World", venue: "Guy Pieters Gallery, Saint-Paul de Vence" },
-    { year: "2013", title: "Witness Your World for Mumiy Troll – part 1", venue: "ArtEtazh Museum of Modern Art, Vladivostok" },
-    { year: "2012", title: "Portraitures of Accidental Human Relationships", venue: "acb Galeria, Budapest" },
-    { year: "2012", title: "Leroy Brothers Summer Show", venue: "Galerie St Paul Art Moderne, Saint-Paul de Vence" },
-    { year: "2011", title: "Symbiotic Cloud Intelligence: BDR-tist", venue: "Art Beijing" },
-    { year: "2011", title: "How to be a Successful Contemporary Artist from A to Z", venue: "Art Labor Gallery, Shanghai" },
-    { year: "2008", title: "The user as creativity source", venue: "W3 Art Center, Vlissingen" },
-    { year: "2006", title: "Artmann paintings by Gorki frontman, Luc De Vos", venue: "Artmann Gallery, Ghent" },
-    { year: "2005", title: "Artmann Painting Collection", venue: "Artmann Gallery, Ghent" },
-    { year: "2004", title: "MySpace User Portraits", venue: "VanRam Gallery, Ghent" },
-    { year: "2002", title: "Carte Blanche", venue: "CIAC, Carros" },
-  ];
-
-  const groupExhibitions = [
-    { year: "2026", title: "Year End Show", venue: "Galerie Podgorny, Saint-Paul de Vence (December 2026)" },
-    { year: "2018", title: "Ghost", venue: "deSingel International Arts Centre, Antwerp. Curated by Pieter Jan Valgaeren" },
-    { year: "2018", title: "Near Enough? 3rd Near-Field Communication Digital Art Biennale", venue: "Amsterdam" },
-    { year: "2018", title: "Digital Assembly", venue: "National Palace of Culture, Sofia" },
-    { year: "2017", title: "Ghost Art & Music", venue: "STUK, Leuven" },
-    { year: "2017", title: "Celibatairian Divas", venue: "Herkenrode Refuge, Hasselt. With Jan Fabre, Nan Goldin, Erwin Olaf, Vanessa Beecroft, Eduardo Chillida, Hans Op de Beeck. Curated by Kunstgalerij de Mijlpaal" },
-    { year: "2017", title: "On The Go (not comparable)", venue: "Zaal 29, MAart KunstRoute. Curated by Monia Warnez" },
-    { year: "2017", title: "STARTS: Innovation at the nexus of Science, Technology & Arts", venue: "DG Connect (European Commission), Brussels" },
-    { year: "2017", title: "If I disappear", venue: "IFA Gallery, Brussels. With the Gao Brothers" },
-    { year: "2017", title: "Ghost", venue: "Recyclart Art Center, Brussels" },
-    { year: "2017", title: "Ghost", venue: "Saint-Jacobs Church, Ghent" },
-    { year: "2016", title: "Identity as a TM", venue: "City Triennale Hasselt. With Cindy Sherman, Robert Mapplethorpe, Vanessa Beecroft, Cory Arcangel, JODI. Curated by Emmanuel d'Autreppe" },
-    { year: "2016", title: "Summer Show", venue: "Spazio Borgogno, Milan" },
-    { year: "2016", title: "Teleportation", venue: "Art Labor Gallery, Shanghai" },
-    { year: "2015", title: "The Wrong: New Digital Art Biennale", venue: "Homeostasis Lab Pavillon" },
-    { year: "2015", title: "3 Generations of Belgian artists: Paul Delvaux / Wim Delvoye / Leroy Brothers", venue: "At The Gallery, Antwerp" },
-    { year: "2012", title: "A Neverending Mess", venue: "Art Labor Gallery, Shanghai. With Douglas Coupland" },
-    { year: "2011", title: "This could be your show!", venue: "ShContemporary (Hot Spot), Shanghai" },
-    { year: "2011", title: "The best of 5 Years Art Labor", venue: "Art Labor Gallery, Shanghai. With Koen Vanmechelen" },
-    { year: "2010", title: "Lernaean Strouthion: extraction from Axel King", venue: "Jing'An International Sculpture Exhibition, World Expo, Shanghai. With Jaume Plensa, Jan Fabre, Wim Delvoye, the Gao Brothers" },
-    { year: "2010", title: "Outsourced painting production from Dafen", venue: "Don Gallery, Shanghai" },
-    { year: "2008", title: "Update II: New Media Art Award: Axel King", venue: "Zebrastraat / Liedts-Meesen Foundation, Ghent. Curated by Peter Weibel (ZKM)" },
-  ];
 
   return (
     <>

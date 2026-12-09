@@ -70,7 +70,7 @@ const ExhibitionGallery = ({ slug: slugProp }: ExhibitionGalleryProps) => {
           <div className="stagger-children">
             <p className="project-label mb-4">{exhibition.year}</p>
             <h1 className="mb-4">{exhibition.title}</h1>
-            {exhibition.location && <p className="text-lg text-muted-foreground">{exhibition.location}</p>}
+            <p className="text-lg text-muted-foreground">{exhibition.venue}</p>
           </div>
         </div>
       </section>

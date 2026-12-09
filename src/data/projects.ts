@@ -526,9 +526,9 @@ Ink on paper. Dafen Village, Shenzhen, China. 2008.`,
     slug: "axel-king",
     year: "2006",
     yearEnd: "2009",
-    tagline: "Fictional artist. Real award. Liedts-Meesen Foundation NewMediaArtAward, Ghent, 2008.",
-    description: "Axel King had a name, a biography, a body of work, and an institutional profile. He did not exist. Works were produced through crowdsourcing and anonymous execution. In 2008, Axel King received the NewMediaArtAward from the Liedts-Meesen Foundation, Ghent. The award was accepted.",
-    operationalDescription: `Axel King had a name, a biography, a body of work, and an institutional profile. He did not exist. The works attributed to him were produced through open crowdsourcing — internet users submitted images, texts, and ideas that were processed into compositions, then physically executed by anonymous assistants. In 2008, Axel King received the NewMediaArtAward from the Liedts-Meesen Foundation, Ghent. The award was accepted.
+    tagline: "Fictional artist, real jury. Shortlisted for the New Technological Art Award, Liedts-Meesen Foundation, Ghent, 2008.",
+    description: "Axel King had a name, a biography, a body of work, and an institutional profile. He did not exist. Works were produced through crowdsourcing and anonymous execution. In 2008, the project was shortlisted for the first New Technological Art Award of the Liedts-Meesen Foundation and shown at Update_2, Zebrastraat, Ghent.",
+    operationalDescription: `Axel King had a name, a biography, a body of work, and an institutional profile. He did not exist. The works attributed to him were produced through open crowdsourcing — internet users submitted images, texts, and ideas that were processed into compositions, then physically executed by anonymous assistants. In 2008, the project was shortlisted for the first New Technological Art Award of the Liedts-Meesen Foundation and shown at Update_2, Zebrastraat, Ghent.
 
 Project active 2006–2009.`,
     criticalWriting: [{
@@ -571,11 +571,11 @@ This almost makes technology in its initial notion disappear. Seeing that it is 
 
 The works attributed to Axel King were produced through open crowdsourcing — internet users submitted images, texts, and ideas that were processed into compositions, then physically executed by anonymous assistants. Axel King directed none of this. He had no hands. The artists who built the system did not touch the work either. The production chain ran from public submission through algorithm through anonymous labor to finished painting, with no authorial hand at any point.
 
-In 2008, Axel King received the NewMediaArtAward from the Liedts-Meesen Foundation, Ghent. The award was accepted. The foundation was not immediately informed that the recipient did not exist. The work entered a real institutional record under a fictional name.
+In 2008, the project was shortlisted for the first New Technological Art Award of the Liedts-Meesen Foundation and exhibited at Update_2, Zebrastraat, Ghent. A fictional artist entered a real competition, in front of a real international jury.
 
-The question the project poses is administrative before it is philosophical: what exactly did the Liedts-Meesen Foundation award? The crowdsourced submissions? The anonymous execution? The system that produced the output? The name on the entry form? The work does not answer this. The foundation's records do.
+The question the project poses is administrative before it is philosophical: what exactly was the jury judging? The crowdsourced submissions? The anonymous execution? The system that produced the output? The name on the entry form? The work does not answer this. The foundation's records list the entry under the artists' own name, Leroy + Leroy.
 
-Liedts-Meesen Foundation NewMediaArtAward, Ghent, 2008. Project active 2006–2009.`,
+Shortlisted, New Technological Art Award, Liedts-Meesen Foundation, Ghent, 2008. Project active 2006–2009.`,
     images: [
       "/images/axel-king/ak-painting-1.jpg",
       "/images/axel-king/ak-painting-2.jpg",

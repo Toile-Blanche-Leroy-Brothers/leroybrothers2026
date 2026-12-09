@@ -4,7 +4,7 @@ import ImageLightbox from "@/components/ImageLightbox";
 import { ArrowRight } from "lucide-react";
 import SafeImg from "@/components/SafeImg";
 
-const Exhibitions = () => {
+const Exhibitions = ({ projectTitles = {} }: { projectTitles?: Record<string, string> }) => {
   const [selectedExhibition, setSelectedExhibition] = useState<Exhibition | null>(null);
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -48,7 +48,8 @@ const Exhibitions = () => {
             <p className="project-label mb-4">Archive</p>
             <h1 className="mb-6">Exhibitions</h1>
             <p className="text-lg md:text-xl text-muted-foreground max-w-2xl leading-relaxed">
-              A visual archive of solo and group exhibitions around the world.
+              Solo and group exhibitions since 1997, with installation views and the people who came. The same list as a CV is on the{" "}
+              <a href="/about" className="underline underline-offset-4">About</a> page.
             </p>
           </div>
         </div>
@@ -64,11 +65,10 @@ const Exhibitions = () => {
                 <h2 className="text-4xl md:text-6xl font-bold text-muted-foreground/30 tracking-tight">{year}</h2>
               </div>
 
-              {/* Exhibitions for this year */}
+              {/* Shows with photos */}
               <div className="space-y-16">
-                {exhibitionsByYear[year].map((exhibition) => (
-                  <article key={exhibition.id} className="group">
-                    {/* Exhibition Header */}
+                {exhibitionsByYear[year].filter((e) => e.images.length > 0).map((exhibition) => (
+                  <article key={exhibition.slug} className="group">
                     <div className="mb-6">
                       <div className="flex items-start justify-between gap-4 mb-2">
                         <h3 className="text-2xl md:text-3xl font-semibold">{exhibition.title}</h3>
@@ -76,24 +76,31 @@ const Exhibitions = () => {
                           href={`/exhibition/${exhibition.slug}`}
                           className="flex items-center gap-2 text-xs uppercase tracking-[0.15em] text-muted-foreground hover:text-foreground transition-colors shrink-0"
                         >
-                          View more photos
+                          All {exhibition.images.length} photos
                           <ArrowRight className="w-3 h-3" />
                         </a>
                       </div>
-                      {exhibition.location && <p className="text-muted-foreground">{exhibition.location}</p>}
+                      <p className="text-muted-foreground">
+                        {exhibition.type === "solo" ? "Solo show" : exhibition.type === "group" ? "Group show" : "Event"} · {exhibition.venue}
+                        {exhibition.project && projectTitles[exhibition.project] && (
+                          <>
+                            {" · "}
+                            <a href={`/project/${exhibition.project}`} className="underline underline-offset-4 hover:text-foreground">{projectTitles[exhibition.project]}</a>
+                          </>
+                        )}
+                      </p>
                     </div>
 
-                    {/* Image Grid - 7 images */}
                     <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-7 gap-2 md:gap-3">
                       {exhibition.images.slice(0, 7).map((image, index) => (
                         <button
-                          key={`${exhibition.id}-${index}`}
+                          key={`${exhibition.slug}-${index}`}
                           onClick={() => openLightbox(exhibition, index)}
                           className="aspect-square overflow-hidden cursor-pointer group/img"
                         >
                           <SafeImg
                             src={image}
-                            alt={`${exhibition.title} - Image ${index + 1}`}
+                            alt={`${exhibition.title}, ${exhibition.venue}, ${exhibition.year}: photo ${index + 1}`}
                             className="w-full h-full object-cover transition-transform duration-500 group-hover/img:scale-105"
                             loading="lazy"
                             decoding="async"
@@ -104,6 +111,26 @@ const Exhibitions = () => {
                   </article>
                 ))}
               </div>
+
+              {/* Shows without photos yet */}
+              {exhibitionsByYear[year].some((e) => e.images.length === 0) && (
+                <ul className="mt-12 border-t border-border">
+                  {exhibitionsByYear[year].filter((e) => e.images.length === 0).map((e) => {
+                    const href = e.link ?? (e.project ? `/project/${e.project}` : undefined);
+                    return (
+                      <li key={e.slug} className="grid grid-cols-12 gap-4 py-4 border-b border-border text-sm">
+                        <span className="col-span-12 md:col-span-2 font-mono text-xs uppercase tracking-[0.15em] text-muted-foreground pt-0.5">
+                          {e.type === "solo" ? "Solo" : e.type === "group" ? "Group" : "Event"}
+                        </span>
+                        <span className="col-span-12 md:col-span-5 font-medium">
+                          {href ? <a href={href} className="hover:underline underline-offset-4">{e.title}</a> : e.title}
+                        </span>
+                        <span className="col-span-12 md:col-span-5 text-muted-foreground md:text-right">{e.venue}</span>
+                      </li>
+                    );
+                  })}
+                </ul>
+              )}
             </div>
           ))}
         </div>

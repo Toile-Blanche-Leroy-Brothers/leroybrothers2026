@@ -91,7 +91,7 @@ Exhibited: Generative Institution: Protocols & Archival Logs, Galerie Podgorny a
 ### Axel King (2006–2009)
 **URL:** https://www.leroybrothers.com/project/axel-king
 **Tags:** Conceptual Art
-**Description:** A conceptual project staging the existence of a fictional artist named Axel King, whose artworks were generated through crowdsourced participation from internet users, with physical execution left to anonymous artist assistants. Axel King operated within real art world contexts — winning an award from the Liedts-Meesen Foundation — despite never existing. The project exposes how networks can manufacture artistic identity, distribute authorship across a crowd, and stage the cult of the superstar artist. It raises fundamental questions about creativity, ownership, and what constitutes artistic identity in the digital age.
+**Description:** A conceptual project staging the existence of a fictional artist named Axel King, whose artworks were generated through crowdsourced participation from internet users, with physical execution left to anonymous artist assistants. Axel King operated within real art world contexts (the project was shortlisted for the Liedts-Meesen Foundation's first New Technological Art Award in 2008) despite never existing. The project exposes how networks can manufacture artistic identity, distribute authorship across a crowd, and stage the cult of the superstar artist. It raises fundamental questions about creativity, ownership, and what constitutes artistic identity in the digital age.
 
 ### Lernaean Strouthion (2010)
 **URL:** https://www.leroybrothers.com/project/lernaean-strouthion
@@ -169,7 +169,7 @@ Exhibited: Generative Institution: Protocols & Archival Logs, Galerie Podgorny a
 - 2011 — This could be your show!, ShContemporary (Hot Spot), Shanghai
 - 2010 — Lernaean Strouthion, Jing'An International Sculpture Exhibition, World Expo Shanghai (with Jaume Plensa, Jan Fabre, Wim Delvoye)
 - 2010 — Outsourced painting production from Dafen, Don Gallery, Shanghai
-- 2008 — Update II: New Media Art Award: Axel King, Zebrastraat / Liedts-Meesen Foundation, Ghent (curated by Peter Weibel, ZKM)
+- 2008 — Update_2: New Technological Art Award (shortlisted, Axel King), Zebrastraat / Liedts-Meesen Foundation, Ghent
 
 ---
 

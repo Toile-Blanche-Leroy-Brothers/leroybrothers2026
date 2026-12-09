@@ -1,11 +1,14 @@
 ---
 import Layout from "@/layouts/Layout.astro";
 import Exhibitions from "@/views/Exhibitions";
+import { projects } from "@/data/projects";
+
+const projectTitles = Object.fromEntries(projects.map((p) => [p.slug, p.title]));
 ---
 
 <Layout
-  title="The Ledger | Leroy Brothers — Exhibitions & NFTs"
-  description="A visual archive of Leroy Brothers exhibitions. Solo and group shows around the world since 1997."
+  title="Exhibitions | Leroy Brothers"
+  description="Leroy Brothers exhibitions since 1997: MMOMA Moscow, Spazio Borgogno Milan, City Triennale Hasselt, Pukkelpop, IFA Gallery Brussels, Toile Blanche. Installation views and visitors."
 >
-  <Exhibitions client:load />
+  <Exhibitions projectTitles={projectTitles} client:load />
 </Layout>

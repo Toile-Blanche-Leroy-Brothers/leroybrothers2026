@@ -151,16 +151,16 @@ const Footer = () => {
                 The Archive
               </a>
               <a 
-                href="/artworks" 
+                href="/press" 
                 className="text-sm text-background/70 hover:text-background transition-colors"
               >
-                The Machine
+                Press &amp; Texts
               </a>
               <a 
                 href="/exhibitions" 
                 className="text-sm text-background/70 hover:text-background transition-colors"
               >
-                The Ledger
+                Exhibitions
               </a>
               <a 
                 href="/about" 
