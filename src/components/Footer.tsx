@@ -30,6 +30,7 @@ const Footer = () => {
       const message = (data as { error?: string })?.error;
 
       if (res.ok) {
+        window.dispatchEvent(new Event("studio-letter-signup"));
         setSubscribed(true);
         setFirstName("");
         setEmail("");
@@ -59,7 +60,7 @@ const Footer = () => {
   return (
     <footer className="border-t border-border bg-foreground text-background">
       {/* Newsletter Section */}
-      <div className="border-b border-background/10">
+      <div id="studio-letter" className="border-b border-background/10 scroll-mt-24">
         <div className="max-w-content mx-auto px-6 md:px-12 py-16 md:py-24">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24 items-center">
             <div>

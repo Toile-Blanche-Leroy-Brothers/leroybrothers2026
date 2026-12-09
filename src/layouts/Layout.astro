@@ -5,6 +5,8 @@ import Providers from "@/components/Providers";
 import PageTracking from "@/components/PageTracking.astro";
 import JsonLd from "@/components/JsonLd.astro";
 import Analytics from "@/components/Analytics.astro";
+import VercelAnalytics from "@vercel/analytics/astro";
+import TrackEvents from "@/components/TrackEvents.astro";
 
 interface Props {
   title?: string;
@@ -71,6 +73,8 @@ const imageUrl = ogImage
     </noscript>
     <JsonLd />
     <Analytics />
+    <VercelAnalytics />
+    <TrackEvents />
   </head>
   <body>
     <a href="#main-content" class="sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:px-4 focus:py-2 focus:bg-background focus:text-foreground focus:ring-2 focus:ring-foreground focus:outline-none focus:w-auto focus:h-auto focus:m-0 focus:overflow-visible focus:[clip:auto]">
