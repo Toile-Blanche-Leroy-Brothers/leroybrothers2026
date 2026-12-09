@@ -189,6 +189,8 @@ Exhibited: Generative Institution: Protocols & Archival Logs, Galerie Podgorny a
 
 - **Home:** https://www.leroybrothers.com — current work (Toile Blanche, its six logs and three legal instruments), then the full archive by decade
 - **About:** https://www.leroybrothers.com/about — biography, philosophy, selected exhibitions, timeline
+- **Press & Texts:** https://www.leroybrothers.com/press — publications (incl. the 2019 monograph Two Decades of Artistic Collaboration, Triptycal Projects), critical texts by Tom De Mette and Sári Stenczer, interviews, broadcast
+- **Available Works:** https://www.leroybrothers.com/available
 - **Individual project pages:** https://www.leroybrothers.com/project/[project-slug]
 
 

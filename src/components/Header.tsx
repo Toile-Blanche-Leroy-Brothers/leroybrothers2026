@@ -45,6 +45,7 @@ const Header = ({ currentPath = "/" }: HeaderProps) => {
     { href: "/exhibitions", label: "The Ledger", description: "Exhibitions & NFTs" },
     { href: "/available", label: "Available Works", description: "Through Toile Blanche Contemporary" },
     { href: "/about", label: "The Practice", description: "" },
+    { href: "/press", label: "Press & Texts", description: "Publications, essays, interviews" },
   ];
 
   const isActive = (path: string) => pathname === path;

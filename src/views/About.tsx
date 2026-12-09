@@ -318,6 +318,13 @@ const About = () => {
                 Portfolio (PDF)
                 <ArrowUpRight className="w-4 h-4" />
               </a>
+              <a 
+                href="/press"
+                className="inline-flex items-center gap-3 font-mono text-xs uppercase tracking-[0.25em] border border-background px-8 py-4 mt-4 md:mt-0 md:ml-4 hover:bg-background hover:text-foreground transition-all duration-500"
+              >
+                Press &amp; Texts
+                <ArrowUpRight className="w-4 h-4" />
+              </a>
             </div>
 
             <div>
