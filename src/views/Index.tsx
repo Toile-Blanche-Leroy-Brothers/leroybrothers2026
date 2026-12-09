@@ -178,7 +178,7 @@ const Index = () => {
             <p className="text-lg text-muted-foreground max-w-2xl">
               For exhibition proposals, institutional inquiries, and acquisition:{" "}
               <a 
-                href="mailto:nicolas@leroybrothers.com" 
+                href="mailto:hello@leroybrothers.com" 
                 className="underline hover:no-underline transition-colors"
               >
                 contact

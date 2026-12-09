@@ -298,7 +298,7 @@ const About = () => {
                 For press materials, exhibition inquiries, and collaboration proposals.
               </p>
               <a 
-                href="mailto:nicolas@leroybrothers.com"
+                href="mailto:hello@leroybrothers.com"
                 className="inline-flex items-center gap-3 font-mono text-xs uppercase tracking-[0.25em] border border-background px-8 py-4 hover:bg-background hover:text-foreground transition-all duration-500"
               >
                 Contact Studio
