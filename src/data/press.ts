@@ -72,7 +72,7 @@ export const criticalTexts: CriticalText[] = [
   },
   {
     slug: "ubiquitous-kingdom",
-    title: "Ubiquitous Kingdom: Musings on the Contemporary Artist as a Network",
+    title: "Ubiquitous Kingdom: Musings on Axel King, the Contemporary Artist as a Virtual Network",
     author: "Tom De Mette",
     authorRole: "Philosopher",
     year: 2014,
@@ -105,7 +105,7 @@ export const criticalTexts: CriticalText[] = [
     author: "Alexis Kouzmine-Karavaïeff",
     authorRole: "Founder and director, IFA Gallery, Brussels",
     year: 2016,
-    summary: "On the Deconstruction series, shown at IFA Gallery, Brussels.",
+    summary: "On the Deconstruction series: platform images broken down by Voronoi decomposition until only the words from the image-recognition step remain.",
     publishedIn: `${MONO}, p. 92`,
   },
   {

@@ -1,10 +1,8 @@
 # Critical texts
 
-One Markdown file per text, named after its `slug` in `src/data/press.ts`:
+One Markdown file per text, named after its `slug` in `src/data/press.ts`. The file starts with an empty frontmatter (two lines `---`),
+then the text with a blank line between paragraphs. `## Heading` makes a subheading, and a paragraph wrapped in
+`*...*` is set in italics. Each file with content gets its own page at /texts/<slug>, credited to its author,
+and the Press page links there.
 
-- `ubiquitous-kingdom.md` (Tom De Mette)
-- `artist-training-and-artwork-generation.md` (Sári Stenczer)
-
-Paste the full text, as published, below a first line `---`. Use a blank line between paragraphs.
-As soon as a file exists, the text gets its own page at /texts/<slug>, credited to its author,
-and the Press page links there instead of to Tumblr.
+Texts from the 2019 monograph were transcribed from the catalogue PDF and are published with the authors' permission.

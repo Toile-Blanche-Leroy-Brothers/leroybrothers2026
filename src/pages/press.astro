@@ -3,7 +3,7 @@ import Layout from "@/layouts/Layout.astro";
 import { publications, criticalTexts, press, videos } from "@/data/press";
 
 const files = import.meta.glob("/src/content/texts/*.md", { query: "?raw", import: "default", eager: true }) as Record<string, string>;
-const hosted = (slug: string) => Boolean((files[`/src/content/texts/${slug}.md`] || "").replace(/^---\s*\n/, "").trim());
+const hosted = (slug: string) => Boolean((files[`/src/content/texts/${slug}.md`] || "").replace(/^---\s*\n(?:---\s*\n)?/, "").trim());
 const label = "font-mono text-xs uppercase tracking-[0.3em] text-muted-foreground";
 ---
 
