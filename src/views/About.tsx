@@ -27,7 +27,7 @@ const About = () => {
     { year: "2026", title: "Generative Institution: Protocols & Archival Logs", venue: "Galerie Podgorny, Saint-Paul de Vence (15 to 20 Dec 2026)" },
     { year: "2024", title: "Toile Blanche Session 1: Presenting Arora Vale", venue: "Toile Blanche Contemporary, Saint-Paul de Vence" },
     { year: "2021", title: "Segmented Realities", venue: "IFA Gallery, Brussels" },
-    { year: "2020", title: "Be Part of Art", venue: "VINCI, Brussels" },
+    { year: "2020", title: "Be Part of Art", venue: "Interactive in situ installation for VINCI, Silo Brussels" },
     { year: "2019", title: "Variations on an Existing Theme", venue: "Lightroom 35, Ghent" },
     { year: "2016", title: "Witness My Face", venue: "Pukkelpop Music Festival, Kiewit" },
     { year: "2016", title: "The Aesthetics of Coding", venue: "Podgorny Robinson Gallery, Saint-Paul de Vence" },

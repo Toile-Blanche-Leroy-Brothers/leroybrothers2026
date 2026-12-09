@@ -364,7 +364,9 @@ We are close to reading the "Tags" and graffiti that now anonymously adorn city 
       "/images/leroy-leroy/two-red-heads.jpg",
       "/images/leroy-leroy/blue-orange.jpg",
       "/images/leroy-leroy/gaspard.jpg",
-      "/images/leroy-leroy/madeleine.jpg"
+      "/images/leroy-leroy/madeleine.jpg",
+      "/images/catalogue/leroy-leroy-diskussion-1997.jpg",
+      "/images/catalogue/leroy-leroy-a-child-is-born-1999.jpg"
     ],
     thumbnail: "/images/leroy-leroy/two-red-heads.jpg",
     category: "Painting",
@@ -575,7 +577,8 @@ Liedts-Meesen Foundation NewMediaArtAward, Ghent, 2008. Project active 2006–20
     images: [
       "/images/axel-king/ak-painting-1.jpg",
       "/images/axel-king/ak-painting-2.jpg",
-      "/images/axel-king/exhibition-3.jpg"
+      "/images/axel-king/exhibition-3.jpg",
+      "/images/catalogue/axel-king-perpetual-questions-2008.jpg"
     ],
     thumbnail: "/images/axel-king/ak-painting-1.jpg",
     category: "Conceptual Art",
@@ -624,7 +627,9 @@ All this stands on the important pillars of collective intelligence (as it is of
       "/images/projects/bd-rtst/bd-rtst-6.jpg",
       "/images/projects/bd-rtst/bd-rtst-7.jpg",
       "/images/projects/bd-rtst/bd-rtst-8.jpg",
-      "/images/projects/bd-rtst/bd-rtst-9.jpg"
+      "/images/projects/bd-rtst/bd-rtst-9.jpg",
+      "/images/catalogue/bdr-tist-acb-galeria-budapest-2012.jpg",
+      "/images/catalogue/bdr-tist-symbiotic-cloud-intelligence-2012.jpg"
     ],
     thumbnail: "/images/projects/bd-rtst/bd-rtst-main.jpg",
     category: "Social Media Art",
@@ -885,7 +890,21 @@ First exhibited 2013. Active through 2019. Six cities.`,
       "/images/projects/witness-your-world/wyw-7.jpg",
       "/images/projects/witness-your-world/wyw-8.jpg",
       "/images/projects/witness-your-world/wyw-9.jpg",
-      "/images/projects/witness-your-world/wyw-10.jpg"
+      "/images/projects/witness-your-world/wyw-10.jpg",
+      "/images/catalogue/wmf-pukkelpop-2016-containers.jpg",
+      "/images/catalogue/wmf-pukkelpop-2016-projection.jpg",
+      "/images/catalogue/wmf-city-triennial-hasselt-2016.jpg",
+      "/images/catalogue/wmf-hasselt-2016-interface.jpg",
+      "/images/catalogue/wyw-mmoma-moscow-2013.jpg",
+      "/images/catalogue/wyw-composition-242-2013.jpg",
+      "/images/catalogue/wyw-composition-244-2013.jpg",
+      "/images/catalogue/wyw-spazio-borgogno-milan-2015.jpg",
+      "/images/catalogue/wyw-digital-computer-cloud-2015.jpg",
+      "/images/catalogue/wyw-transfer-422-2015.jpg",
+      "/images/catalogue/wyw-podgorny-robinson-2016.jpg",
+      "/images/catalogue/wyw-deconstruction-522-2016.jpg",
+      "/images/catalogue/next-wyw-analytic-673-2019.jpg",
+      "/images/catalogue/next-wyw-epoxy-2019.jpg"
     ],
     thumbnail: "/images/projects/witness-your-world/wyw-3.jpg",
     category: "Participatory Art",
