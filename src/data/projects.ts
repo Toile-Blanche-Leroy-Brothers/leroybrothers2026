@@ -917,8 +917,7 @@ First exhibited 2013. Active through 2019. Six cities.`,
     ],
     thumbnail: "/images/projects/witness-your-world/wyw-3.jpg",
     category: "Participatory Art",
-    featured: true,
-    externalLink: "https://leroybrothers.com/witness-your-world/"
+    featured: true
   },
   {
     id: "17",
