@@ -16,6 +16,7 @@ const { project } = Astro.props;
 <Layout
   title={`${project.title} — In-Depth | Leroy Brothers`}
   description={project.tagline}
+  ogImage={project.thumbnail}
 >
   <ProjectExplore slug={project.slug} client:load />
 </Layout>

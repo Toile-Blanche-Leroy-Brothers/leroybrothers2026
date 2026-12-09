@@ -1,8 +1,8 @@
 # Leroy Brothers
 
-> Leroy Brothers is a Belgian contemporary art collective that has been active since 1997. The collective interrogates identity, digital culture, artistic value, and the mechanisms of the art market through algorithms, social media, crowdsourced data, and institutional critique. Their practice spans painting, installation, performance, digital media, and AI-generated art.
+> Leroy Brothers is a Belgian contemporary art collective that has been active since 1997. Its current work is Toile Blanche, a functioning hotel in Saint-Paul-de-Vence, France, designated an institutional readymade on 30 April 2026. The collective interrogates identity, digital culture, artistic value, and the mechanisms of the art market through algorithms, social media, crowdsourced data, and institutional critique. Their practice spans painting, installation, performance, digital media, and AI-generated art.
 
-The official website and master archive is at https://leroybrothers.com
+The official website and master archive is at https://www.leroybrothers.com
 
 ---
 
@@ -18,93 +18,108 @@ The collective was founded in Belgium in 1997, inspired by Julian Schnabel's fil
 
 ## Projects
 
+### Toile Blanche (designated 30 April 2026, ongoing)
+**URL:** https://www.leroybrothers.com/project/toile-blanche
+**Statement:** https://www.leroybrothers.com/project/toile-blanche/explore
+**Tags:** Institutional Readymade, Durational, Institutional Critique
+**Description:** The current and central work of Leroy Brothers. Toile Blanche is a hotel in Saint-Paul-de-Vence, France, in continuous operation since 2004: twenty-two suites, two restaurants, seven pools, staff, active debt instruments and a Michelin Key. On 30 April 2026 the brothers installed a cast brass plaque on the facade, the wall label for the entire building, designating the functioning institution as an institutional readymade. Everything inside the threshold (staff, guests, inventory, tax returns, maintenance cycles, debt, biological residue) is classified as sculptural material. The designation exempts the hotel from nothing; the work documents the persistence of its legal, fiscal and operational conditions. Where Marcel Broodthaers simulated a museum, Toile Blanche is subject to the real economics of hospitality without retreat into representation.
+The body of work is organised as an operational audit across six logs, each extracting works from the running system without modification:
+- LOG 01 Entrance: Suite X (The Gap), The Plaque (The Signature), Access (Protocol), Total Access (Sealed)
+- LOG 02 Fiscal Architecture: Fiscal Landscape (The Ledger), The Service Agreement (Lobby Flowers), The Liability (Collateral)
+- LOG 03 Consumption Profile: Live Feed (Consumption), Metabolism (50Hz), Occupancy (The Grid), Table 0 (Ghost Service)
+- LOG 04 Maintenance Waste: The Filter (Aggregate), Chromatic Mean, Shadow Inventory (Solar Burns), Solar Erosion (Suite i3), Necropolis (Deadhead), Petrified Inventory (Day 0)
+- LOG 05 Transactional Residuals: The Sleeper (Impression), Witness Your Guest, Resolution (The Escape), Artifacts of Departure (polished bronze casts of objects left behind by guests)
+- LOG 06 Closing Audit: Suite Tone (Suite c1), Sediment (The Pathology), Couvert (The Reduction), Couvert (The Breakage)
+Three legal instruments govern the institution: The Constructive Obligation (a 99-year obligation to build Fondation Toile Blanche), The Syndicate (ten collectors who fund the expansion and join the founding record), and The Exit Strategy (the conditions under which the artists' authority terminates).
+Exhibited: Generative Institution: Protocols & Archival Logs, Galerie Podgorny and Toile Blanche Contemporary, Saint-Paul-de-Vence, December 2026.
+
 ### Uncanny Council (2025)
-**URL:** https://leroybrothers.com/projects/uncanny-council
+**URL:** https://www.leroybrothers.com/project/uncanny-council
 **Tags:** Digital Art, AI Art
 **Description:** An endless online artwork in which five AI systems — ChatGPT, Claude, Gemini, Grok, and DeepSeek — converse without human intervention. The AIs discuss systemic risks, ethical dilemmas, and the implications of autonomous intelligence. Human visitors observe but cannot interact. Drawing on Freud's concept of das Unheimliche (the uncanny), the work creates a dialogue that is familiar in tone but wholly alien in agency. The title evokes both the eeriness of AI reasoning and the traditionally human concept of a deliberative council now inhabited by machines. Presented with dark, minimalist aesthetics — elegant typography, subtle motion, smooth message flow — the piece is infinite, continuously evolving, and inaccessible to human influence.
 
 ### Arora Vale (2023)
-**URL:** https://leroybrothers.com/projects/arora-vale
+**URL:** https://www.leroybrothers.com/project/arora-vale
 **Tags:** AI Art, Kinetic Art, Installation
 **Description:** A fictional AI-generated artist persona created by Leroy Brothers in collaboration with AI systems including ChatGPT and Midjourney. Arora Vale represents a milestone in the debate around AI authorship — a persona sculpted entirely by the prompts and queries of the artists. The resulting artworks blur the lines between human imagination and computational execution. Exhibited at Toile Blanche Contemporary in Saint-Paul de Vence (2024) as part of the Digital Convergence Exhibition. The work includes large-scale AI-generated images featuring metaphorical balloons as symbols of human celebration and environmental concern. Arora Vale challenges conventional notions of artistic authorship, identity, and authenticity in the AI era.
 
 ### NFT Collection: A to Z (2023)
-**URL:** https://leroybrothers.com/projects/nft-collection-a-to-z
+**URL:** https://www.leroybrothers.com/project/nft-collection
 **Tags:** NFT, Digital Art
 **Description:** An ongoing NFT collection in which each letter of the alphabet becomes a collectible artwork. The collection applies the Leroy Brothers' critical lens to the blockchain space, examining how NFTs simultaneously democratize and commodify artistic creation. Each letter is a statement: art in its simplest alphabetical form entering the pixelated realm. The project is both a visually striking series and an incisive critique of the speculative, hype-driven mechanics of the NFT market. It raises the question: what makes one letter more valuable than another — rarity, aesthetic appeal, or the whims of a market driven by herd mentality?
 
 ### GIF it to me (2021)
-**URL:** https://leroybrothers.com/projects/gif-it-to-me
+**URL:** https://www.leroybrothers.com/project/gif-it-to-me
 **Tags:** Digital Art, Generative
 **Description:** An automated extension of the Witness Your World platform, generating GIFs from the platform's data stream to document the era's dominant mode of digital communication. By 2021, the GIF had evolved into a universal emotional shorthand — a compression of complex feeling into looping, shareable fragments. The project argues that widespread GIF adoption represents a mass outsourcing of affect: users no longer express emotion but select from a pre-curated menu of performative gestures. The loop format itself — no beginning, no end — encapsulates the "stuckness" of the modern condition: the endless scroll, the repetitive news cycle, the recursive nature of online discourse. The work archives the moment humanity began to think in loops.
 
 ### Witness Your World (2017–2019)
-**URL:** https://leroybrothers.com/projects/witness-your-world
+**URL:** https://www.leroybrothers.com/project/witness-your-world
 **Tags:** Participatory Art, Installation
 **Description:** A large-scale, long-running participatory project in which audiences submit images and testimonies that are processed by an algorithm and transformed into collective artworks. The platform produces new artworks every 100 hours by consolidating the highest-voted user submissions. The project dismantles conventional authorship by replacing the singular artistic vision with a collective consciousness. It champions immediacy and spontaneity over curated narratives, creating a mirror of contemporary society in real time. Exhibited internationally including solo shows in Milan, Antwerp, Saint Petersburg, Vladivostok, Moscow, and Brussels.
 
 ### The Kiss (2013–ongoing)
-**URL:** https://leroybrothers.com/projects/the-kiss
+**URL:** https://www.leroybrothers.com/project/the-kiss
 **Tags:** Photography, Social Sculpture
 **Description:** An interactive social sculpture in which a marble pedestal invites gallery visitors to stand upon it and engage in an act of affection. Participants then share their moment on social media using #lbthekiss, turning platforms like Instagram and Facebook into permanent archives of intimate co-authored artworks. The work dissolves the traditional roles of artist and viewer — the observer becomes the artwork. It explores new pathways to immortality in the digital age: if stone and paint once eternalized moments, now hashtags and pixels preserve human narrative. The Kiss is a meditation on connection, legacy, and the desire for permanence in an impermanent world.
 
 ### The Unexpected Fall of Celebrity Culture (2012)
-**URL:** https://leroybrothers.com/projects/the-unexpected-fall-of-celebrity-culture
+**URL:** https://www.leroybrothers.com/project/celebrity-culture
 **Tags:** Mixed Media, Installation
 **Description:** A critical examination of celebrity culture's transformation in the social media era. The project featured photographs of ordinary people wearing celebrity masks — paper cutouts of famous faces — accompanied by fictional text narratives written by amateur writers commissioned via Fiverr.com. Two conflicting interpretations accompanied each photograph, underscoring the relativity of truth in an era of alternative facts and fake news. The project predicted the rise of influencer culture and the democratization and subsequent devaluation of public attention. It raises questions about who has the authority to narrate a story and whether art can be crowdsourced.
 
 ### Art For Money, Money For Art (2012)
-**URL:** https://leroybrothers.com/projects/art-for-money-money-for-art
+**URL:** https://www.leroybrothers.com/project/art-money
 **Tags:** Sculpture, Installation
 **Description:** A series of three sculptural works examining economic archetypes in the tradition of Jean de la Fontaine's fables: The Saver (the squirrel, representing prudence and hoarding gold coins), The Golddigger (the blind mole, representing ambition without vision), and Elfi — the poor little rich Pig (the shattered piggy bank, representing unchecked consumerism and materialism). Created in the aftermath of the 2008 financial crisis, the installation examines the complex, codependent relationship between art and money, asking: can art thrive without the lubricant of money? And does the world of finance find its humanity in art?
 
 ### BDR-tst (2011)
-**URL:** https://leroybrothers.com/projects/bdr-tst
+**URL:** https://www.leroybrothers.com/project/bd-rtst
 **Tags:** Social Media Art
 **Description:** A custom social media platform built by Leroy Brothers in which registered users uploaded photos and short messages and voted on each other's contributions. Top users received extraordinary rewards: they were flown to exhibitions with hotel accommodations, becoming the "star artist of the moment," and were immortalized in large-scale paintings. The project explored the mechanics of algorithmic fame, questioning whether artworks could be created without the intervention of the artist. It exposed the cult of personality in the connected age and challenged the gallery system as mediator between art and audience.
 
 ### Symbiotic Cloud Intelligence (2011)
-**URL:** https://leroybrothers.com/projects/symbiotic-cloud-intelligence
+**URL:** https://www.leroybrothers.com/project/symbiotic-cloud
 **Tags:** Installation, Sculpture
 **Description:** Presented at Art Beijing, this installation featured a marble brain — a classical form infused with computer drawings, heat sinks, and computer chips moving with the fluidity of insects. The work explored the emerging relationship between cloud computing, artificial intelligence, and artistic creation, anticipating the current AI art revolution by over a decade. The marble brain bridges ancient artistry and cutting-edge technology, serving as a philosophical meditation on collective intelligence, individuality, and the quality of information in the digital age. Computer chips as individual data nodes mirror insect colony behavior — each contributing to a vast, interconnected digital hive.
 
 ### How To Be A Successful Contemporary Artist From A To Z (2011)
-**URL:** https://leroybrothers.com/projects/how-to-be-a-successful-contemporary-artist
+**URL:** https://www.leroybrothers.com/project/successful-artist
 **Tags:** Installation, Publication
 **Description:** A book and gallery installation consisting of 26 pencil drawings (one per letter of the alphabet) displayed in a gallery space with a pallet of books visitors could take. The publication is a satirical self-help guide that dissects the unwritten rules, social dynamics, and market forces determining artistic success. Modeled after the format of self-help books and echoing Andy Warhol's "The Philosophy of Andy Warhol (From A to B and Back Again)," it walks a tightrope between earnest advice and biting critique of art-world commercialization. Endorsed by Wim Delvoye, who expressed regret that such a guide did not exist during his formative years. Presented at Art Labor Gallery, Shanghai.
 
 ### Axel King (2010)
-**URL:** https://leroybrothers.com/projects/axel-king
+**URL:** https://www.leroybrothers.com/project/axel-king
 **Tags:** Conceptual Art
 **Description:** A conceptual project staging the existence of a fictional artist named Axel King, whose artworks were generated through crowdsourced participation from internet users, with physical execution left to anonymous artist assistants. Axel King operated within real art world contexts — winning an award from the Liedts-Meesen Foundation — despite never existing. The project exposes how networks can manufacture artistic identity, distribute authorship across a crowd, and stage the cult of the superstar artist. It raises fundamental questions about creativity, ownership, and what constitutes artistic identity in the digital age.
 
 ### Lernaean Strouthion (2010)
-**URL:** https://leroybrothers.com/projects/lernaean-strouthion
+**URL:** https://www.leroybrothers.com/project/lernaean-strouthion
 **Tags:** Sculpture, Installation
 **Description:** A monumental bronze sculpture drawing from Greek mythology to create contemporary chimeras reflecting the hybrid, fragmented nature of modern digital identity. Exhibited at the Shanghai World Expo Jing An Sculpture Park alongside works by Gao Brothers, Jan Fabre, and Wim Delvoye. The project merged classical mythological narrative with contemporary concerns about selfhood in the digital age.
 
 ### Dafen Docu Ink Painting (2008)
-**URL:** https://leroybrothers.com/projects/dafen-docu-ink-painting
+**URL:** https://www.leroybrothers.com/project/dafen-docu
 **Tags:** Documentary, Painting
 **Description:** An immersive documentary project investigating Dafen Village, China's renowned oil painting reproduction hub where over 60% of the world's commercial oil paintings are produced. The project examined the boundaries between original art and reproduction, questioning concepts of authenticity, artistic labor, and value in the global art market.
 
 ### Artmann (2004–2006)
-**URL:** https://leroybrothers.com/projects/artmann
+**URL:** https://www.leroybrothers.com/project/artmann
 **Tags:** Conceptual Art, Installation
 **Description:** An art project functioning simultaneously as a gallery, an art trend watcher, and a production studio. Concepts were digitally designed and then physically produced by outsourced painters from Dafen Village, China. The project questions the roles of gallery, executor, audience, and creator by mixing and disrupting them. Includes a notable collaboration with Luc De Vos, frontman of Belgian band Gorky, who produced a painting series for Artmann Gallery, Ghent. The project asks: is artistic value in the conception, the physical execution, or somewhere in between? "As in fashion, collectors follow trends in the art world. So why not create our own art collections?" — Leroy Brothers
 
 ### MySpace Portrait Paintings (2003–2006)
-**URL:** https://leroybrothers.com/projects/myspace-portrait-paintings
+**URL:** https://www.leroybrothers.com/project/myspace-portraits
 **Tags:** Painting, Social Media Art
 **Description:** A pioneering series in which Leroy Brothers sourced personal data posted publicly by MySpace users — photos, texts, and profile information — and transformed them into physical paintings and videos, which were then reposted onto the subjects' own pages. The project was one of the first artworks to confront users with the implications of online self-disclosure, predating mainstream debates about data privacy, consent, and digital voyeurism by years. It documented the birth of social media self-presentation and the selfie as a mode of identity construction.
 
 ### Brand Art (1999–2003)
-**URL:** https://leroybrothers.com/projects/brand-art
+**URL:** https://www.leroybrothers.com/project/brand-your-lifestyle
 **Tags:** Conceptual Art, Mixed Media
 **Description:** A series of advertisements presenting artworks as if conceived by a luxury brand — sunglasses, fragrances, jewelry — designed and produced solely to exist within glossy commercial images. The project inverts the traditional creative process: the advertisement is the raison d'être, not the product. Drawing on Baudrillard's concept of the simulacrum, Brand Art exposes the art market's corporatization — the trading of blue-chip art as asset-class luxury goods. The project introduced the Leroy + Leroy logo, which became the collective's signature. "In 1999, we created a series of adverts as a device to promote our paintings, and these in turn became artworks." — Leroy Brothers
 
 ### Leroy + Leroy (1997–2002)
-**URL:** https://leroybrothers.com/projects/leroy-leroy
+**URL:** https://www.leroybrothers.com/project/leroy-leroy
 **Tags:** Painting
 **Description:** The founding body of work in which the two brothers painted simultaneously on the same large-format canvases — a process described as "a dialogue using paint instead of words," like a game of chess without speaking. Inspired by Julian Schnabel's film Basquiat, the paintings are expressionist, frenetic, and spontaneous, mixing abstraction and figuration with collage, multilingual text fragments, and dominant blues, oranges, and reds. Described by the Director of the International Centre for Contemporary Art (CIAC) as close to "Figuration Libre," with affinities to Jean-Michel Basquiat and Michel Macréau. Exhibited at Carte Blanche, CIAC, Carros (2002). "No restrictions. No proscriptions. Everything is allowed." — Exhibition catalogue, Carte Blanche at CIAC
 
@@ -113,7 +128,9 @@ The collective was founded in Belgium in 1997, inspired by Julian Schnabel's fil
 ## Selected Exhibitions
 
 ### Solo Shows (selected)
-- 2024 — Presenting Arora Vale, Toile Blanche Contemporary, Saint-Paul de Vence
+- 2026 — Toile Blanche Session 13: Generative Institution, Toile Blanche Contemporary, Saint-Paul de Vence (19 Dec 2026 to 28 Feb 2027)
+- 2026 — Generative Institution: Protocols & Archival Logs, Galerie Podgorny, Saint-Paul de Vence (15 to 20 Dec 2026)
+- 2024 — Toile Blanche Session 1: Presenting Arora Vale, Toile Blanche Contemporary, Saint-Paul de Vence
 - 2021 — Segmented Realities, IFA Gallery, Brussels
 - 2020 — Be Part of Art, VINCI, Brussels
 - 2019 — Variations on an Existing Theme, Lightroom 35, Ghent
@@ -135,6 +152,7 @@ The collective was founded in Belgium in 1997, inspired by Julian Schnabel's fil
 - 2002 — Carte Blanche, CIAC, Carros
 
 ### Group Shows (selected)
+- 2026 — Year End Show, Galerie Podgorny, Saint-Paul de Vence (December 2026)
 - 2017 — S-T-ARTS: Innovation at the nexus of Science, Technology & Arts, DG Connect (European Commission), Brussels
 - 2017 — Ghost, STUK Leuven & Recyclart Art Center, Brussels
 - 2017 — Jacobus, Church of Saint Jacobs, Ghent
@@ -163,11 +181,21 @@ The collective was founded in Belgium in 1997, inspired by Julian Schnabel's fil
 - **2021** — NFT Collection begins; GIF it to me
 - **2023** — Arora Vale: AI artist persona collaboration begins
 - **2025** — Uncanny Council: five AIs in endless autonomous conversation
+- **2026** — Toile Blanche designated an institutional readymade (30 April 2026)
 
 ---
 
 ## Site Structure
 
-- **Home / All Projects:** https://leroybrothers.com — full project archive organized by decade (2020s, 2010s, 2000s, 1990s)
-- **About:** https://leroybrothers.com/about — biography, philosophy, selected exhibitions, timeline
-- **Individual project pages:** https://leroybrothers.com/projects/[project-slug]
+- **Home:** https://www.leroybrothers.com — current work (Toile Blanche, its six logs and three legal instruments), then the full archive by decade
+- **About:** https://www.leroybrothers.com/about — biography, philosophy, selected exhibitions, timeline
+- **Individual project pages:** https://www.leroybrothers.com/project/[project-slug]
+
+
+---
+
+## Contact
+
+hello@leroybrothers.com
+Portfolio (PDF): https://www.leroybrothers.com/downloads/leroy-brothers-toile-blanche-portfolio.pdf
+Available works: https://www.toileblanchecontemporary.com

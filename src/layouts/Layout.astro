@@ -14,12 +14,12 @@ interface Props {
   preloadImage?: string;
 }
 
-const { title = "Leroy Brothers | Contemporary Art", description = "Belgian art practice. AI art, digital culture, and institutional work since 1997. Arora Vale, Witness Your World, MySpace Portraits, Toile Blanche.", ogImage, preloadImage } = Astro.props;
+const { title = "Leroy Brothers | Contemporary Art", description = "Belgian art collective since 1997. Current work: Toile Blanche, a functioning hotel in Saint-Paul-de-Vence designated an institutional readymade in 2026.", ogImage, preloadImage } = Astro.props;
 const site = Astro.site ?? "https://www.leroybrothers.com";
 const canonicalURL = new URL(Astro.url.pathname, site);
 const imageUrl = ogImage
   ? ogImage.startsWith("http") ? ogImage : new URL(ogImage, site).href
-  : "https://www.leroybrothers.com/images/projects/witness-your-world/wyw-3.jpg";
+  : "https://www.leroybrothers.com/images/projects/toile-blanche/plaque-2026-04-30.png";
 ---
 
 <!doctype html>

@@ -5,12 +5,79 @@
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Frame-Options", "value": "DENY" },
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" },
-        { "key": "Content-Security-Policy", "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://plausible.io; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://*.supabase.co https://plausible.io; frame-ancestors 'none'; base-uri 'self'; form-action 'self';" }
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://plausible.io; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://*.supabase.co https://plausible.io; frame-ancestors 'none'; base-uri 'self'; form-action 'self';"
+        }
       ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/projects/nft-collection-a-to-z",
+      "destination": "/project/nft-collection",
+      "permanent": true
+    },
+    {
+      "source": "/projects/the-unexpected-fall-of-celebrity-culture",
+      "destination": "/project/celebrity-culture",
+      "permanent": true
+    },
+    {
+      "source": "/projects/art-for-money-money-for-art",
+      "destination": "/project/art-money",
+      "permanent": true
+    },
+    {
+      "source": "/projects/bdr-tst",
+      "destination": "/project/bd-rtst",
+      "permanent": true
+    },
+    {
+      "source": "/projects/symbiotic-cloud-intelligence",
+      "destination": "/project/symbiotic-cloud",
+      "permanent": true
+    },
+    {
+      "source": "/projects/how-to-be-a-successful-contemporary-artist",
+      "destination": "/project/successful-artist",
+      "permanent": true
+    },
+    {
+      "source": "/projects/dafen-docu-ink-painting",
+      "destination": "/project/dafen-docu",
+      "permanent": true
+    },
+    {
+      "source": "/projects/myspace-portrait-paintings",
+      "destination": "/project/myspace-portraits",
+      "permanent": true
+    },
+    {
+      "source": "/projects/brand-art",
+      "destination": "/project/brand-your-lifestyle",
+      "permanent": true
+    },
+    {
+      "source": "/projects/:slug",
+      "destination": "/project/:slug",
+      "permanent": true
     }
   ]
 }
