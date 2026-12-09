@@ -331,9 +331,7 @@ const About = () => {
                 Saint-Paul de Vence, France
               </p>
               <a 
-                href="https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/"
-                target="_blank"
-                rel="noopener noreferrer"
+                href="/available"
                 className="inline-flex items-center gap-2 font-mono text-sm text-background/80 hover:text-background transition-colors"
               >
                 View Available Works

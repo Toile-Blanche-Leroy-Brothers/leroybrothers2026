@@ -190,9 +190,7 @@ const Footer = () => {
                 leroybrothers.com
               </a>
               <a 
-                href="https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/"
-                target="_blank"
-                rel="noopener noreferrer"
+                href="/available"
                 className="inline-flex items-center gap-2 text-sm text-background/70 hover:text-background transition-colors"
               >
                 Acquire Works
