@@ -1,0 +1,22 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import ProjectExplore from "@/views/ProjectExplore";
+import type { Project } from "@/data/projects";
+import { localizeProject } from "@/i18n/localize";
+import type { Lang } from "@/i18n";
+
+interface Props { lang: Lang; project: Project }
+const { lang } = Astro.props;
+const project = localizeProject(Astro.props.project, lang);
+const suffix = { en: "In-Depth", fr: "Note d'intention", nl: "Statement" }[lang];
+// The page text is only shown on the project page.
+const exploreProject = { ...project, projectPageContent: undefined };
+---
+
+<Layout
+  title={`${project.title}, ${suffix} | Leroy Brothers`}
+  description={project.tagline}
+  ogImage={project.thumbnail}
+>
+  <ProjectExplore project={exploreProject} lang={lang} client:load />
+</Layout>

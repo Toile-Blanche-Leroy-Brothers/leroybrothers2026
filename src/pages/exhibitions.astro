@@ -1,14 +1,5 @@
 ---
-import Layout from "@/layouts/Layout.astro";
-import Exhibitions from "@/views/Exhibitions";
-import { projects } from "@/data/projects";
-
-const projectTitles = Object.fromEntries(projects.map((p) => [p.slug, p.title]));
+import Page from "@/views/pages/ExhibitionsPage.astro";
 ---
 
-<Layout
-  title="Exhibitions | Leroy Brothers"
-  description="Leroy Brothers exhibitions since 1997: MMOMA Moscow, Spazio Borgogno Milan, City Triennale Hasselt, Pukkelpop, IFA Gallery Brussels, Toile Blanche. Installation views and visitors."
->
-  <Exhibitions projectTitles={projectTitles} client:load />
-</Layout>
+<Page lang="en" />

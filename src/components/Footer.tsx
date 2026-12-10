@@ -2,8 +2,13 @@ import { useState } from "react";
 import { ArrowRight, Instagram, ShoppingCart } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 import ContactDialog from "./ContactDialog";
+import { localizePath, type Lang } from "@/i18n";
+import { useUI } from "@/i18n/ui";
 
-const Footer = () => {
+const Footer = ({ lang = "en" }: { lang?: Lang }) => {
+  const t = useUI(lang);
+  const f = t.footer;
+  const L = (p: string) => localizePath(p, lang);
   const [firstName, setFirstName] = useState("");
   const [email, setEmail] = useState("");
   const [subscribed, setSubscribed] = useState(false);
@@ -35,20 +40,20 @@ const Footer = () => {
         setFirstName("");
         setEmail("");
       } else {
-        const displayMessage = message ?? "Something went wrong. Please try again.";
+        const displayMessage = message ?? f.genericError;
         setError(displayMessage);
         toast({
-          title: res.status === 422 || res.status === 400 ? "Already subscribed" : "Error",
+          title: res.status === 422 || res.status === 400 ? f.alreadySubscribed : f.error,
           description: displayMessage,
           variant: res.status >= 500 ? "destructive" : "default",
         });
       }
     } catch (err) {
       console.error("Subscription error:", err);
-      const displayMessage = "Network error. Please check your connection and try again.";
+      const displayMessage = f.networkError;
       setError(displayMessage);
       toast({
-        title: "Error",
+        title: f.error,
         description: displayMessage,
         variant: "destructive",
       });
@@ -65,20 +70,20 @@ const Footer = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24 items-center">
             <div>
               <span className="font-mono text-xs uppercase tracking-[0.3em] text-background/50 block mb-4">
-                Studio Letter
+                {f.studioLetter}
               </span>
               <h3 className="font-display text-3xl md:text-4xl font-bold mb-4">
-                One work. One story. Once a month.
+                {f.headline}
               </h3>
               <p className="text-background/60 text-sm max-w-md">
-                Written by the studio. New works, editions and exhibitions, sent to subscribers before they are public.
+                {f.intro}
               </p>
             </div>
             
             <div>
               {subscribed ? (
                 <div className="font-mono text-sm text-background/80">
-                  ✓ You're subscribed. We'll send updates on new work and exhibitions.
+                  {f.subscribed}
                 </div>
               ) : (
                 <>
@@ -95,7 +100,7 @@ const Footer = () => {
                       autoComplete="given-name"
                       value={firstName}
                       onChange={(e) => setFirstName(e.target.value)}
-                      placeholder="First name"
+                      placeholder={f.firstName}
                       className="flex-1 min-w-0 bg-transparent border border-background/30 px-6 py-4 font-mono text-sm text-background placeholder:text-background/40 focus:outline-none focus:border-background transition-colors"
                     />
                     <input
@@ -104,7 +109,7 @@ const Footer = () => {
                       autoComplete="email"
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
-                      placeholder="Email"
+                      placeholder={f.email}
                       className="flex-1 min-w-0 bg-transparent border border-background/30 px-6 py-4 font-mono text-sm text-background placeholder:text-background/40 focus:outline-none focus:border-background transition-colors"
                       required
                     />
@@ -114,7 +119,7 @@ const Footer = () => {
                     disabled={isLoading}
                     className="inline-flex items-center justify-center gap-3 font-mono text-xs uppercase tracking-[0.25em] border border-background px-8 py-4 hover:bg-background hover:text-foreground transition-all duration-500 disabled:opacity-50"
                   >
-                    {isLoading ? "..." : "Subscribe"}
+                    {isLoading ? "..." : f.subscribe}
                     <ArrowRight className="w-4 h-4" />
                   </button>
                 </form>
@@ -130,43 +135,43 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 md:gap-8">
           {/* Brand */}
           <div className="md:col-span-2">
-            <a href="/" className="font-display text-2xl font-bold uppercase tracking-[0.1em] block mb-6">
+            <a href={L("/")} className="font-display text-2xl font-bold uppercase tracking-[0.1em] block mb-6">
               Leroy Brothers
             </a>
             <p className="text-sm text-background/60 leading-relaxed max-w-sm">
-              Identity, technology, and the mechanisms of the art world since 1997.
+              {f.tagline}
             </p>
           </div>
 
           {/* Navigation */}
           <div>
             <span className="font-mono text-xs uppercase tracking-[0.3em] text-background/50 block mb-6">
-              Navigate
+              {f.navigate}
             </span>
             <nav className="flex flex-col gap-4">
               <a 
-                href="/" 
+                href={L("/")} 
                 className="text-sm text-background/70 hover:text-background transition-colors"
               >
-                The Archive
+                {t.nav.archive}
               </a>
               <a 
-                href="/press" 
+                href={L("/press")} 
                 className="text-sm text-background/70 hover:text-background transition-colors"
               >
-                Press &amp; Texts
+                {t.nav.press}
               </a>
               <a 
-                href="/exhibitions" 
+                href={L("/exhibitions")} 
                 className="text-sm text-background/70 hover:text-background transition-colors"
               >
-                Exhibitions
+                {t.nav.exhibitions}
               </a>
               <a 
-                href="/about" 
+                href={L("/about")} 
                 className="text-sm text-background/70 hover:text-background transition-colors"
               >
-                The Practice
+                {t.nav.practice}
               </a>
             </nav>
           </div>
@@ -174,10 +179,10 @@ const Footer = () => {
           {/* Contact */}
           <div>
             <span className="font-mono text-xs uppercase tracking-[0.3em] text-background/50 block mb-6">
-              Connect
+              {f.connect}
             </span>
             <div className="flex flex-col gap-4">
-              <ContactDialog>
+              <ContactDialog lang={lang}>
                 <button className="text-sm text-background/70 hover:text-background transition-colors font-mono text-left">
                   hello@leroybrothers.com
                 </button>
@@ -191,10 +196,10 @@ const Footer = () => {
                 leroybrothers.com
               </a>
               <a 
-                href="/available"
+                href={L("/available")}
                 className="inline-flex items-center gap-2 text-sm text-background/70 hover:text-background transition-colors"
               >
-                Acquire Works
+                {f.acquireWorks}
                 <ShoppingCart className="w-[18px] h-[18px]" strokeWidth={2.5} />
               </a>
               <a 
@@ -203,7 +208,7 @@ const Footer = () => {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 text-sm text-background/70 hover:text-background transition-colors"
               >
-                Follow us
+                {f.followUs}
                 <Instagram className="w-5 h-5" strokeWidth={2.5} />
               </a>
             </div>
@@ -213,7 +218,7 @@ const Footer = () => {
         {/* Bottom Bar */}
         <div className="mt-20 pt-8 border-t border-background/10">
           <p className="font-mono text-xs text-background/40">
-            © {new Date().getFullYear()} Leroy Brothers. All rights reserved.
+            © {new Date().getFullYear()} Leroy Brothers. {f.rights}
           </p>
         </div>
       </div>

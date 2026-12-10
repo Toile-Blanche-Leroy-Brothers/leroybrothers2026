@@ -1,0 +1,12 @@
+---
+import Page from "@/views/pages/ProjectPage.astro";
+import { projects } from "@/data/projects";
+import { translatedLangs, type Lang } from "@/i18n";
+
+export function getStaticPaths() {
+  return translatedLangs.flatMap((lang) => projects.map((project) => ({ params: { lang, slug: project.slug }, props: { project } })));
+}
+const lang = Astro.params.lang as Lang;
+---
+
+<Page lang={lang} project={Astro.props.project} />

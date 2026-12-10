@@ -1,0 +1,12 @@
+---
+import Page from "@/views/pages/ExhibitionPage.astro";
+import { exhibitionsWithPhotos } from "@/data/exhibitions";
+import { translatedLangs, type Lang } from "@/i18n";
+
+export function getStaticPaths() {
+  return translatedLangs.flatMap((lang) => exhibitionsWithPhotos.map((exhibition) => ({ params: { lang, slug: exhibition.slug }, props: { exhibition } })));
+}
+const lang = Astro.params.lang as Lang;
+---
+
+<Page lang={lang} exhibition={Astro.props.exhibition} />

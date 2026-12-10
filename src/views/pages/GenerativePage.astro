@@ -1,0 +1,135 @@
+---
+// Exhibition page: Generative Institution, December 2026. Add installation views to `views` once photographed.
+import Layout from "@/layouts/Layout.astro";
+import { localizePath, type Lang } from "@/i18n";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const L = (p: string) => localizePath(p, lang);
+
+const copy = {
+  en: {
+    metaDescription: "Leroy Brothers, Generative Institution: Protocols & Archival Logs. Exhibition in two parts at Galerie Podgorny and Toile Blanche Contemporary, Saint-Paul-de-Vence, December 2026.",
+    label: "Exhibition in two parts · December 2026",
+    intro: "The first presentation of works extracted from Toile Blanche, the hotel Leroy Brothers designated an institutional readymade on 30 April 2026. Bronze casts of objects left behind by guests, wine sediment, garden waste: the protocols and archival logs of an institution that keeps running while it is exhibited.",
+    partOne: "Part one",
+    partTwo: "Part two",
+    datesOne: "15 to 20 December 2026",
+    datesTwo: "From 19 December 2026",
+    evening: "Saturday 19 December: the full show in one evening",
+    afterShow: "RAD/ART after-show, Toile Blanche Winter Bar",
+    time: (a: string, b: string) => `${a} to ${b}`,
+    routeA: "Part of the",
+    routeB: "contemporary art route.",
+    works: "Works",
+    captions: ["Artifacts Table III: Book / Adapter / Espadrille, 2026", "Artifacts Table III, top view"],
+    logsButton: "Toile Blanche: the six logs",
+    available: "Available Works",
+  },
+  fr: {
+    metaDescription: "Leroy Brothers, Generative Institution: Protocols & Archival Logs. Exposition en deux volets à la Galerie Podgorny et à Toile Blanche Contemporary, Saint-Paul-de-Vence, décembre 2026.",
+    label: "Exposition en deux volets · Décembre 2026",
+    intro: "Première présentation des œuvres extraites de Toile Blanche, l'hôtel que Leroy Brothers ont désigné ready-made institutionnel le 30 avril 2026. Moulages en bronze d'objets oubliés par les clients, sédiments de vin, déchets du jardin : les protocoles et les journaux d'archive d'une institution qui continue de fonctionner pendant qu'on l'expose.",
+    partOne: "Premier volet",
+    partTwo: "Second volet",
+    datesOne: "Du 15 au 20 décembre 2026",
+    datesTwo: "À partir du 19 décembre 2026",
+    evening: "Samedi 19 décembre : toute l'exposition en une soirée",
+    afterShow: "After-show RAD/ART, Winter Bar de Toile Blanche",
+    time: (a: string, b: string) => `${a.replace(":", "h")} à ${b.replace(":", "h")}`,
+    routeA: "Dans le cadre du parcours d'art contemporain",
+    routeB: ".",
+    works: "Œuvres",
+    captions: ["Artifacts Table III: Book / Adapter / Espadrille, 2026", "Artifacts Table III, vue de dessus"],
+    logsButton: "Toile Blanche : les six logs",
+    available: "Œuvres disponibles",
+  },
+  nl: {
+    metaDescription: "Leroy Brothers, Generative Institution: Protocols & Archival Logs. Tentoonstelling in twee delen in Galerie Podgorny en Toile Blanche Contemporary, Saint-Paul-de-Vence, december 2026.",
+    label: "Tentoonstelling in twee delen · December 2026",
+    intro: "De eerste presentatie van werken onttrokken aan Toile Blanche, het hotel dat Leroy Brothers op 30 april 2026 tot institutionele readymade verklaarden. Bronzen afgietsels van voorwerpen die gasten achterlieten, wijnbezinksel, tuinafval: de protocollen en archieflogs van een instelling die blijft draaien terwijl ze wordt tentoongesteld.",
+    partOne: "Deel één",
+    partTwo: "Deel twee",
+    datesOne: "15 tot 20 december 2026",
+    datesTwo: "Vanaf 19 december 2026",
+    evening: "Zaterdag 19 december: de hele tentoonstelling op één avond",
+    afterShow: "RAD/ART-aftershow, Winter Bar van Toile Blanche",
+    time: (a: string, b: string) => `${a} tot ${b}`,
+    routeA: "Onderdeel van de",
+    routeB: "route voor hedendaagse kunst.",
+    works: "Werken",
+    captions: ["Artifacts Table III: Book / Adapter / Espadrille, 2026", "Artifacts Table III, bovenaanzicht"],
+    logsButton: "Toile Blanche: de zes logs",
+    available: "Beschikbare werken",
+  },
+}[lang];
+
+const views: { src: string; caption: string }[] = [
+  { src: "/images/projects/toile-blanche/works/installation-artifacts-table-iii-front.jpg", caption: copy.captions[0] },
+  { src: "/images/projects/toile-blanche/works/installation-artifacts-table-iii-top.jpg", caption: copy.captions[1] },
+];
+---
+
+<Layout
+  title="Generative Institution: Protocols & Archival Logs | Leroy Brothers"
+  description={copy.metaDescription}
+  ogImage="/images/projects/toile-blanche/works/installation-artifacts-table-iii-top.jpg"
+>
+  <section class="px-6 md:px-12 pt-32 pb-16 md:pt-40 md:pb-24">
+    <div class="max-w-content mx-auto">
+      <span class="font-mono text-xs uppercase tracking-[0.3em] text-muted-foreground block mb-6">{copy.label}</span>
+      <h1 class="font-display text-5xl md:text-7xl font-bold tracking-tight mb-4">Generative Institution</h1>
+      <p class="font-display text-2xl md:text-3xl text-muted-foreground mb-12">Protocols &amp; Archival Logs</p>
+      <p class="max-w-2xl text-lg md:text-xl leading-relaxed">
+        {copy.intro}
+      </p>
+    </div>
+  </section>
+
+  <section class="px-6 md:px-12 pb-24">
+    <div class="max-w-content mx-auto grid grid-cols-1 md:grid-cols-2 gap-px bg-border border border-border">
+      <div class="bg-background p-8 md:p-12">
+        <span class="font-mono text-xs uppercase tracking-[0.3em] text-muted-foreground block mb-4">{copy.partOne}</span>
+        <h2 class="font-display text-3xl font-semibold mb-2">Galerie Podgorny</h2>
+        <p class="text-lg">{copy.datesOne}</p>
+        <p class="text-muted-foreground">Saint-Paul-de-Vence</p>
+      </div>
+      <div class="bg-background p-8 md:p-12">
+        <span class="font-mono text-xs uppercase tracking-[0.3em] text-muted-foreground block mb-4">{copy.partTwo}</span>
+        <h2 class="font-display text-3xl font-semibold mb-2">Toile Blanche Contemporary</h2>
+        <p class="text-lg">{copy.datesTwo}</p>
+        <p class="text-muted-foreground">Saint-Paul-de-Vence · Toile Blanche Session 13</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="px-6 md:px-12 pb-24">
+    <div class="max-w-content mx-auto">
+      <h2 class="font-mono text-xs uppercase tracking-[0.3em] text-muted-foreground mb-8">{copy.evening}</h2>
+      <div class="divide-y divide-border border-y border-border">
+        <div class="flex justify-between py-5 text-lg"><span>Galerie Podgorny</span><span class="font-mono">{copy.time("16:00", "18:00")}</span></div>
+        <div class="flex justify-between py-5 text-lg"><span>Toile Blanche Contemporary</span><span class="font-mono">{copy.time("18:00", "20:00")}</span></div>
+        <div class="flex justify-between py-5 text-lg"><span>{copy.afterShow}</span><span class="font-mono">{copy.time("19:00", "21:00")}</span></div>
+      </div>
+      <p class="text-sm text-muted-foreground mt-6">{copy.routeA} <a href="https://radart.net/" target="_blank" rel="noopener noreferrer" class="underline">RAD/ART</a>{copy.routeB.startsWith(".") ? copy.routeB : ` ${copy.routeB}`}</p>
+    </div>
+  </section>
+
+  <section class="px-6 md:px-12 pb-24">
+    <div class="max-w-content mx-auto">
+      <h2 class="font-mono text-xs uppercase tracking-[0.3em] text-muted-foreground mb-8">{copy.works}</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
+        {views.map((v) => (
+          <figure>
+            <div class="aspect-[4/3] bg-muted overflow-hidden"><img src={v.src} alt={v.caption} loading="lazy" class="w-full h-full object-cover" /></div>
+            <figcaption class="font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground mt-3">{v.caption}</figcaption>
+          </figure>
+        ))}
+      </div>
+      <div class="flex flex-col sm:flex-row gap-4">
+        <a href={L("/project/toile-blanche")} class="btn-museum inline-flex justify-center"><span>{copy.logsButton}</span></a>
+        <a href={L("/available")} class="btn-museum inline-flex justify-center"><span>{copy.available}</span></a>
+      </div>
+    </div>
+  </section>
+</Layout>

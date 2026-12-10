@@ -1,0 +1,33 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import About from "@/views/About";
+import { getLocalizedExhibitions } from "@/i18n/localize";
+import type { Lang } from "@/i18n";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+
+const meta = {
+  en: {
+    title: "The Practice | Leroy Brothers",
+    description: "Leroy Brothers: Belgian art collective working on identity, technology and the mechanisms of the art world since 1997. Since 2026: Toile Blanche, an institutional readymade. Bio, exhibitions, portfolio.",
+  },
+  fr: {
+    title: "La pratique | Leroy Brothers",
+    description: "Leroy Brothers : collectif d'artistes belge qui travaille sur l'identité, la technologie et les mécanismes du monde de l'art depuis 1997. Depuis 2026 : Toile Blanche, un ready-made institutionnel. Biographie, expositions, portfolio.",
+  },
+  nl: {
+    title: "De praktijk | Leroy Brothers",
+    description: "Leroy Brothers: Belgisch kunstenaarscollectief dat sinds 1997 werkt rond identiteit, technologie en de mechanismen van de kunstwereld. Sinds 2026: Toile Blanche, een institutionele readymade. Biografie, tentoonstellingen, portfolio.",
+  },
+}[lang];
+
+const byYearDesc = (a: { year: string }, b: { year: string }) => parseInt(b.year) - parseInt(a.year);
+const all = getLocalizedExhibitions(lang);
+const solo = all.filter((e) => e.type === "solo").sort(byYearDesc);
+const group = all.filter((e) => e.type === "group").sort(byYearDesc);
+---
+
+<Layout title={meta.title} description={meta.description}>
+  <About lang={lang} soloExhibitions={solo} groupExhibitions={group} client:load />
+</Layout>

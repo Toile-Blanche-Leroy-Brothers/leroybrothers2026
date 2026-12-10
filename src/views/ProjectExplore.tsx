@@ -1,22 +1,32 @@
 import { motion } from "framer-motion";
-import { getProjectBySlug } from "@/data/projects";
+import type { Project } from "@/data/projects";
+import { localizePath, type Lang } from "@/i18n";
 import { ArrowLeft } from "lucide-react";
 
+const copy = {
+  en: { notFound: "Project not found", backArchive: "Back to Archive", back: "Back to Project", critical: "Critical Writing", englishOnly: "", details: "View Gallery & Details" },
+  fr: { notFound: "Projet introuvable", backArchive: "Retour aux archives", back: "Retour au projet", critical: "Textes critiques", englishOnly: "Les textes critiques sont publiés dans leur langue originale, l'anglais.", details: "Galerie et détails" },
+  nl: { notFound: "Project niet gevonden", backArchive: "Terug naar het archief", back: "Terug naar het project", critical: "Kritische teksten", englishOnly: "De kritische teksten staan in hun oorspronkelijke taal, het Engels.", details: "Galerij en details" },
+};
+
 interface ProjectExploreProps {
-  slug?: string;
+  /** The project, already merged with its translation on the server */
+  project?: Project;
+  lang?: Lang;
 }
 
-const ProjectExplore = ({ slug: slugProp }: ProjectExploreProps) => {
-  const slug = slugProp ?? "";
-  const project = slug ? getProjectBySlug(slug) : undefined;
+const ProjectExplore = ({ project, lang = "en" }: ProjectExploreProps) => {
+  const c = copy[lang];
+  const L = (p: string) => localizePath(p, lang);
+  const slug = project?.slug ?? "";
 
   if (!project) {
     return (
       <section className="px-6 md:px-12 pt-32 pb-16">
         <div className="max-w-content mx-auto">
-          <h1>Project not found</h1>
-          <a href="/" className="text-muted-foreground hover:text-foreground">
-            ← Back to Archive
+          <h1>{c.notFound}</h1>
+          <a href={L("/")} className="text-muted-foreground hover:text-foreground">
+            ← {c.backArchive}
           </a>
         </div>
       </section>
@@ -37,11 +47,11 @@ const ProjectExplore = ({ slug: slugProp }: ProjectExploreProps) => {
       >
         <div className="max-w-3xl mx-auto">
           <a 
-            href={`/project/${slug}`} 
+            href={L(`/project/${slug}`)} 
             className="inline-flex items-center gap-3 font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground hover:text-foreground transition-colors group"
           >
             <ArrowLeft className="w-4 h-4 transition-transform group-hover:-translate-x-1" />
-            Back to Project
+            {c.back}
           </a>
         </div>
       </motion.div>
@@ -84,8 +94,9 @@ const ProjectExplore = ({ slug: slugProp }: ProjectExploreProps) => {
                 </div>
                 <div className="border-t border-border pt-16">
                   <h2 className="font-display text-xl font-semibold uppercase tracking-[0.15em] text-muted-foreground mb-6">
-                    Critical Writing
+                    {c.critical}
                   </h2>
+                  {c.englishOnly && <p className="text-muted-foreground text-sm italic mb-8">{c.englishOnly}</p>}
                   {project.criticalWriting.map((entry, index) => (
                     <div key={index} className={index > 0 ? "mt-16 pt-16 border-t border-border" : ""}>
                       <p className="text-foreground/70 text-sm mb-6 leading-relaxed">
@@ -102,6 +113,7 @@ const ProjectExplore = ({ slug: slugProp }: ProjectExploreProps) => {
                         </p>
                       )}
                       <div 
+                        lang="en"
                         className="text-foreground/90 leading-relaxed text-lg whitespace-pre-line [&>strong]:font-bold"
                         dangerouslySetInnerHTML={{
                           __html: entry.text
@@ -156,11 +168,11 @@ const ProjectExplore = ({ slug: slugProp }: ProjectExploreProps) => {
           {/* Footer */}
           <footer className="mt-24 pt-12 border-t border-border">
             <a 
-              href={`/project/${slug}`} 
+              href={L(`/project/${slug}`)} 
               className="inline-flex items-center gap-3 font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground hover:text-foreground transition-colors group"
             >
               <ArrowLeft className="w-4 h-4 transition-transform group-hover:-translate-x-1" />
-              View Gallery & Details
+              {c.details}
             </a>
           </footer>
         </div>

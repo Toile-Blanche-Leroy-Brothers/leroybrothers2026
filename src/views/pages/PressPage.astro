@@ -1,0 +1,194 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import { publications, criticalTexts, press, videos } from "@/data/press";
+import { tr } from "@/i18n/localize";
+import { localizePath, type Lang } from "@/i18n";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const L = (p: string) => localizePath(p, lang);
+const t = tr(lang);
+
+const copy = {
+  en: {
+    metaTitle: "Press & Texts | Leroy Brothers",
+    metaDescription: "Publications, critical texts, interviews and video on Leroy Brothers, plus a press kit with portfolio and biography.",
+    label: "The Practice",
+    title: "Press & Texts",
+    intro: "Publications, critical texts, interviews and broadcasts. For press enquiries and high-resolution images, write to",
+    publications: "Publications",
+    critical: "Critical Texts",
+    englishNote: "",
+    pressInterviews: "Press & Interviews",
+    hotelA: "Articles on Leroy Brothers and on Toile Blanche as their work. The hotel's own coverage, more than 60 articles from Le Monde, the Financial Times, Le Figaro Magazine, Condé Nast Traveller and others, is on the",
+    hotelB: "Toile Blanche press page ↗",
+    broadcast: "Broadcast & Video",
+    kit: "Press Kit",
+    portfolio: "Portfolio (PDF)",
+    bio: "Biography & Exhibitions",
+    hd: "Request HD images",
+    hdSubject: "Press images",
+  },
+  fr: {
+    metaTitle: "Presse & textes | Leroy Brothers",
+    metaDescription: "Publications, textes critiques, entretiens et vidéos sur Leroy Brothers, et un dossier de presse avec portfolio et biographie.",
+    label: "La pratique",
+    title: "Presse & textes",
+    intro: "Publications, textes critiques, entretiens et émissions. Pour toute demande de presse et les images en haute définition, écrivez à",
+    publications: "Publications",
+    critical: "Textes critiques",
+    englishNote: "Les textes critiques sont publiés dans leur version originale anglaise, telle qu'elle figure dans la monographie de 2019.",
+    pressInterviews: "Presse & entretiens",
+    hotelA: "Articles sur Leroy Brothers et sur Toile Blanche en tant qu'œuvre. La couverture de l'hôtel lui-même, plus de 60 articles du Monde, du Financial Times, du Figaro Magazine, de Condé Nast Traveller et d'autres, se trouve sur la",
+    hotelB: "page presse de Toile Blanche ↗",
+    broadcast: "Télévision & vidéo",
+    kit: "Dossier de presse",
+    portfolio: "Portfolio (PDF, anglais)",
+    bio: "Biographie & expositions",
+    hd: "Demander les images HD",
+    hdSubject: "Images presse",
+  },
+  nl: {
+    metaTitle: "Pers & teksten | Leroy Brothers",
+    metaDescription: "Publicaties, kritische teksten, interviews en video over Leroy Brothers, en een perskit met portfolio en biografie.",
+    label: "De praktijk",
+    title: "Pers & teksten",
+    intro: "Publicaties, kritische teksten, interviews en uitzendingen. Voor persvragen en beelden in hoge resolutie, schrijf naar",
+    publications: "Publicaties",
+    critical: "Kritische teksten",
+    englishNote: "De kritische teksten staan in hun oorspronkelijke Engelse versie, zoals gepubliceerd in de monografie van 2019.",
+    pressInterviews: "Pers & interviews",
+    hotelA: "Artikels over Leroy Brothers en over Toile Blanche als hun werk. De berichtgeving over het hotel zelf, meer dan 60 artikels uit Le Monde, de Financial Times, Le Figaro Magazine, Condé Nast Traveller en andere, staat op de",
+    hotelB: "perspagina van Toile Blanche ↗",
+    broadcast: "Uitzendingen & video",
+    kit: "Perskit",
+    portfolio: "Portfolio (pdf, Engels)",
+    bio: "Biografie & tentoonstellingen",
+    hd: "HD-beelden aanvragen",
+    hdSubject: "Persbeelden",
+  },
+}[lang];
+
+const files = import.meta.glob("/src/content/texts/*.md", { query: "?raw", import: "default", eager: true }) as Record<string, string>;
+const hosted = (slug: string) => Boolean((files[`/src/content/texts/${slug}.md`] || "").replace(/^---\s*\n(?:---\s*\n)?/, "").trim());
+const label = "font-mono text-xs uppercase tracking-[0.3em] text-muted-foreground";
+const pubFormat = (p: (typeof publications)[number]) => t?.publications[p.title]?.format ?? p.format;
+const pubNote = (p: (typeof publications)[number]) => t?.publications[p.title]?.note ?? p.note;
+const linkLabel = (p: (typeof publications)[number], l: string) => t?.publications[p.title]?.links?.[l] ?? l;
+const textSummary = (x: (typeof criticalTexts)[number]) => t?.criticalTexts[x.slug]?.summary ?? x.summary;
+const textRole = (x: (typeof criticalTexts)[number]) => (x.authorRole ? t?.criticalTexts[x.slug]?.authorRole ?? x.authorRole : undefined);
+const pressSummary = (x: (typeof press)[number]) => t?.pressItems[x.outlet]?.summary ?? x.summary;
+const pressType = (x: (typeof press)[number]) => t?.pressItems[x.outlet]?.type ?? x.type;
+const videoNote = (v: (typeof videos)[number]) => t?.videos[v.youtubeId ?? v.vimeoId ?? ""] ?? v.note;
+---\s*\n(?:---\s*\n)?/, "").trim());
+const label = "font-mono text-xs uppercase tracking-[0.3em] text-muted-foreground";
+---
+
+<Layout title={copy.metaTitle} description={copy.metaDescription}>
+  <section class="px-6 md:px-12 pt-32 pb-16 md:pt-40 md:pb-24">
+    <div class="max-w-content mx-auto">
+      <span class={`${label} block mb-4`}>{copy.label}</span>
+      <h1 class="font-display text-5xl md:text-7xl font-bold tracking-tight mb-6">{copy.title}</h1>
+      <p class="text-lg md:text-xl text-muted-foreground max-w-2xl leading-relaxed">{copy.intro} <a href="mailto:hello@leroybrothers.com" class="underline">hello@leroybrothers.com</a>.</p>
+    </div>
+  </section>
+
+  <section class="px-6 md:px-12 pb-20">
+    <div class="max-w-content mx-auto">
+      <h2 class={`${label} border-t border-foreground pt-6 mb-10`}>{copy.publications}</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+        {publications.map((p) => (
+          <div>
+            <p class="font-mono text-xs text-muted-foreground mb-2">{p.year}</p>
+            <h3 class="font-display text-2xl font-semibold tracking-tight mb-2">{p.title}</h3>
+            <p class="text-sm text-muted-foreground mb-3">{p.publisher} · {pubFormat(p)}</p>
+            <p class="text-base mb-4">{pubNote(p)}</p>
+            <div class="flex flex-wrap gap-x-6 gap-y-2">
+              {p.links.map((l) => (
+                <a href={L(l.url)} target={l.url.startsWith("http") ? "_blank" : undefined} rel="noopener noreferrer" class="font-mono text-xs uppercase tracking-[0.2em] underline">{linkLabel(p, l.label)}{l.url.startsWith("http") ? " ↗" : ""}</a>
+              ))}
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="px-6 md:px-12 pb-20">
+    <div class="max-w-content mx-auto">
+      <h2 class={`${label} border-t border-foreground pt-6 mb-10`}>{copy.critical}</h2>
+      {copy.englishNote && <p class="text-sm text-muted-foreground mb-6 max-w-2xl">{copy.englishNote}</p>}
+      <div class="divide-y divide-border">
+        {criticalTexts.map((x) => {
+          const href = hosted(x.slug) ? `/texts/${x.slug}` : x.source;
+          const inner = (
+            <>
+              <span class="md:col-span-2 font-mono text-xs text-muted-foreground">{x.year}</span>
+              <span class="md:col-span-7">
+                <span class="block font-display text-xl font-semibold tracking-tight group-hover:text-muted-foreground transition-colors">{x.title}{href && !hosted(x.slug) ? " ↗" : ""}</span>
+                <span class="block text-sm text-muted-foreground mt-2">{textSummary(x)}</span>
+                {x.publishedIn && <span class="block font-mono text-xs text-muted-foreground mt-2">{x.publishedIn}</span>}
+              </span>
+              <span class="md:col-span-3 text-sm md:text-right">{x.author}{textRole(x) && <span class="block text-muted-foreground">{textRole(x)}</span>}</span>
+            </>
+          );
+          return href ? (
+            <a href={href} target={hosted(x.slug) ? undefined : "_blank"} rel="noopener noreferrer" class="group grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-8 py-8">{inner}</a>
+          ) : (
+            <div class="group grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-8 py-8">{inner}</div>
+          );
+        })}
+
+      </div>
+    </div>
+  </section>
+
+  <section class="px-6 md:px-12 pb-20">
+    <div class="max-w-content mx-auto">
+      <h2 class={`${label} border-t border-foreground pt-6 mb-10`}>{copy.pressInterviews}</h2>
+      <p class="text-sm text-muted-foreground mb-6 max-w-2xl">{copy.hotelA} <a href="https://www.toileblanche.com/press" target="_blank" rel="noopener noreferrer" class="underline">{copy.hotelB}</a>.</p>
+      <div class="divide-y divide-border">
+        {press.map((p) => (
+          <a href={p.url} target="_blank" rel="noopener noreferrer" class="group grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-8 py-8">
+            <span class="md:col-span-2 font-mono text-xs text-muted-foreground">{p.date}</span>
+            <span class="md:col-span-7">
+              <span class="block font-display text-xl font-semibold tracking-tight group-hover:text-muted-foreground transition-colors">{p.title} ↗</span>
+              <span class="block text-sm text-muted-foreground mt-2">{pressSummary(p)}</span>
+            </span>
+            <span class="md:col-span-3 text-sm md:text-right">{p.outlet}<span class="block text-muted-foreground">{pressType(p)}</span></span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="px-6 md:px-12 pb-20">
+    <div class="max-w-content mx-auto">
+      <h2 class={`${label} border-t border-foreground pt-6 mb-10`}>{copy.broadcast}</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+        {videos.map((v) => (
+          <figure>
+            <div class="aspect-video bg-muted">
+              <iframe src={v.youtubeId ? `https://www.youtube-nocookie.com/embed/${v.youtubeId}` : `https://player.vimeo.com/video/${v.vimeoId}?dnt=1&title=0&byline=0&portrait=0`} title={v.title} loading="lazy" class="w-full h-full" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
+            </div>
+            <figcaption class="mt-3">
+              <span class="block text-sm font-medium">{v.title}</span>
+              <span class="block text-xs text-muted-foreground">{v.year ? `${v.year} · ` : ""}{videoNote(v)}</span>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="px-6 md:px-12 pb-32">
+    <div class="max-w-content mx-auto">
+      <h2 class={`${label} border-t border-foreground pt-6 mb-10`}>{copy.kit}</h2>
+      <div class="flex flex-col sm:flex-row gap-4">
+        <a href="/downloads/leroy-brothers-toile-blanche-portfolio.pdf" download class="btn-museum inline-flex justify-center"><span>{copy.portfolio}</span></a>
+        <a href={L("/about")} class="btn-museum inline-flex justify-center"><span>{copy.bio}</span></a>
+        <a href={`mailto:hello@leroybrothers.com?subject=${encodeURIComponent(copy.hdSubject)}`} class="btn-museum inline-flex justify-center"><span>{copy.hd}</span></a>
+      </div>
+    </div>
+  </section>
+</Layout>

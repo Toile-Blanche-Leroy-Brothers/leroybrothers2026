@@ -7,6 +7,8 @@ import JsonLd from "@/components/JsonLd.astro";
 import Analytics from "@/components/Analytics.astro";
 import VercelAnalytics from "@vercel/analytics/astro";
 import TrackEvents from "@/components/TrackEvents.astro";
+import { getLangFromPath, alternatePaths, locales, ogLocales, type Lang } from "@/i18n";
+import { useUI } from "@/i18n/ui";
 
 interface Props {
   title?: string;
@@ -14,9 +16,15 @@ interface Props {
   ogImage?: string;
   /** Preload this image as LCP (e.g. project hero). Use same path as ogImage when the hero is the main visual. */
   preloadImage?: string;
+  /** Set to false on pages that exist in English only (the essays). */
+  translated?: boolean;
 }
 
-const { title = "Leroy Brothers | Contemporary Art", description = "Belgian art collective since 1997. Current work: Toile Blanche, a functioning hotel in Saint-Paul-de-Vence designated an institutional readymade in 2026.", ogImage, preloadImage } = Astro.props;
+const { title = "Leroy Brothers | Contemporary Art", description = "Belgian art collective since 1997. Current work: Toile Blanche, a functioning hotel in Saint-Paul-de-Vence designated an institutional readymade in 2026.", ogImage, preloadImage, translated = true } = Astro.props;
+const lang: Lang = getLangFromPath(Astro.url.pathname);
+const t = useUI(lang);
+const alts = alternatePaths(Astro.url.pathname);
+const altPaths: Partial<Record<Lang, string>> = translated ? alts : { en: alts.en };
 const site = Astro.site ?? "https://www.leroybrothers.com";
 const canonicalURL = new URL(Astro.url.pathname, site);
 const imageUrl = ogImage
@@ -25,7 +33,7 @@ const imageUrl = ogImage
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang={lang}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -46,6 +54,11 @@ const imageUrl = ogImage
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={imageUrl} />
     <link rel="canonical" href={canonicalURL} />
+    <meta property="og:locale" content={ogLocales[lang]} />
+    {translated && locales.map((l) => (
+      <link rel="alternate" hreflang={l} href={new URL(alts[l], site).href} />
+    ))}
+    {translated && <link rel="alternate" hreflang="x-default" href={new URL(alts.en, site).href} />}
     {preloadImage && (
       <link rel="preload" as="image" href={preloadImage.startsWith("http") ? preloadImage : new URL(preloadImage, site).href} />
     )}
@@ -78,14 +91,14 @@ const imageUrl = ogImage
   </head>
   <body>
     <a href="#main-content" class="sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:px-4 focus:py-2 focus:bg-background focus:text-foreground focus:ring-2 focus:ring-foreground focus:outline-none focus:w-auto focus:h-auto focus:m-0 focus:overflow-visible focus:[clip:auto]">
-      Skip to main content
+      {t.skipToContent}
     </a>
     <div class="min-h-screen flex flex-col">
-      <Header currentPath={Astro.url.pathname} client:load />
+      <Header currentPath={Astro.url.pathname} lang={lang} altPaths={altPaths} client:load />
       <main id="main-content" class="flex-1 pt-16 md:pt-20">
         <slot />
       </main>
-      <Footer client:load />
+      <Footer lang={lang} client:load />
     </div>
     <Providers client:load>
       <div />

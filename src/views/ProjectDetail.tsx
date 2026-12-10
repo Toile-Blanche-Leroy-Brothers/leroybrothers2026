@@ -1,45 +1,95 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import ImageLightbox from "@/components/ImageLightbox";
-import { getProjectBySlug } from "@/data/projects";
-import { worksForLog } from "@/data/toileBlancheWorks";
-import { artworkCategories } from "@/data/artworks";
+import type { Project } from "@/data/projects";
+import type { TBWork } from "@/data/toileBlancheWorks";
+import type { ArtworkCategory } from "@/data/artworks";
+import { splitIntoSections } from "@/lib/projectContent";
+import { localizePath, type Lang } from "@/i18n";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
 
-/** Section headings inside projectPageContent, e.g. "LOG 01 - ENTRANCE" or "LEGAL INSTRUMENTS". */
-const HEADING_RE = /^(LOG \d{2} - .+|LEGAL INSTRUMENTS|THE SYSTEM - SIX LOGS)$/;
-
-/** "LOG 01 - ENTRANCE" -> "log-01-entrance". Used as anchor ids, linked from the homepage. */
-export const slugifyHeading = (text: string): string =>
-  text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-
-const splitIntoSections = (content: string): { heading: boolean; text: string }[] => {
-  const parts: { heading: boolean; text: string }[] = [];
-  let buffer: string[] = [];
-  const flush = () => {
-    const text = buffer.join("\n").trim();
-    if (text) parts.push({ heading: false, text });
-    buffer = [];
-  };
-  for (const line of content.split("\n")) {
-    if (HEADING_RE.test(line.trim())) {
-      flush();
-      parts.push({ heading: true, text: line.trim() });
-    } else {
-      buffer.push(line);
-    }
-  }
-  flush();
-  return parts;
+const copy = {
+  en: {
+    notFound: "Project not found",
+    back: "Back to Archive",
+    fullSize: "View Full Size",
+    produced: "Produced works",
+    availableThrough: "Available through",
+    statement: "In-Depth Art Statement",
+    visitTB: "Visit Toile Blanche",
+    tbcProgramme: "TB Contemporary — Exhibition Programme",
+    council: "Enter The Council Live",
+    live: "View Live Project",
+    book: "Read the Book Here",
+    gallery: "Gallery",
+    images: "Images",
+    image: "Image",
+    series: "Series",
+    seriesCount: "series from the platform",
+    video: "Video",
+    film: "Film",
+    films: "Films",
+  },
+  fr: {
+    notFound: "Projet introuvable",
+    back: "Retour aux archives",
+    fullSize: "Voir en grand",
+    produced: "Œuvres produites",
+    availableThrough: "Disponibles via",
+    statement: "Note d'intention détaillée",
+    visitTB: "Découvrir Toile Blanche",
+    tbcProgramme: "TB Contemporary : programme d'expositions",
+    council: "Entrer dans le Council en direct",
+    live: "Voir le projet en ligne",
+    book: "Lire le livre",
+    gallery: "Galerie",
+    images: "images",
+    image: "image",
+    series: "Séries",
+    seriesCount: "séries issues de la plateforme",
+    video: "Vidéo",
+    film: "film",
+    films: "films",
+  },
+  nl: {
+    notFound: "Project niet gevonden",
+    back: "Terug naar het archief",
+    fullSize: "Volledig formaat",
+    produced: "Geproduceerde werken",
+    availableThrough: "Beschikbaar via",
+    statement: "Uitgebreid kunstenaarsstatement",
+    visitTB: "Bezoek Toile Blanche",
+    tbcProgramme: "TB Contemporary: tentoonstellingsprogramma",
+    council: "Naar de Council, live",
+    live: "Bekijk het project online",
+    book: "Lees het boek",
+    gallery: "Galerij",
+    images: "beelden",
+    image: "beeld",
+    series: "Reeksen",
+    seriesCount: "reeksen uit het platform",
+    video: "Video",
+    film: "film",
+    films: "films",
+  },
 };
 
 interface ProjectDetailProps {
-  slug?: string;
+  /** The project, already merged with its translation on the server */
+  project?: Project;
+  lang?: Lang;
+  /** Anchor ids of the section headings, in order (taken from the English text) */
+  headingIds?: string[];
+  /** Produced works per log anchor (Toile Blanche) */
+  logWorks?: Record<string, TBWork[]>;
+  /** Witness Your World series */
+  series?: ArtworkCategory[];
 }
 
-const ProjectDetail = ({ slug: slugProp }: ProjectDetailProps) => {
-  const slug = slugProp ?? "";
-  const project = slug ? getProjectBySlug(slug) : undefined;
+const ProjectDetail = ({ project, lang = "en", headingIds = [], logWorks = {}, series = [] }: ProjectDetailProps) => {
+  const c = copy[lang];
+  const L = (p: string) => localizePath(p, lang);
+  const slug = project?.slug ?? "";
   
   const [seriesLightbox, setSeriesLightbox] = useState<{ images: string[]; index: number } | null>(null);
   const [lightboxOpen, setLightboxOpen] = useState(false);
@@ -49,9 +99,9 @@ const ProjectDetail = ({ slug: slugProp }: ProjectDetailProps) => {
     return (
       <section className="px-6 md:px-12 pt-32 pb-16">
         <div className="max-w-content mx-auto">
-          <h1>Project not found</h1>
-          <a href="/" className="text-muted-foreground hover:text-foreground">
-            ← Back to Archive
+          <h1>{c.notFound}</h1>
+          <a href={L("/")} className="text-muted-foreground hover:text-foreground">
+            ← {c.back}
           </a>
         </div>
       </section>
@@ -86,11 +136,11 @@ const ProjectDetail = ({ slug: slugProp }: ProjectDetailProps) => {
       >
         <div className="max-w-content mx-auto">
           <a 
-            href="/" 
+            href={L("/")} 
             className="inline-flex items-center gap-3 font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground hover:text-foreground transition-colors group"
           >
             <ArrowLeft className="w-4 h-4 transition-transform group-hover:-translate-x-1" />
-            Back to Archive
+            {c.back}
           </a>
         </div>
       </motion.div>
@@ -118,7 +168,7 @@ const ProjectDetail = ({ slug: slugProp }: ProjectDetailProps) => {
             <div className="noise-overlay" />
             <div className="absolute inset-0 bg-transparent transition-colors duration-500 flex items-center justify-center pointer-events-none">
               <span className="font-mono text-xs uppercase tracking-[0.3em] text-background opacity-0 group-hover:opacity-100 transition-opacity bg-foreground/80 px-4 py-2">
-                View Full Size
+                {c.fullSize}
               </span>
             </div>
           </div>
@@ -159,11 +209,12 @@ const ProjectDetail = ({ slug: slugProp }: ProjectDetailProps) => {
                 {project.projectPageContent ? (
                   <div className="text-foreground/80 leading-relaxed text-lg prose prose-lg max-w-none">
                     {splitIntoSections(project.projectPageContent).map((part, i, all) => {
+                      const headingIndex = all.slice(0, i + 1).filter((x) => x.heading).length - 1;
                       if (part.heading) {
                         return (
                           <h2
                             key={i}
-                            id={slugifyHeading(part.text)}
+                            id={headingIds[headingIndex]}
                             className="font-mono text-sm uppercase tracking-[0.25em] text-foreground mt-16 mb-6 scroll-mt-40"
                           >
                             {part.text}
@@ -171,14 +222,14 @@ const ProjectDetail = ({ slug: slugProp }: ProjectDetailProps) => {
                         );
                       }
                       const prev = all[i - 1];
-                      const works = slug === "toile-blanche" && prev?.heading ? worksForLog(slugifyHeading(prev.text)) : [];
+                      const works = prev?.heading ? logWorks[headingIds[headingIndex]] ?? [] : [];
                       return (
                         <div key={i}>
                           <div className="whitespace-pre-line">{part.text}</div>
                           {works.length > 0 && (
                             <div className="not-prose mt-10 mb-4">
                               <p className="font-mono text-xs uppercase tracking-[0.25em] text-muted-foreground mb-4">
-                                Produced works ({works.length})
+                                {c.produced} ({works.length})
                               </p>
                               <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
                                 {works.map((w) => (
@@ -206,7 +257,7 @@ const ProjectDetail = ({ slug: slugProp }: ProjectDetailProps) => {
                                 ))}
                               </div>
                               <p className="text-xs text-muted-foreground mt-4">
-                                Available through{" "}
+                                {c.availableThrough}{" "}
                                 <a href="https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/" target="_blank" rel="noopener noreferrer" className="underline">
                                   Toile Blanche Contemporary
                                 </a>
@@ -252,10 +303,10 @@ const ProjectDetail = ({ slug: slugProp }: ProjectDetailProps) => {
               <div className="lg:sticky lg:top-32 space-y-8">
                 {/* Explore Link */}
                 <a 
-                  href={`/project/${slug}/explore`}
+                  href={L(`/project/${slug}/explore`)}
                   className="btn-museum w-full justify-center"
                 >
-                  <span>In-Depth Art Statement</span>
+                  <span>{c.statement}</span>
                   <ArrowUpRight className="w-4 h-4" />
                 </a>
 
@@ -268,7 +319,7 @@ const ProjectDetail = ({ slug: slugProp }: ProjectDetailProps) => {
                       rel="noopener noreferrer"
                       className="btn-museum w-full justify-center"
                     >
-                      <span>Visit Toile Blanche</span>
+                      <span>{c.visitTB}</span>
                       <ArrowUpRight className="w-4 h-4" />
                     </a>
                     <a 
@@ -277,7 +328,7 @@ const ProjectDetail = ({ slug: slugProp }: ProjectDetailProps) => {
                       rel="noopener noreferrer"
                       className="btn-museum w-full justify-center"
                     >
-                      <span>TB Contemporary — Exhibition Programme</span>
+                      <span>{c.tbcProgramme}</span>
                       <ArrowUpRight className="w-4 h-4" />
                     </a>
                   </>
@@ -289,7 +340,7 @@ const ProjectDetail = ({ slug: slugProp }: ProjectDetailProps) => {
                     rel="noopener noreferrer"
                     className="btn-museum w-full justify-center"
                   >
-                    <span>{slug === "uncanny-council" ? "Enter The Council Live" : "View Live Project"}</span>
+                    <span>{slug === "uncanny-council" ? c.council : c.live}</span>
                     <ArrowUpRight className="w-4 h-4" />
                   </a>
                 )}
@@ -302,7 +353,7 @@ const ProjectDetail = ({ slug: slugProp }: ProjectDetailProps) => {
                     rel="noopener noreferrer"
                     className="btn-museum w-full justify-center"
                   >
-                    <span>Read the Book Here</span>
+                    <span>{c.book}</span>
                     <ArrowUpRight className="w-4 h-4" />
                   </a>
                 )}
@@ -323,9 +374,9 @@ const ProjectDetail = ({ slug: slugProp }: ProjectDetailProps) => {
         >
           <div className="max-w-content mx-auto">
             <div className="flex items-baseline justify-between mb-12">
-              <h2 className="font-display text-2xl md:text-3xl font-semibold">Gallery</h2>
+              <h2 className="font-display text-2xl md:text-3xl font-semibold">{c.gallery}</h2>
               <span className="font-mono text-xs text-muted-foreground uppercase tracking-[0.2em]">
-                {project.images.length} Images
+                {project.images.length} {c.images}
               </span>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-1">
@@ -342,7 +393,7 @@ const ProjectDetail = ({ slug: slugProp }: ProjectDetailProps) => {
                   <div className="aspect-square">
                     <img
                       src={image}
-                      alt={`${project.title} - Image ${index + 1}`}
+                      alt={`${project.title}, ${c.image} ${index + 1}`}
                       className="w-full h-full object-cover transition-all duration-500 hover:scale-105"
                       loading="lazy"
                       decoding="async"
@@ -361,26 +412,26 @@ const ProjectDetail = ({ slug: slugProp }: ProjectDetailProps) => {
         <section id="series" className="px-6 md:px-12 py-16 md:py-24 border-t border-border scroll-mt-32">
           <div className="max-w-content mx-auto">
             <div className="flex items-baseline justify-between mb-12">
-              <h2 className="font-display text-2xl md:text-3xl font-semibold">Series</h2>
+              <h2 className="font-display text-2xl md:text-3xl font-semibold">{c.series}</h2>
               <span className="font-mono text-xs text-muted-foreground uppercase tracking-[0.2em]">
-                {artworkCategories.length} series from the platform
+                {series.length} {c.seriesCount}
               </span>
             </div>
             <div className="space-y-16">
-              {artworkCategories.map((c) => {
-                const all = [...c.artworks, ...c.exhibitionViews];
+              {series.map((s) => {
+                const all = [...s.artworks, ...s.exhibitionViews];
                 return (
-                  <div key={c.id} id={`series-${c.id}`} className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12">
+                  <div key={s.id} id={`series-${s.id}`} className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12">
                     <div className="lg:col-span-4">
-                      <h3 className="font-display text-xl font-semibold mb-1">{c.title}</h3>
-                      {c.years && <p className="font-mono text-xs text-muted-foreground mb-3">{c.years}</p>}
-                      <p className="text-sm text-foreground/80 leading-relaxed mb-2">{c.description}</p>
-                      {c.medium && <p className="text-sm text-muted-foreground">{c.medium}</p>}
+                      <h3 className="font-display text-xl font-semibold mb-1">{s.title}</h3>
+                      {s.years && <p className="font-mono text-xs text-muted-foreground mb-3">{s.years}</p>}
+                      <p className="text-sm text-foreground/80 leading-relaxed mb-2">{s.description}</p>
+                      {s.medium && <p className="text-sm text-muted-foreground">{s.medium}</p>}
                     </div>
                     <div className="lg:col-span-8 grid grid-cols-3 md:grid-cols-4 gap-1">
                       {all.slice(0, 8).map((img, i) => (
                         <button key={img} type="button" onClick={() => setSeriesLightbox({ images: all, index: i })} className="aspect-square overflow-hidden bg-muted">
-                          <img src={img} alt={`Leroy Brothers, ${c.title}${c.years ? `, ${c.years}` : ""}`} loading="lazy" decoding="async" className="w-full h-full object-cover transition-transform duration-500 hover:scale-105" />
+                          <img src={img} alt={`Leroy Brothers, ${s.title}${s.years ? `, ${s.years}` : ""}`} loading="lazy" decoding="async" className="w-full h-full object-cover transition-transform duration-500 hover:scale-105" />
                         </button>
                       ))}
                     </div>
@@ -406,9 +457,9 @@ const ProjectDetail = ({ slug: slugProp }: ProjectDetailProps) => {
         <section className="px-6 md:px-12 py-16 md:py-24 border-t border-border">
           <div className="max-w-content mx-auto">
             <div className="flex items-baseline justify-between mb-12">
-              <h2 className="font-display text-2xl md:text-3xl font-semibold">Video</h2>
+              <h2 className="font-display text-2xl md:text-3xl font-semibold">{c.video}</h2>
               <span className="font-mono text-xs text-muted-foreground uppercase tracking-[0.2em]">
-                {project.videos.length} {project.videos.length === 1 ? "Film" : "Films"}
+                {project.videos.length} {project.videos.length === 1 ? c.film : c.films}
               </span>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">

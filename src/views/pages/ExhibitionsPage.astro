@@ -1,0 +1,33 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import Exhibitions from "@/views/Exhibitions";
+import { getLocalizedExhibitions } from "@/i18n/localize";
+import { projects } from "@/data/projects";
+import type { Lang } from "@/i18n";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+
+const meta = {
+  en: {
+    title: "Exhibitions | Leroy Brothers",
+    description: "Leroy Brothers exhibitions since 1997: MMOMA Moscow, Spazio Borgogno Milan, City Triennale Hasselt, Pukkelpop, IFA Gallery Brussels, Toile Blanche. Installation views and visitors.",
+  },
+  fr: {
+    title: "Expositions | Leroy Brothers",
+    description: "Les expositions de Leroy Brothers depuis 1997 : MMOMA Moscou, Spazio Borgogno Milan, City Triennale Hasselt, Pukkelpop, IFA Gallery Bruxelles, Toile Blanche. Vues d'installation et public.",
+  },
+  nl: {
+    title: "Tentoonstellingen | Leroy Brothers",
+    description: "Tentoonstellingen van Leroy Brothers sinds 1997: MMOMA Moskou, Spazio Borgogno Milaan, Stadstriënnale Hasselt, Pukkelpop, IFA Gallery Brussel, Toile Blanche. Installatiebeelden en bezoekers.",
+  },
+}[lang];
+
+const projectTitles = Object.fromEntries(projects.map((p) => [p.slug, p.title]));
+// Sorted by year, newest first, as in the data file order within a year.
+const exhibitions = getLocalizedExhibitions(lang);
+---
+
+<Layout title={meta.title} description={meta.description}>
+  <Exhibitions exhibitions={exhibitions} projectTitles={projectTitles} lang={lang} client:load />
+</Layout>

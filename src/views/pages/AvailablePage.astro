@@ -1,0 +1,118 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import works from "@/data/availableWorks.json";
+import { localizeMedium } from "@/i18n/localize";
+import type { Lang } from "@/i18n";
+import { useUI, formatEur } from "@/i18n/ui";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = useUI(lang);
+
+const copy = {
+  en: {
+    metaTitle: "Available Works | Leroy Brothers",
+    metaDescription: "Available works by Leroy Brothers, through Toile Blanche Contemporary, Saint-Paul-de-Vence: Artifacts of Departure, Sediment, Site Yield, The Sleeper and earlier works.",
+    label: "Acquire Work",
+    title: "Available Works",
+    intro: "Leroy Brothers are represented by Toile Blanche Contemporary, Saint-Paul-de-Vence. Each work below links to its page at the gallery, where it can be acquired or enquired about.",
+    currentLabel: "Toile Blanche, 2026",
+    currentNote: "Works extracted from the institutional readymade.",
+    archiveLabel: "From the archive",
+    archiveNote: "Earlier works, 2010 to 2021.",
+    acquire: "Acquire",
+    footerA: "Prices are set by the gallery. For commissions, institutional acquisitions and the complete Artifacts of Departure archive, write to",
+    footerB: "Full inventory at",
+  },
+  fr: {
+    metaTitle: "Œuvres disponibles | Leroy Brothers",
+    metaDescription: "Œuvres disponibles de Leroy Brothers, via Toile Blanche Contemporary, Saint-Paul-de-Vence : Artifacts of Departure, Sediment, Site Yield, The Sleeper et œuvres antérieures.",
+    label: "Acquérir une œuvre",
+    title: "Œuvres disponibles",
+    intro: "Leroy Brothers sont représentés par Toile Blanche Contemporary, Saint-Paul-de-Vence. Chaque œuvre ci-dessous renvoie à sa page sur le site de la galerie, où elle peut être acquise ou faire l'objet d'une demande.",
+    currentLabel: "Toile Blanche, 2026",
+    currentNote: "Œuvres extraites du ready-made institutionnel.",
+    archiveLabel: "Des archives",
+    archiveNote: "Œuvres antérieures, de 2010 à 2021.",
+    acquire: "Acquérir",
+    footerA: "Les prix sont fixés par la galerie. Pour les commandes, les acquisitions institutionnelles et l'archive complète des Artifacts of Departure, écrivez à",
+    footerB: "Inventaire complet chez",
+  },
+  nl: {
+    metaTitle: "Beschikbare werken | Leroy Brothers",
+    metaDescription: "Beschikbare werken van Leroy Brothers, via Toile Blanche Contemporary, Saint-Paul-de-Vence: Artifacts of Departure, Sediment, Site Yield, The Sleeper en ouder werk.",
+    label: "Werk aankopen",
+    title: "Beschikbare werken",
+    intro: "Leroy Brothers worden vertegenwoordigd door Toile Blanche Contemporary, Saint-Paul-de-Vence. Elk werk hieronder linkt naar zijn pagina bij de galerie, waar je het kunt aankopen of er informatie over kunt vragen.",
+    currentLabel: "Toile Blanche, 2026",
+    currentNote: "Werken onttrokken aan de institutionele readymade.",
+    archiveLabel: "Uit het archief",
+    archiveNote: "Ouder werk, 2010 tot 2021.",
+    acquire: "Aankopen",
+    footerA: "De prijzen worden bepaald door de galerie. Voor opdrachten, institutionele aankopen en het volledige archief van Artifacts of Departure, schrijf naar",
+    footerB: "Volledige inventaris bij",
+  },
+}[lang];
+
+type Work = (typeof works)[number];
+const TBC = "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/";
+const eur = (n: number) => formatEur(n, lang);
+const current: Work[] = works.filter((w) => w.year === 2026);
+const archive: Work[] = works.filter((w) => w.year !== 2026);
+const groups = [
+  { label: copy.currentLabel, note: copy.currentNote, items: current },
+  { label: copy.archiveLabel, note: copy.archiveNote, items: archive },
+];
+---
+
+<Layout
+  title={copy.metaTitle}
+  description={copy.metaDescription}
+  ogImage="/images/projects/toile-blanche/works/installation-artifacts-table-iii-top.jpg"
+>
+  <section class="px-6 md:px-12 pt-32 pb-16 md:pt-40 md:pb-24">
+    <div class="max-w-content mx-auto">
+      <span class="font-mono text-xs uppercase tracking-[0.3em] text-muted-foreground block mb-4">{copy.label}</span>
+      <h1 class="font-display text-5xl md:text-7xl font-bold tracking-tight mb-6">{copy.title}</h1>
+      <p class="text-lg md:text-xl text-muted-foreground max-w-2xl leading-relaxed">
+        {copy.intro}
+      </p>
+    </div>
+  </section>
+
+  {groups.map((g) => (
+    <section class="px-6 md:px-12 pb-24 md:pb-32">
+      <div class="max-w-content mx-auto">
+        <div class="flex items-baseline justify-between border-t border-foreground pt-6 mb-10">
+          <h2 class="font-display text-2xl md:text-3xl font-semibold tracking-tight">{g.label}</h2>
+          <span class="font-mono text-xs uppercase tracking-[0.25em] text-muted-foreground">{g.items.length} {t.works}</span>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-6 gap-y-12">
+          {g.items.map((w) => (
+            <a href={w.url} target="_blank" rel="noopener noreferrer" class="group block">
+              <div class="aspect-square bg-muted overflow-hidden mb-4">
+                {w.image && (
+                  <img src={w.image} alt={`Leroy Brothers, ${w.title}, ${w.year}`} loading="lazy" decoding="async"
+                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+                )}
+              </div>
+              <p class="text-sm font-medium leading-snug">{w.title}, {w.year}</p>
+              <p class="text-xs text-muted-foreground leading-snug mt-1">{[w.medium && localizeMedium(w.medium, lang), w.dimensions].filter(Boolean).join(", ")}</p>
+              <p class="font-mono text-xs uppercase tracking-[0.15em] mt-3">
+                {w.sold ? <span class="text-muted-foreground">{t.sold}</span> : w.price_eur ? eur(w.price_eur) : t.priceOnRequest}
+                <span class="text-muted-foreground group-hover:text-foreground transition-colors"> · {copy.acquire} ↗</span>
+              </p>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+  ))}
+
+  <section class="px-6 md:px-12 pb-32">
+    <div class="max-w-content mx-auto text-sm text-muted-foreground">
+      {copy.footerA}
+      <a href="mailto:hello@leroybrothers.com" class="underline">hello@leroybrothers.com</a>. {copy.footerB} <a href={TBC} target="_blank" rel="noopener noreferrer" class="underline">Toile Blanche Contemporary</a>.
+    </div>
+  </section>
+</Layout>
