@@ -217,7 +217,7 @@ export const press: PressItem[] = [
     date: "7 November 2013",
     type: "News",
     summary: "The Witness Your World competition for the cover of Mumiy Troll's album SOS Matrosu, and the exhibition of the submissions at the Moscow Museum of Modern Art.",
-    url: "https://www.calvertjournal.com/news/show/1736/crowd-sourced-mumiy-troll-album-covers-to-go-on-show-at-mmoma",
+    url: "https://www.new-east-archive.org/articles/show/1736/crowd-sourced-mumiy-troll-album-covers-to-go-on-show-at-mmoma",
   },
   {
     title: "Тема недели: Музей современного искусства «Артэтаж» (Итоги 2013)",
