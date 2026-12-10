@@ -3,7 +3,7 @@
  * Generates sitemap.xml from dist folder when @astrojs/sitemap has issues.
  * Run after build: node scripts/generate-sitemap.js
  */
-import { readdirSync, writeFileSync } from 'fs';
+import { readdirSync, readFileSync, writeFileSync } from 'fs';
 import { join } from 'path';
 import { fileURLToPath } from 'url';
 import { dirname } from 'path';
@@ -21,8 +21,11 @@ function findUrls(dir, base = '') {
     if (e.isDirectory()) {
       urls.push(...findUrls(path, rel));
     } else if (e.name === 'index.html') {
+      // Skip redirect stubs and pages marked noindex
+      const html = readFileSync(path, 'utf8');
+      if (/http-equiv="refresh"|name="robots" content="noindex/i.test(html)) continue;
       const url = rel === 'index.html' ? '' : rel.replace(/\/index\.html$/, '');
-      urls.push(`${site}/${url}`);
+      urls.push(url ? `${site}/${url}/` : `${site}/`);
     }
   }
   return urls;

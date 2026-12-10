@@ -80,6 +80,246 @@
       "permanent": true
     },
     {
+      "source": "/leroy-leroy",
+      "destination": "/project/leroy-leroy",
+      "permanent": true
+    },
+    {
+      "source": "/leroy-leroy/",
+      "destination": "/project/leroy-leroy",
+      "permanent": true
+    },
+    {
+      "source": "/leroy-leroy/:path+",
+      "destination": "/project/leroy-leroy",
+      "permanent": true
+    },
+    {
+      "source": "/brand-your-lifestyle",
+      "destination": "/project/brand-your-lifestyle",
+      "permanent": true
+    },
+    {
+      "source": "/brand-your-lifestyle/",
+      "destination": "/project/brand-your-lifestyle",
+      "permanent": true
+    },
+    {
+      "source": "/brand-your-lifestyle/:path+",
+      "destination": "/project/brand-your-lifestyle",
+      "permanent": true
+    },
+    {
+      "source": "/myspace-portraits",
+      "destination": "/project/myspace-portraits",
+      "permanent": true
+    },
+    {
+      "source": "/myspace-portraits/",
+      "destination": "/project/myspace-portraits",
+      "permanent": true
+    },
+    {
+      "source": "/myspace-portraits/:path+",
+      "destination": "/project/myspace-portraits",
+      "permanent": true
+    },
+    {
+      "source": "/artmann",
+      "destination": "/project/artmann",
+      "permanent": true
+    },
+    {
+      "source": "/artmann/",
+      "destination": "/project/artmann",
+      "permanent": true
+    },
+    {
+      "source": "/artmann/:path+",
+      "destination": "/project/artmann",
+      "permanent": true
+    },
+    {
+      "source": "/dafen",
+      "destination": "/project/dafen-docu",
+      "permanent": true
+    },
+    {
+      "source": "/dafen/",
+      "destination": "/project/dafen-docu",
+      "permanent": true
+    },
+    {
+      "source": "/dafen/:path+",
+      "destination": "/project/dafen-docu",
+      "permanent": true
+    },
+    {
+      "source": "/axel-king",
+      "destination": "/project/axel-king",
+      "permanent": true
+    },
+    {
+      "source": "/axel-king/",
+      "destination": "/project/axel-king",
+      "permanent": true
+    },
+    {
+      "source": "/axel-king/:path+",
+      "destination": "/project/axel-king",
+      "permanent": true
+    },
+    {
+      "source": "/bd-rtst",
+      "destination": "/project/bd-rtst",
+      "permanent": true
+    },
+    {
+      "source": "/bd-rtst/",
+      "destination": "/project/bd-rtst",
+      "permanent": true
+    },
+    {
+      "source": "/bd-rtst/:path+",
+      "destination": "/project/bd-rtst",
+      "permanent": true
+    },
+    {
+      "source": "/symbiotic-cloud",
+      "destination": "/project/symbiotic-cloud",
+      "permanent": true
+    },
+    {
+      "source": "/symbiotic-cloud/",
+      "destination": "/project/symbiotic-cloud",
+      "permanent": true
+    },
+    {
+      "source": "/symbiotic-cloud/:path+",
+      "destination": "/project/symbiotic-cloud",
+      "permanent": true
+    },
+    {
+      "source": "/lernaean-strouthion",
+      "destination": "/project/lernaean-strouthion",
+      "permanent": true
+    },
+    {
+      "source": "/lernaean-strouthion/",
+      "destination": "/project/lernaean-strouthion",
+      "permanent": true
+    },
+    {
+      "source": "/lernaean-strouthion/:path+",
+      "destination": "/project/lernaean-strouthion",
+      "permanent": true
+    },
+    {
+      "source": "/celebrity-culture",
+      "destination": "/project/celebrity-culture",
+      "permanent": true
+    },
+    {
+      "source": "/celebrity-culture/",
+      "destination": "/project/celebrity-culture",
+      "permanent": true
+    },
+    {
+      "source": "/celebrity-culture/:path+",
+      "destination": "/project/celebrity-culture",
+      "permanent": true
+    },
+    {
+      "source": "/the-kiss",
+      "destination": "/project/the-kiss",
+      "permanent": true
+    },
+    {
+      "source": "/the-kiss/",
+      "destination": "/project/the-kiss",
+      "permanent": true
+    },
+    {
+      "source": "/the-kiss/:path+",
+      "destination": "/project/the-kiss",
+      "permanent": true
+    },
+    {
+      "source": "/successful-artist",
+      "destination": "/project/successful-artist",
+      "permanent": true
+    },
+    {
+      "source": "/successful-artist/",
+      "destination": "/project/successful-artist",
+      "permanent": true
+    },
+    {
+      "source": "/successful-artist/:path+",
+      "destination": "/project/successful-artist",
+      "permanent": true
+    },
+    {
+      "source": "/art-money",
+      "destination": "/project/art-money",
+      "permanent": true
+    },
+    {
+      "source": "/art-money/",
+      "destination": "/project/art-money",
+      "permanent": true
+    },
+    {
+      "source": "/art-money/:path+",
+      "destination": "/project/art-money",
+      "permanent": true
+    },
+    {
+      "source": "/gif-it-to-me",
+      "destination": "/project/gif-it-to-me",
+      "permanent": true
+    },
+    {
+      "source": "/gif-it-to-me/",
+      "destination": "/project/gif-it-to-me",
+      "permanent": true
+    },
+    {
+      "source": "/gif-it-to-me/:path+",
+      "destination": "/project/gif-it-to-me",
+      "permanent": true
+    },
+    {
+      "source": "/nfts",
+      "destination": "/project/nft-collection",
+      "permanent": true
+    },
+    {
+      "source": "/nfts/",
+      "destination": "/project/nft-collection",
+      "permanent": true
+    },
+    {
+      "source": "/nfts/:path+",
+      "destination": "/project/nft-collection",
+      "permanent": true
+    },
+    {
+      "source": "/witness-your-world",
+      "destination": "/project/witness-your-world",
+      "permanent": true
+    },
+    {
+      "source": "/witness-your-world/",
+      "destination": "/project/witness-your-world",
+      "permanent": true
+    },
+    {
+      "source": "/witness-your-world/:path+",
+      "destination": "/project/witness-your-world",
+      "permanent": true
+    },
+    {
       "source": "/projects/:slug",
       "destination": "/project/:slug",
       "permanent": true
