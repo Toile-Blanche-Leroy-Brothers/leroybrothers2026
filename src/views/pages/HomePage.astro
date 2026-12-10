@@ -4,8 +4,7 @@ import ProjectCard from "@/components/ProjectCard.astro";
 import { getLocalizedProjectsByYear, getLocalizedProject, getLocalizedLogs, getLocalizedInstruments } from "@/i18n/localize";
 import { toileBlancheInstrumentsAnchor } from "@/data/toileBlancheLogs";
 import { localizePath, type Lang } from "@/i18n";
-import { useUI, formatEur } from "@/i18n/ui";
-import availableWorks from "@/data/availableWorks.json";
+import { useUI } from "@/i18n/ui";
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -31,8 +30,6 @@ const copy = {
     statement: "Art Statement",
     system: "The System: Six Logs",
     legal: "Legal Instruments",
-    available: "Available Works",
-    allWorks: (n: number) => `All ${n} works →`,
     archiveLabel: "01 — The Archive",
     archiveTitle: "1997 to the Present",
     recent: "Recent",
@@ -60,8 +57,6 @@ const copy = {
     statement: "Note d'intention",
     system: "Le système : six logs",
     legal: "Instruments juridiques",
-    available: "Œuvres disponibles",
-    allWorks: (n: number) => `Les ${n} œuvres →`,
     archiveLabel: "01 – Les archives",
     archiveTitle: "De 1997 à aujourd'hui",
     recent: "Récent",
@@ -89,8 +84,6 @@ const copy = {
     statement: "Kunstenaarsstatement",
     system: "Het systeem: zes logs",
     legal: "Juridische instrumenten",
-    available: "Beschikbare werken",
-    allWorks: (n: number) => `Alle ${n} werken →`,
     archiveLabel: "01 – Het archief",
     archiveTitle: "Van 1997 tot vandaag",
     recent: "Recent",
@@ -105,14 +98,6 @@ const copy = {
 const toileBlancheLogs = getLocalizedLogs(lang);
 const toileBlancheInstruments = getLocalizedInstruments(lang);
 
-// Homepage teaser: four available works, one per series where possible.
-const teaserTitles = ["15122026/C1 Deflated duck", "Sediment 002", "Olive", "The Sleeper"];
-const teaser = teaserTitles
-  .map((t) => availableWorks.find((w) => w.title === t && !w.sold))
-  .filter(Boolean)
-  .concat(availableWorks.filter((w) => !w.sold && w.year === 2026 && !teaserTitles.includes(w.title)))
-  .slice(0, 4);
-const eur = (n: number) => formatEur(n, lang);
 
 const current = getLocalizedProject("toile-blanche", lang)!;
 // Toile Blanche has its own section above the archive, so it is left out of the grid.
@@ -269,24 +254,6 @@ const decades = Object.keys(projectsByDecade).map(Number).sort((a, b) => b - a);
           <p class="text-sm text-muted-foreground leading-relaxed">{inst.detail}</p>
         </a>
       ))}
-    </div>
-
-    <div class="mt-24 md:mt-32">
-      <div class="flex items-baseline justify-between mb-10">
-        <span class="font-mono text-xs uppercase tracking-[0.3em] text-muted-foreground">{copy.available}</span>
-        <a href={L("/available")} class="font-mono text-xs uppercase tracking-[0.25em] hover:text-muted-foreground transition-colors">{copy.allWorks(availableWorks.filter((w) => !w.sold).length)}</a>
-      </div>
-      <div class="grid grid-cols-2 lg:grid-cols-4 gap-6">
-        {teaser.map((w) => (
-          <a href={L("/available")} class="group block">
-            <div class="aspect-square bg-muted overflow-hidden mb-3">
-              <img src={w!.image} alt={`Leroy Brothers, ${w!.title}, ${w!.year}`} loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
-            </div>
-            <p class="text-sm font-medium leading-snug">{w!.title}</p>
-            <p class="font-mono text-xs text-muted-foreground mt-1">{w!.price_eur ? eur(w!.price_eur) : t.priceOnRequest}</p>
-          </a>
-        ))}
-      </div>
     </div>
   </div>
 </section>
