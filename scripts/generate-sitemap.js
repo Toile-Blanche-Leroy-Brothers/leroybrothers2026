@@ -25,7 +25,7 @@ function findUrls(dir, base = '') {
       const html = readFileSync(path, 'utf8');
       if (/http-equiv="refresh"|name="robots" content="noindex/i.test(html)) continue;
       const url = rel === 'index.html' ? '' : rel.replace(/\/index\.html$/, '');
-      urls.push(`${site}/${url}`);
+      urls.push(url ? `${site}/${url}/` : `${site}/`);
     }
   }
   return urls;
