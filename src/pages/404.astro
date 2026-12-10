@@ -9,3 +9,9 @@ import NotFound from "@/views/NotFound";
 >
   <NotFound client:load />
 </Layout>
+
+<script>
+  // Vercel Analytics reports every missing page as "/404". This event keeps the address that was asked for.
+  import { track } from "@vercel/analytics";
+  track("404", { path: location.pathname + location.search, referrer: document.referrer || "(none)" });
+</script>
