@@ -6,12 +6,16 @@ import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
 import { supabase, supabaseConfigured } from "@/integrations/supabase/client";
 import { ArrowRight } from "lucide-react";
+import type { Lang } from "@/i18n";
+import { useUI } from "@/i18n/ui";
 
 interface ContactDialogProps {
   children: React.ReactNode;
+  lang?: Lang;
 }
 
-const ContactDialog = ({ children }: ContactDialogProps) => {
+const ContactDialog = ({ children, lang = "en" }: ContactDialogProps) => {
+  const c = useUI(lang).contactForm;
   const [open, setOpen] = useState(false);
   const [isLoading, setIsLoading] = useState(false);
   const [formData, setFormData] = useState({
@@ -26,8 +30,8 @@ const ContactDialog = ({ children }: ContactDialogProps) => {
     
     if (!formData.name || !formData.email || !formData.message) {
       toast({
-        title: "Missing fields",
-        description: "Please fill in all fields.",
+        title: c.missingTitle,
+        description: c.missingText,
         variant: "destructive",
       });
       return;
@@ -35,7 +39,7 @@ const ContactDialog = ({ children }: ContactDialogProps) => {
 
     // Without the Supabase backend configured, hand the message to the visitor's mail app.
     if (!supabaseConfigured) {
-      const subject = encodeURIComponent(`Message from ${formData.name}`);
+      const subject = encodeURIComponent(`${c.subjectFrom} ${formData.name}`);
       const body = encodeURIComponent(`${formData.message}\n\n${formData.name}\n${formData.email}`);
       window.location.href = `mailto:hello@leroybrothers.com?subject=${subject}&body=${body}`;
       setOpen(false);
@@ -52,8 +56,8 @@ const ContactDialog = ({ children }: ContactDialogProps) => {
       if (error) throw error;
 
       toast({
-        title: "Message sent",
-        description: "Thank you for reaching out. We'll get back to you soon.",
+        title: c.sentTitle,
+        description: c.sentText,
       });
 
       setFormData({ name: "", email: "", message: "" });
@@ -61,8 +65,8 @@ const ContactDialog = ({ children }: ContactDialogProps) => {
     } catch (error: any) {
       console.error("Contact form error:", error);
       toast({
-        title: "Error",
-        description: "Failed to send message. Please try again.",
+        title: c.error,
+        description: c.errorText,
         variant: "destructive",
       });
     } finally {
@@ -78,19 +82,19 @@ const ContactDialog = ({ children }: ContactDialogProps) => {
       <DialogContent className="sm:max-w-lg bg-background border-border">
         <DialogHeader>
           <DialogTitle className="font-display text-2xl font-bold tracking-tight">
-            Get in Touch
+            {c.title}
           </DialogTitle>
         </DialogHeader>
         
         <form onSubmit={handleSubmit} className="space-y-6 mt-4">
           <div className="space-y-2">
             <label className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
-              Name
+              {c.name}
             </label>
             <Input
               value={formData.name}
               onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-              placeholder="Your name"
+              placeholder={c.namePlaceholder}
               className="bg-transparent border-border focus:border-foreground"
               maxLength={100}
               required
@@ -99,7 +103,7 @@ const ContactDialog = ({ children }: ContactDialogProps) => {
 
           <div className="space-y-2">
             <label className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
-              Email
+              {c.email}
             </label>
             <Input
               type="email"
@@ -114,12 +118,12 @@ const ContactDialog = ({ children }: ContactDialogProps) => {
 
           <div className="space-y-2">
             <label className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
-              Message
+              {c.message}
             </label>
             <Textarea
               value={formData.message}
               onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-              placeholder="Your message..."
+              placeholder={c.messagePlaceholder}
               className="bg-transparent border-border focus:border-foreground min-h-[120px] resize-none"
               maxLength={2000}
               required
@@ -131,7 +135,7 @@ const ContactDialog = ({ children }: ContactDialogProps) => {
             disabled={isLoading}
             className="w-full font-mono text-xs uppercase tracking-[0.2em] py-6"
           >
-            {isLoading ? "Sending..." : "Send Message"}
+            {isLoading ? c.sending : c.send}
             <ArrowRight className="w-4 h-4 ml-2" />
           </Button>
         </form>

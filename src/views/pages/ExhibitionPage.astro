@@ -1,0 +1,20 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import ExhibitionGallery from "@/views/ExhibitionGallery";
+import type { Exhibition } from "@/data/exhibitions";
+import { localizeExhibition } from "@/i18n/localize";
+import type { Lang } from "@/i18n";
+
+interface Props { lang: Lang; exhibition: Exhibition }
+const { lang } = Astro.props;
+const exhibition = localizeExhibition(Astro.props.exhibition, lang);
+const views = { en: "Installation views.", fr: "Vues d'installation.", nl: "Installatiebeelden." }[lang];
+---
+
+<Layout
+  title={`${exhibition.title} | Leroy Brothers`}
+  description={`${exhibition.title}, ${exhibition.venue}, ${exhibition.year}. ${views}`}
+  ogImage={exhibition.coverImage}
+>
+  <ExhibitionGallery exhibition={exhibition} lang={lang} client:load />
+</Layout>

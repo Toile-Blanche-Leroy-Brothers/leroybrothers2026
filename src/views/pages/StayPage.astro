@@ -1,0 +1,138 @@
+---
+// Landing page for hotel guests and exhibition visitors (QR codes in the suites and at the venues).
+import Layout from "@/layouts/Layout.astro";
+import { getLocalizedLogs } from "@/i18n/localize";
+import { localizePath, type Lang } from "@/i18n";
+import { useUI } from "@/i18n/ui";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = useUI(lang);
+const L = (p: string) => localizePath(p, lang);
+const toileBlancheLogs = getLocalizedLogs(lang);
+
+const copy = {
+  en: {
+    metaTitle: "You Are Inside the Work | Leroy Brothers, Toile Blanche",
+    metaDescription: "Toile Blanche, the hotel you are staying in, was designated an institutional readymade by Leroy Brothers on 30 April 2026. Everything inside the threshold is part of the work.",
+    label: "Toile Blanche, Saint-Paul-de-Vence",
+    title: "You are inside the work.",
+    p1: "On 30 April 2026, Leroy Brothers fixed a brass plaque to the facade of Toile Blanche and designated the entire hotel an artwork: an institutional readymade.",
+    p2: "Nothing was changed. The suites, the staff, the kitchens, the pools, the invoices and the waste carry on exactly as before. They are now also the material of the work. So is your stay.",
+    imgAlt: "Artifacts of Departure, bronze casts of objects left behind by guests",
+    caption: "Artifacts of Departure: objects left behind by guests, cast in bronze. Log 05.",
+    logs: "How the work is read: six logs",
+    readTitle: "Read the work",
+    readText: "The full text, the six logs and the three legal instruments that govern the institution.",
+    homeTitle: "Take a piece home",
+    homeText: "Works extracted from the hotel are available through Toile Blanche Contemporary, the gallery of Toile Blanche.",
+    available: "Available Works",
+    touchTitle: "Stay in touch",
+    touchText: "The Studio Letter: one work, one story, once a month. New editions go to subscribers first.",
+    subscribe: "Subscribe",
+  },
+  fr: {
+    metaTitle: "Vous êtes dans l'œuvre | Leroy Brothers, Toile Blanche",
+    metaDescription: "Toile Blanche, l'hôtel où vous séjournez, a été désigné ready-made institutionnel par Leroy Brothers le 30 avril 2026. Tout ce qui se trouve au-delà du seuil fait partie de l'œuvre.",
+    label: "Toile Blanche, Saint-Paul-de-Vence",
+    title: "Vous êtes dans l'œuvre.",
+    p1: "Le 30 avril 2026, Leroy Brothers ont fixé une plaque de laiton sur la façade de Toile Blanche et désigné l'hôtel tout entier comme une œuvre d'art : un ready-made institutionnel.",
+    p2: "Rien n'a été modifié. Les suites, le personnel, les cuisines, les piscines, les factures et les déchets continuent exactement comme avant. Ils sont désormais aussi le matériau de l'œuvre. Votre séjour aussi.",
+    imgAlt: "Artifacts of Departure, moulages en bronze d'objets oubliés par les clients",
+    caption: "Artifacts of Departure : objets oubliés par les clients, coulés en bronze. Log 05.",
+    logs: "Comment lire l'œuvre : six logs",
+    readTitle: "Lire l'œuvre",
+    readText: "Le texte complet, les six logs et les trois instruments juridiques qui gouvernent l'institution.",
+    homeTitle: "Emporter une pièce",
+    homeText: "Les œuvres extraites de l'hôtel sont disponibles via Toile Blanche Contemporary, la galerie de Toile Blanche.",
+    available: "Œuvres disponibles",
+    touchTitle: "Rester en contact",
+    touchText: "La lettre de l'atelier : une œuvre, une histoire, une fois par mois. Les nouvelles éditions sont réservées d'abord aux abonnés.",
+    subscribe: "S'abonner",
+  },
+  nl: {
+    metaTitle: "Je bevindt je in het werk | Leroy Brothers, Toile Blanche",
+    metaDescription: "Toile Blanche, het hotel waar je verblijft, werd op 30 april 2026 door Leroy Brothers tot institutionele readymade verklaard. Alles binnen de drempel maakt deel uit van het werk.",
+    label: "Toile Blanche, Saint-Paul-de-Vence",
+    title: "Je bevindt je in het werk.",
+    p1: "Op 30 april 2026 bevestigden Leroy Brothers een messing plaquette op de gevel van Toile Blanche en verklaarden ze het hele hotel tot kunstwerk: een institutionele readymade.",
+    p2: "Er werd niets veranderd. De suites, het personeel, de keukens, de zwembaden, de facturen en het afval draaien precies zoals voordien. Ze zijn nu ook het materiaal van het werk. Net als jouw verblijf.",
+    imgAlt: "Artifacts of Departure, bronzen afgietsels van voorwerpen die gasten achterlieten",
+    caption: "Artifacts of Departure: door gasten achtergelaten voorwerpen, gegoten in brons. Log 05.",
+    logs: "Hoe je het werk leest: zes logs",
+    readTitle: "Lees het werk",
+    readText: "De volledige tekst, de zes logs en de drie juridische instrumenten die de instelling besturen.",
+    homeTitle: "Neem een stuk mee naar huis",
+    homeText: "Werken die aan het hotel werden onttrokken, zijn beschikbaar via Toile Blanche Contemporary, de galerie van Toile Blanche.",
+    available: "Beschikbare werken",
+    touchTitle: "Blijf op de hoogte",
+    touchText: "De studiobrief: één werk, één verhaal, één keer per maand. Nieuwe edities gaan eerst naar abonnees.",
+    subscribe: "Inschrijven",
+  },
+}[lang];
+---
+
+<Layout
+  title={copy.metaTitle}
+  description={copy.metaDescription}
+  ogImage="/images/projects/toile-blanche/plaque-2026-04-30.png"
+>
+  <section class="px-6 md:px-12 pt-32 pb-16 md:pt-40 md:pb-24">
+    <div class="max-w-content mx-auto">
+      <span class="font-mono text-xs uppercase tracking-[0.3em] text-muted-foreground block mb-6">{copy.label}</span>
+      <h1 class="font-display text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight mb-10 max-w-4xl">{copy.title}</h1>
+      <div class="max-w-2xl space-y-6 text-lg md:text-xl leading-relaxed">
+        <p>
+          {copy.p1}
+        </p>
+        <p class="text-muted-foreground">
+          {copy.p2}
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="px-6 md:px-12 pb-24">
+    <div class="max-w-content mx-auto">
+      <div class="aspect-[16/9] md:aspect-[21/9] bg-muted overflow-hidden">
+        <img src="/images/projects/toile-blanche/works/installation-artifacts-table-iii-top.jpg" alt={copy.imgAlt} class="w-full h-full object-cover" />
+      </div>
+      <p class="font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground mt-3">{copy.caption}</p>
+    </div>
+  </section>
+
+  <section class="px-6 md:px-12 pb-24 md:pb-32">
+    <div class="max-w-content mx-auto">
+      <h2 class="font-mono text-xs uppercase tracking-[0.3em] text-muted-foreground mb-10">{copy.logs}</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 border-t border-l border-border">
+        {toileBlancheLogs.map((log) => (
+          <a href={L("/project/toile-blanche") + `#${log.anchor}`} class="group block border-r border-b border-border p-8 hover:bg-foreground/[0.03] transition-colors">
+            <span class="font-mono text-xs uppercase tracking-[0.3em] text-muted-foreground block mb-3">{t.log} {log.number}</span>
+            <h3 class="font-display text-2xl font-semibold tracking-tight mb-3">{log.title}</h3>
+            <p class="text-sm text-muted-foreground leading-relaxed">{log.summary}</p>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="px-6 md:px-12 pb-32">
+    <div class="max-w-content mx-auto grid grid-cols-1 md:grid-cols-3 gap-10">
+      <div>
+        <h3 class="font-display text-xl font-semibold mb-3">{copy.readTitle}</h3>
+        <p class="text-sm text-muted-foreground leading-relaxed mb-4">{copy.readText}</p>
+        <a href={L("/project/toile-blanche")} class="btn-museum inline-flex"><span>Toile Blanche</span></a>
+      </div>
+      <div>
+        <h3 class="font-display text-xl font-semibold mb-3">{copy.homeTitle}</h3>
+        <p class="text-sm text-muted-foreground leading-relaxed mb-4">{copy.homeText}</p>
+        <a href={L("/available")} class="btn-museum inline-flex"><span>{copy.available}</span></a>
+      </div>
+      <div>
+        <h3 class="font-display text-xl font-semibold mb-3">{copy.touchTitle}</h3>
+        <p class="text-sm text-muted-foreground leading-relaxed mb-4">{copy.touchText}</p>
+        <a href="#studio-letter" class="btn-museum inline-flex"><span>{copy.subscribe}</span></a>
+      </div>
+    </div>
+  </section>
+</Layout>

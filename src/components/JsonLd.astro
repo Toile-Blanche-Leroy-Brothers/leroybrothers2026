@@ -1,7 +1,7 @@
 ---
 const site = "https://www.leroybrothers.com";
 const org = `${site}/#organization`;
-const isPress = Astro.url.pathname.startsWith("/press");
+const isPress = /^\/(fr\/|nl\/)?press/.test(Astro.url.pathname);
 
 const schema = {
   "@context": "https://schema.org",
@@ -31,6 +31,7 @@ const schema = {
       "@type": "WebSite",
       name: "Leroy Brothers",
       url: site,
+      inLanguage: ["en", "fr", "nl"],
       publisher: { "@id": org },
     },
     ...(isPress

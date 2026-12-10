@@ -1,12 +1,19 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import ContactDialog from "./ContactDialog";
+import { locales, langLabels, langNames, localizePath, stripLang, type Lang } from "@/i18n";
+import { useUI } from "@/i18n/ui";
 
 interface HeaderProps {
   currentPath?: string;
+  lang?: Lang;
+  /** The current page in each language it exists in. */
+  altPaths?: Partial<Record<Lang, string>>;
 }
 
-const Header = ({ currentPath = "/" }: HeaderProps) => {
+const Header = ({ currentPath = "/", lang = "en", altPaths = {} }: HeaderProps) => {
+  const t = useUI(lang);
+  const L = (p: string) => localizePath(p, lang);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [pathname, setPathname] = useState(currentPath);
@@ -40,14 +47,39 @@ const Header = ({ currentPath = "/" }: HeaderProps) => {
   }, [isMenuOpen]);
 
   const navLinks = [
-    { href: "/", label: "The Archive", description: "All Projects" },
-    { href: "/exhibitions", label: "Exhibitions", description: "Installation views since 1997" },
-    { href: "/available", label: "Available Works", description: "Through Toile Blanche Contemporary" },
-    { href: "/about", label: "The Practice", description: "" },
-    { href: "/press", label: "Press & Texts", description: "Publications, essays, interviews" },
+    { href: "/", label: t.nav.archive, description: t.nav.archiveDesc },
+    { href: "/exhibitions", label: t.nav.exhibitions, description: t.nav.exhibitionsDesc },
+    { href: "/available", label: t.nav.available, description: t.nav.availableDesc },
+    { href: "/about", label: t.nav.practice, description: "" },
+    { href: "/press", label: t.nav.press, description: t.nav.pressDesc },
   ];
 
-  const isActive = (path: string) => pathname === path;
+  const isActive = (path: string) => stripLang(pathname).replace(/\/$/, "") === path.replace(/\/$/, "");
+
+  // Same page in another language; falls back to that language's version of the section (essays exist in English only).
+  const switchHref = (l: Lang) => {
+    if (altPaths[l]) return altPaths[l]!;
+    const base = stripLang(pathname);
+    return localizePath(base.startsWith("/texts/") ? "/press/" : "/", l);
+  };
+
+  const LangSwitch = ({ className = "" }: { className?: string }) => (
+    <nav aria-label={t.language} className={`flex items-center gap-3 font-mono text-xs uppercase tracking-[0.2em] ${className}`}>
+      {locales.map((l) => (
+        <a
+          key={l}
+          href={switchHref(l)}
+          hrefLang={l}
+          lang={l}
+          title={langNames[l]}
+          aria-current={l === lang ? "true" : undefined}
+          className={l === lang ? "text-foreground" : "text-muted-foreground hover:text-foreground transition-colors"}
+        >
+          {langLabels[l]}
+        </a>
+      ))}
+    </nav>
+  );
 
   return (
     <>
@@ -62,17 +94,19 @@ const Header = ({ currentPath = "/" }: HeaderProps) => {
           <div className="flex items-center justify-between h-20 md:h-24">
             {/* Logo */}
             <a 
-              href="/" 
+              href={L("/")} 
               className="font-display text-lg md:text-xl font-bold uppercase tracking-[0.1em] hover:opacity-60 transition-opacity duration-500"
             >
               Leroy Brothers
             </a>
 
+            <div className="flex items-center gap-4 md:gap-6">
+            <LangSwitch className="hidden sm:flex" />
             {/* Menu Toggle - Always Visible */}
             <button
               onClick={() => setIsMenuOpen(!isMenuOpen)}
               className="relative z-50 w-12 h-12 flex items-center justify-center group"
-              aria-label="Toggle menu"
+              aria-label={t.toggleMenu}
             >
               <div className="flex flex-col items-end gap-1.5">
                 <motion.span 
@@ -100,6 +134,7 @@ const Header = ({ currentPath = "/" }: HeaderProps) => {
                 />
               </div>
             </button>
+            </div>
           </div>
         </div>
       </header>
@@ -127,7 +162,7 @@ const Header = ({ currentPath = "/" }: HeaderProps) => {
                         transition={{ delay: 0.1 + index * 0.1, duration: 0.5 }}
                       >
                         <a
-                          href={link.href}
+                          href={L(link.href)}
                           className={`group block py-4 border-b border-border/30 hover:border-foreground transition-colors duration-500`}
                         >
                           <span className="font-mono text-xs uppercase tracking-[0.3em] text-muted-foreground block mb-2">
@@ -158,31 +193,39 @@ const Header = ({ currentPath = "/" }: HeaderProps) => {
                     {/* Acquire CTA */}
                     <div>
                       <span className="font-mono text-xs uppercase tracking-[0.3em] text-muted-foreground block mb-4">
-                        Acquire Work
+                        {t.acquireWork}
                       </span>
                       <a
-                        href="/available"
+                        href={L("/available")}
                         className="btn-museum"
                       >
-                        View Available Works
+                        {t.viewAvailableWorks}
                       </a>
                     </div>
 
                     {/* Contact */}
                     <div>
                       <span className="font-mono text-xs uppercase tracking-[0.3em] text-muted-foreground block mb-4">
-                        Contact
+                        {t.contact}
                       </span>
-                      <ContactDialog>
+                      <ContactDialog lang={lang}>
                         <button className="font-mono text-sm hover:text-muted-foreground transition-colors text-left">
                           hello@leroybrothers.com
                         </button>
                       </ContactDialog>
                     </div>
 
+                    {/* Language */}
+                    <div>
+                      <span className="font-mono text-xs uppercase tracking-[0.3em] text-muted-foreground block mb-4">
+                        {t.language}
+                      </span>
+                      <LangSwitch />
+                    </div>
+
                     {/* Year */}
                     <div className="font-mono text-xs text-muted-foreground">
-                      Est. 1997 — Present
+                      {t.est}
                     </div>
                   </motion.div>
                 </div>

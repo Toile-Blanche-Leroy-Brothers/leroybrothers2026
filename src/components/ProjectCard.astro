@@ -1,18 +1,21 @@
 ---
 import type { Project } from "@/data/projects";
+import { localizePath, type Lang } from "@/i18n";
 
 interface Props {
   project: Project;
   index: number;
+  lang?: Lang;
 }
 
-const { project, index } = Astro.props;
+const { project, index, lang = "en" } = Astro.props;
+const viewLabel = { en: "View Project", fr: "Voir le projet", nl: "Bekijk project" }[lang];
 const yearDisplay = project.yearLabel ?? (project.yearEnd ? `${project.year}–${project.yearEnd}` : project.year);
 const objPos = project.thumbnailPosition === "bottom" ? "object-bottom" : project.thumbnailPosition === "top" ? "object-top" : "object-center";
 ---
 
 <article class="animate-fade-in-up" style={`animation-delay: ${Math.min(index * 100, 300)}ms`}>
-  <a href={`/project/${project.slug}`} class="group block">
+  <a href={localizePath(`/project/${project.slug}`, lang)} class="group block">
     <div class="relative overflow-hidden mb-6 glitch-hover scanlines">
       <div class="aspect-[4/3] bg-muted">
         <img
@@ -27,7 +30,7 @@ const objPos = project.thumbnailPosition === "bottom" ? "object-bottom" : projec
       <div class="noise-overlay" />
       <div class="absolute inset-0 bg-foreground/0 group-hover:bg-foreground/10 transition-all duration-500 flex items-center justify-center">
         <span class="font-mono text-xs uppercase tracking-[0.3em] text-background opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-foreground/80 px-4 py-2">
-          View Project
+          {viewLabel}
         </span>
       </div>
     </div>

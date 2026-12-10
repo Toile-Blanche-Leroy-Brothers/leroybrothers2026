@@ -1,22 +1,10 @@
 ---
-import Layout from "@/layouts/Layout.astro";
-import ExhibitionGallery from "@/views/ExhibitionGallery";
-import { exhibitionsWithPhotos as exhibitions } from "@/data/exhibitions";
+import Page from "@/views/pages/ExhibitionPage.astro";
+import { exhibitionsWithPhotos } from "@/data/exhibitions";
 
 export function getStaticPaths() {
-  return exhibitions.map((exhibition) => ({
-    params: { slug: exhibition.slug },
-    props: { exhibition },
-  }));
+  return exhibitionsWithPhotos.map((exhibition) => ({ params: { slug: exhibition.slug }, props: { exhibition } }));
 }
-
-const { exhibition } = Astro.props;
 ---
 
-<Layout
-  title={`${exhibition.title} | Leroy Brothers`}
-  description={`${exhibition.title}, ${exhibition.venue}, ${exhibition.year}. Installation views.`}
-  ogImage={exhibition.coverImage}
->
-  <ExhibitionGallery slug={exhibition.slug} client:load />
-</Layout>
+<Page lang="en" exhibition={Astro.props.exhibition} />

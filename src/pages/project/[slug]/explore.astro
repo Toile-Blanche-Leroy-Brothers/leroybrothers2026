@@ -1,22 +1,10 @@
 ---
-import Layout from "@/layouts/Layout.astro";
-import ProjectExplore from "@/views/ProjectExplore";
+import Page from "@/views/pages/ExplorePage.astro";
 import { projects } from "@/data/projects";
 
 export function getStaticPaths() {
-  return projects.map((project) => ({
-    params: { slug: project.slug },
-    props: { project },
-  }));
+  return projects.map((project) => ({ params: { slug: project.slug }, props: { project } }));
 }
-
-const { project } = Astro.props;
 ---
 
-<Layout
-  title={`${project.title} — In-Depth | Leroy Brothers`}
-  description={project.tagline}
-  ogImage={project.thumbnail}
->
-  <ProjectExplore slug={project.slug} client:load />
-</Layout>
+<Page lang="en" project={Astro.props.project} />
