@@ -52,7 +52,6 @@ const content: ContentTr = {
   mediums: {
     "Acrylic paint / Prints / metal bar": "Peinture acrylique / tirages / barre métallique",
     "Aluminum sculpture": "Sculpture en aluminium",
-    "Bronze & Copper plaque": "Bronze et plaque de cuivre",
     "Bronze & brass plaque": "Bronze et plaque de laiton",
     "Bronze & brass plaque, steel table": "Bronze et plaque de laiton, table en acier",
     "Bronze & gold leaf": "Bronze et feuille d'or",

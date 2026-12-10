@@ -52,7 +52,6 @@ const content: ContentTr = {
   mediums: {
     "Acrylic paint / Prints / metal bar": "Acrylverf / prints / metalen staaf",
     "Aluminum sculpture": "Sculptuur in aluminium",
-    "Bronze & Copper plaque": "Brons en koperen plaquette",
     "Bronze & brass plaque": "Brons en messing plaquette",
     "Bronze & brass plaque, steel table": "Brons en messing plaquette, stalen tafel",
     "Bronze & gold leaf": "Brons en bladgoud",
