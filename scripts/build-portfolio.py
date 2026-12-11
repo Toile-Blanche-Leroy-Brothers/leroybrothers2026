@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SUPERSEDED (Dec 2026): the portfolio is now designed as a slide deck in Claude and exported to PDF.
+# Running this script would overwrite public/downloads/leroy-brothers-toile-blanche-portfolio.pdf with the old text-only version.
 """
 Builds public/downloads/leroy-brothers-toile-blanche-portfolio.pdf from the
 Toile Blanche entry in src/data/projects.ts, so the PDF always matches the site.
