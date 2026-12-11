@@ -72,6 +72,7 @@ const content: ContentTr = {
     ["(15 to 20 Dec 2026)", "(15 tot 20 dec 2026)"],
     ["(December 2026)", "(december 2026)"],
     ["(18 Nov to 2 Dec 2013)", "(18 nov tot 2 dec 2013)"],
+    ["Egorov and Anna", "Egorov en Anna"],
     ["MMOMA Moscow Museum of Modern Art", "MMOMA, Museum voor Moderne Kunst Moskou"],
     ["ArtEtazh Museum of Modern Art", "ArtEtazh Museum voor Moderne Kunst"],
     ["deSingel International Arts Centre", "deSingel internationale kunstcampus"],
