@@ -365,12 +365,12 @@ Présélectionné, New Technological Art Award, Fondation Liedts-Meesen, Gand, 2
   "bd-rtst": {
     category: "Art des réseaux sociaux",
     tagline: "Plateforme sociale où les votes des utilisateurs déterminaient la production artistique et la récompense physique. 2010-2012.",
-    description: "Une plateforme web construite par Leroy Brothers en 2010. Les utilisateurs inscrits envoyaient des photographies et de courts textes, votaient pour les contributions des autres et déterminaient, par un classement collectif, celles qui serviraient de base à des œuvres physiques. Les utilisateurs les mieux classés étaient invités aux expositions, transport et hébergement compris, et crédités comme coauteurs. Exposé : Art Beijing, 2011.",
+    description: "Une plateforme web construite par Leroy Brothers en 2010. Les utilisateurs inscrits envoyaient des photographies et de courts textes, votaient pour les contributions des autres et déterminaient, par un classement collectif, celles qui serviraient de base à des œuvres physiques. Les utilisateurs les mieux classés étaient invités aux expositions, transport et hébergement compris, et crédités comme coauteurs. Exposé : Art Beijing, 2011 ; acb Galeria, Budapest, 2012.",
     operationalDescription: `Une plateforme web construite par Leroy Brothers en 2010. Les utilisateurs inscrits envoyaient des photographies et de courts textes, votaient pour les contributions des autres et déterminaient, par un classement collectif, celles qui serviraient de base à des œuvres physiques. Les utilisateurs les mieux classés étaient invités aux expositions, transport et hébergement compris, et crédités comme coauteurs. Les artistes fixaient les paramètres du système et se retiraient de tout contrôle éditorial.
 
 La plateforme mettait en œuvre la question vers laquelle le collectif avançait depuis les portraits MySpace : une œuvre peut-elle être produite sans l'intervention de l'artiste ? BDR-tist n'était pas une question rhétorique. C'était un test en état de marche.
 
-Exposé : Art Beijing, 2011.`,
+Exposé : Art Beijing, 2011 ; Portraitures of Accidental Human Relationships, acb Galeria, Budapest, 2012.`,
     criticalWriting: [
       {
         attribution: "Le texte suivant a été écrit par Sári Stenczer, historienne de l'art, commissaire et critique, à l'occasion de l'exposition BDR-tist.",

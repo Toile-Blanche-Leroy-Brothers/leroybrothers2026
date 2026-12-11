@@ -25,7 +25,7 @@ const content: ContentTr = {
 
   series: {
     compositions: {
-      description: "Grilles de neuf panneaux construites à partir des images et messages les mieux notés par les utilisateurs, montrées à l'acb Galeria (Budapest), à l'ArtEtazh (Vladivostok) et au MMOMA (Moscou).",
+      description: "Grilles de neuf panneaux construites à partir des images et messages les mieux notés par les utilisateurs, montrées à l'ArtEtazh (Vladivostok) et au MMOMA (Moscou).",
       medium: "Tirages Lambda sur aluminium en caissons acryliques, jusqu'à 180 × 180 cm",
     },
     dissections: { description: "Montrées dans Dissections in the Cloud, Mia&D Singapour avec Shtager Gallery, 2014." },

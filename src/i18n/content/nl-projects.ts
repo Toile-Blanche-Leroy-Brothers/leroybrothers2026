@@ -365,12 +365,12 @@ Genomineerd, New Technological Art Award, Liedts-Meesen Foundation, Gent, 2008. 
   "bd-rtst": {
     category: "Social media-kunst",
     tagline: "Sociaal platform waar de stemmen van gebruikers de artistieke output en de fysieke beloning bepaalden. 2010-2012.",
-    description: "Een webplatform, in 2010 gebouwd door Leroy Brothers. Geregistreerde gebruikers laadden foto's en korte teksten op, stemden op elkaars inzendingen en bepaalden via een collectieve rangschikking welke bijdragen de basis werden voor fysieke kunstwerken. De best gerangschikte gebruikers werden naar de tentoonstellingen gevlogen, ondergebracht en vermeld als mede-auteurs. Tentoongesteld: Art Beijing, 2011.",
+    description: "Een webplatform, in 2010 gebouwd door Leroy Brothers. Geregistreerde gebruikers laadden foto's en korte teksten op, stemden op elkaars inzendingen en bepaalden via een collectieve rangschikking welke bijdragen de basis werden voor fysieke kunstwerken. De best gerangschikte gebruikers werden naar de tentoonstellingen gevlogen, ondergebracht en vermeld als mede-auteurs. Tentoongesteld: Art Beijing, 2011; acb Galeria, Boedapest, 2012.",
     operationalDescription: `Een webplatform, in 2010 gebouwd door Leroy Brothers. Geregistreerde gebruikers laadden foto's en korte teksten op, stemden op elkaars inzendingen en bepaalden via een collectieve rangschikking welke bijdragen de basis werden voor fysieke kunstwerken. De best gerangschikte gebruikers werden naar de tentoonstellingen gevlogen, ondergebracht en vermeld als mede-auteurs. De kunstenaars legden de parameters van het systeem vast en trokken zich terug uit elke redactionele controle.
 
 Het platform voerde de vraag uit waar het collectief sinds de MySpace-portretten naartoe werkte: kan een kunstwerk worden gemaakt zonder tussenkomst van de kunstenaar? BDR-tist was geen retorische vraag. Het was een werkende test.
 
-Tentoongesteld: Art Beijing, 2011.`,
+Tentoongesteld: Art Beijing, 2011; Portraitures of Accidental Human Relationships, acb Galeria, Boedapest, 2012.`,
     criticalWriting: [
       {
         attribution: "De volgende tekst werd geschreven door Sári Stenczer, kunsthistorica, curator en criticus, naar aanleiding van de tentoonstelling BDR-tist.",

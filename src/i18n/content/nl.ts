@@ -25,7 +25,7 @@ const content: ContentTr = {
 
   series: {
     compositions: {
-      description: "Rasters van negen panelen, opgebouwd uit de best gestemde beelden en berichten van gebruikers, getoond in acb Galeria (Boedapest), ArtEtazh (Vladivostok) en MMOMA (Moskou).",
+      description: "Rasters van negen panelen, opgebouwd uit de best gestemde beelden en berichten van gebruikers, getoond in ArtEtazh (Vladivostok) en MMOMA (Moskou).",
       medium: "Lambdaprints op aluminium in acrylkasten, tot 180 × 180 cm",
     },
     dissections: { description: "Getoond in Dissections in the Cloud, Mia&D Singapore met Shtager Gallery, 2014." },
