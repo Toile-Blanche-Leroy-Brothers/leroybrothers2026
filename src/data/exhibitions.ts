@@ -337,7 +337,7 @@ export const exhibitions: Exhibition[] = [
     title: "Witness Your World for Mumiy Troll – part 2",
     year: "2013",
     type: "solo",
-    venue: "MMOMA Moscow Museum of Modern Art",
+    venue: "MMOMA Moscow Museum of Modern Art, Gogolevsky 10 (18 Nov to 2 Dec 2013). Curated by Andrey Egorov and Anna Arutyunyan",
     project: "witness-your-world",
     coverImage: "/images/exhibitions/moscow-moma-saint-petersburg-lazarev/01.jpg",
     images: [

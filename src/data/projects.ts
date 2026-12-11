@@ -588,12 +588,12 @@ Shortlisted, New Technological Art Award, Liedts-Meesen Foundation, Ghent, 2008.
     year: "2010",
     yearEnd: "2012",
     tagline: "Social platform where user votes determined artistic output and physical reward. 2010–2012.",
-    description: "A web platform built by Leroy Brothers in 2010. Registered users uploaded photographs and short texts, voted on each other's submissions, and determined through collective ranking which contributions became the basis for physical artworks. The top-ranked users were flown to exhibitions, accommodated, and credited as co-authors. Exhibited: Art Beijing, 2011.",
+    description: "A web platform built by Leroy Brothers in 2010. Registered users uploaded photographs and short texts, voted on each other's submissions, and determined through collective ranking which contributions became the basis for physical artworks. The top-ranked users were flown to exhibitions, accommodated, and credited as co-authors. Exhibited: Art Beijing, 2011; acb Galeria, Budapest, 2012.",
     operationalDescription: `A web platform built by Leroy Brothers in 2010. Registered users uploaded photographs and short texts, voted on each other's submissions, and determined through collective ranking which contributions became the basis for physical artworks. The top-ranked users were flown to exhibitions, accommodated, and credited as co-authors. The artists set the system parameters and withdrew from editorial control.
 
 The platform ran the question the collective had been building toward since the MySpace portraits: can an artwork be produced without the intervention of the artist? BDR-tist was not a rhetorical question. It was a functioning test.
 
-Exhibited: Art Beijing, 2011.`,
+Exhibited: Art Beijing, 2011; Portraitures of Accidental Human Relationships, acb Galeria, Budapest, 2012.`,
     criticalWriting: [{
       attribution: "The following text was written by Sári Stenczer, art historian, curator, and critic, on the occasion of the BDR-tist exhibition.",
       note: "The platform launched in 2010; the Art Beijing exhibition took place in 2011.",

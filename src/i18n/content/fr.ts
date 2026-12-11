@@ -25,7 +25,7 @@ const content: ContentTr = {
 
   series: {
     compositions: {
-      description: "Grilles de neuf panneaux construites à partir des images et messages les mieux notés par les utilisateurs, montrées à l'acb Galeria (Budapest), à l'ArtEtazh (Vladivostok) et au MMOMA (Moscou).",
+      description: "Grilles de neuf panneaux construites à partir des images et messages les mieux notés par les utilisateurs, montrées à l'ArtEtazh (Vladivostok) et au MMOMA (Moscou).",
       medium: "Tirages Lambda sur aluminium en caissons acryliques, jusqu'à 180 × 180 cm",
     },
     dissections: { description: "Montrées dans Dissections in the Cloud, Mia&D Singapour avec Shtager Gallery, 2014." },
@@ -71,6 +71,8 @@ const content: ContentTr = {
     ["(19 Dec 2026 to 28 Feb 2027)", "(du 19 déc. 2026 au 28 févr. 2027)"],
     ["(15 to 20 Dec 2026)", "(du 15 au 20 déc. 2026)"],
     ["(December 2026)", "(décembre 2026)"],
+    ["(18 Nov to 2 Dec 2013)", "(du 18 nov. au 2 déc. 2013)"],
+    ["Egorov and Anna", "Egorov et Anna"],
     ["MMOMA Moscow Museum of Modern Art", "MMOMA, Musée d'art moderne de Moscou"],
     ["ArtEtazh Museum of Modern Art", "Musée d'art moderne ArtEtazh"],
     ["deSingel International Arts Centre", "deSingel, centre international des arts"],

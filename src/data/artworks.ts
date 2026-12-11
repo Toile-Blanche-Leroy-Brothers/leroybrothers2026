@@ -13,7 +13,7 @@ export const artworkCategories: ArtworkCategory[] = [
   {
     id: "compositions",
     title: "Compositions",
-    description: "Nine-panel grids built from the highest-voted user images and messages, shown at acb Galeria (Budapest), ArtEtazh (Vladivostok) and MMOMA (Moscow).",
+    description: "Nine-panel grids built from the highest-voted user images and messages, shown at ArtEtazh (Vladivostok) and MMOMA (Moscow).",
     years: "2012–2013",
     medium: "Lambda prints on aluminium in acrylic boxes, up to 180 × 180 cm",
     artworks: [
