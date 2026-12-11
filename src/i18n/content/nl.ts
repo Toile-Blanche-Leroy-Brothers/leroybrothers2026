@@ -71,6 +71,7 @@ const content: ContentTr = {
     ["(19 Dec 2026 to 28 Feb 2027)", "(19 dec 2026 tot 28 feb 2027)"],
     ["(15 to 20 Dec 2026)", "(15 tot 20 dec 2026)"],
     ["(December 2026)", "(december 2026)"],
+    ["(18 Nov to 2 Dec 2013)", "(18 nov tot 2 dec 2013)"],
     ["MMOMA Moscow Museum of Modern Art", "MMOMA, Museum voor Moderne Kunst Moskou"],
     ["ArtEtazh Museum of Modern Art", "ArtEtazh Museum voor Moderne Kunst"],
     ["deSingel International Arts Centre", "deSingel internationale kunstcampus"],
