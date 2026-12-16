@@ -80,8 +80,6 @@ const textRole = (x: (typeof criticalTexts)[number]) => (x.authorRole ? t?.criti
 const pressSummary = (x: (typeof press)[number]) => t?.pressItems[x.outlet]?.summary ?? x.summary;
 const pressType = (x: (typeof press)[number]) => t?.pressItems[x.outlet]?.type ?? x.type;
 const videoNote = (v: (typeof videos)[number]) => t?.videos[v.youtubeId ?? v.vimeoId ?? ""] ?? v.note;
----\s*\n(?:---\s*\n)?/, "").trim());
-const label = "font-mono text-xs uppercase tracking-[0.3em] text-muted-foreground";
 ---
 
 <Layout title={copy.metaTitle} description={copy.metaDescription}>
