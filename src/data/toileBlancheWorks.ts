@@ -335,6 +335,16 @@ export const toileBlancheWorks: TBWork[] = [
     "dimensions": "",
     "image": "/images/projects/toile-blanche/works/installation-mean-exposure-room.jpg",
     "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/"
+  },
+  {
+    "title": "The Liability (installation view, first version)",
+    "year": 2026,
+    "series": "The Liability (Collateral)",
+    "log": "log-02-fiscal-architecture",
+    "medium": "Vacuum-sealed documents",
+    "dimensions": "",
+    "image": "/images/projects/toile-blanche/works/installation-the-liability-v1.jpg",
+    "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/"
   }
 ];
 

@@ -50,6 +50,7 @@ const content: ContentTr = {
   },
 
   mediums: {
+    "Vacuum-sealed documents": "Vacuüm verzegelde documenten",
     "Framed print on canvas, black & red ink": "Ingelijste print op doek, zwarte en rode inkt",
     "Print on aluminium, acrylic paint": "Print op aluminium, acrylverf",
     "Acrylic paint / Prints / metal bar": "Acrylverf / prints / metalen staaf",
