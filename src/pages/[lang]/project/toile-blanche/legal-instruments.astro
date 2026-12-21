@@ -1,0 +1,10 @@
+---
+import Page from "@/views/pages/TBSectionPage.astro";
+import { LEGAL_SECTION } from "@/data/toileBlanche";
+import { langStaticPaths, type Lang } from "@/i18n";
+
+export const getStaticPaths = langStaticPaths;
+const lang = Astro.params.lang as Lang;
+---
+
+<Page lang={lang} section={LEGAL_SECTION} />

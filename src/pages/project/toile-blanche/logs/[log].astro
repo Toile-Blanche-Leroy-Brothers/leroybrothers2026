@@ -1,0 +1,10 @@
+---
+import Page from "@/views/pages/TBSectionPage.astro";
+import { tbLogs } from "@/data/toileBlanche";
+
+export function getStaticPaths() {
+  return tbLogs.map((l) => ({ params: { log: l.anchor.replace(/^log-\d{2}-/, "") }, props: { section: l.anchor } }));
+}
+---
+
+<Page lang="en" section={Astro.props.section} />
