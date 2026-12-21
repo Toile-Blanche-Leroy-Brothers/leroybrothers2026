@@ -8,15 +8,6 @@ import projects from "./fr-projects";
 const content: ContentTr = {
   projects,
 
-  logs: {
-    "log-01-entrance": { title: "Entrée", summary: "Le matériel du seuil : la signature, les protocoles d'accès et une lacune délibérée dans les données." },
-    "log-02-fiscal-architecture": { title: "Architecture fiscale", summary: "La paperasse qui fait tenir le bâtiment debout." },
-    "log-03-consumption-profile": { title: "Profil de consommation", summary: "Le métabolisme de l'hôtel, lu en direct." },
-    "log-04-maintenance-waste": { title: "Déchets d'entretien", summary: "Ce dont le bâtiment se débarrasse pour rester présentable." },
-    "log-05-transactional-residuals": { title: "Résidus transactionnels", summary: "Ce que les clients laissent derrière eux, et ce qui part avec eux." },
-    "log-06-closing-audit": { title: "Audit de clôture", summary: "L'exercice fiscal, clôturé et archivé." },
-  },
-
   instruments: [
     { title: "The Constructive Obligation", detail: "Ce que tout propriétaire doit construire. 99 ans." },
     { title: "The Syndicate", detail: "Qui finance l'extension et entre dans le registre fondateur." },

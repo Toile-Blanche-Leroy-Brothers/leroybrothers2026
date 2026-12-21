@@ -8,15 +8,6 @@ import projects from "./nl-projects";
 const content: ContentTr = {
   projects,
 
-  logs: {
-    "log-01-entrance": { title: "Ingang", summary: "De hardware van de drempel: de handtekening, de toegangsprotocollen en één bewuste leemte in de data." },
-    "log-02-fiscal-architecture": { title: "Fiscale architectuur", summary: "Het papierwerk dat het gebouw overeind houdt." },
-    "log-03-consumption-profile": { title: "Verbruiksprofiel", summary: "Het metabolisme van het hotel, live afgelezen." },
-    "log-04-maintenance-waste": { title: "Onderhoudsafval", summary: "Wat het gebouw afwerpt om presentabel te blijven." },
-    "log-05-transactional-residuals": { title: "Transactionele resten", summary: "Wat gasten achterlaten, en wat met hen vertrekt." },
-    "log-06-closing-audit": { title: "Slotaudit", summary: "Het boekjaar, afgesloten en gearchiveerd." },
-  },
-
   instruments: [
     { title: "The Constructive Obligation", detail: "Wat elke eigenaar moet bouwen. 99 jaar." },
     { title: "The Syndicate", detail: "Wie de uitbreiding financiert en in het stichtingsregister wordt opgenomen." },

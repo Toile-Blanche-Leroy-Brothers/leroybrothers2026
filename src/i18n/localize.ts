@@ -13,6 +13,7 @@ import { exhibitions, type Exhibition } from "@/data/exhibitions";
 import { toileBlancheWorks, type TBWork } from "@/data/toileBlancheWorks";
 import { toileBlancheLogs, toileBlancheInstruments, type TBLog } from "@/data/toileBlancheLogs";
 import { headingIds } from "@/lib/projectContent";
+import { tbLogs } from "@/data/toileBlanche";
 
 const content: Record<Exclude<Lang, "en">, ContentTr> = { fr, nl };
 export const tr = (lang: Lang): ContentTr | null => (lang === "en" ? null : content[lang]);
@@ -83,8 +84,8 @@ export const getLocalizedExhibitions = (lang: Lang): Exhibition[] => exhibitions
 
 export const getLocalizedLogs = (lang: Lang): TBLog[] =>
   toileBlancheLogs.map((l) => {
-    const t = tr(lang)?.logs[l.anchor];
-    return t ? { ...l, title: t.title, summary: t.summary } : l;
+    const r = tbLogs.find((x) => x.anchor === l.anchor);
+    return r ? { ...l, title: r.title[lang], summary: r.summary[lang] } : l;
   });
 
 export const getLocalizedInstruments = (lang: Lang) => {

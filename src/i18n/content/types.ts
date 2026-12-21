@@ -17,8 +17,6 @@ export interface ProjectTr {
 
 export interface ContentTr {
   projects: Record<string, ProjectTr>;
-  /** Toile Blanche logs, by anchor id */
-  logs: Record<string, { title: string; summary: string }>;
   instruments: Array<{ title: string; detail: string }>;
   /** Witness Your World series, by id */
   series: Record<string, { description?: string; medium?: string }>;
