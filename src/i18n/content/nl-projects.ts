@@ -72,13 +72,18 @@ De resultatenrekening overgezet in 400 uur handborduurwerk. De inkomsten in goud
 In productie.
 
 The Service Agreement (Lobby Flowers)
-Ingelijst juridisch contract, inkt op perkament, notariszegel, lege sokkel, verse bloemen in vaas. 70 × 100 cm, zoals bepaald in de akte.
+Ingelijst juridisch contract, inkt op perkament, notariszegel, lege sokkel, verse bloemen in vaas. 100 × 140 cm, zoals bepaald in de akte.
 Een sculptuur die door het recht wordt bepaald. De verzamelaar onderhoudt de bloeminventaris voor altijd.
 Geproduceerd.
 
 The Liability (Collateral)
-Originele eigendomsakte van het hotel, persoonlijke bankwaarborgen van de kunstenaars, notariële leningsovereenkomsten, vacuüm verzegeld in industrieel polyamide. Tafel in roestvrij staal, koudkathodelicht. 300 × 80 × 90 cm.
-De documenten waarvan het bestaan van de instelling afhangt, voorgesteld als forensisch bewijsmateriaal.
+Originele eigendomsakte van het hotel, persoonlijke bankwaarborgen van de kunstenaars, notariële leningsovereenkomsten, vacuüm verzegeld in industrieel polyamide. 40 × 30 cm.
+De meeste institutionele kritiek is een risicoloze simulatie; hier is de financiële blootstelling echt. De aktes en waarborgen die de instelling in leven houden, voorgesteld als forensisch bewijsmateriaal.
+Geproduceerd, enkel op aanvraag.
+
+The Discrepancy (Gross to Net)
+Labor Taxonomy 001-006. Ingelijste print op doek, zwarte en rode inkt. 40 × 55 cm elk.
+Loonstroken geannoteerd om de werkelijke kost van arbeid en het gewicht van de inhoudingen bloot te leggen: de kloof tussen wat de instelling betaalt en wat de werknemer ontvangt.
 Geproduceerd.
 
 LOG 03 - VERBRUIKSPROFIEL
@@ -130,14 +135,9 @@ De zon die tekent op de gordijnen van suite i3. Het werk groeit zonder ingreep.
 Lopend, duurwerk.
 
 Necropolis (Deadhead)
-12.000 gedroogde rozenkoppen (Rosa 'Iceberg'), glazen kubus, stalen onderstel. 100 × 100 × 100 cm.
-Eén boekjaar bloemenafval, gefossiliseerd.
+Deadhead 001 Rosemary, Deadhead 002 Olive tree, Deadhead 003 Lavender. Gedroogde rozemarijn, olijftakjes en lavendel van het hoteldomein, plexiglazen doos. 30 × 30 × 30 cm elk.
+Een volledig seizoen snoeiafval uit de tuin, gearchiveerd: het plantenverlies achter een onberispelijk mediterraan decor.
 Geproduceerd.
-
-Site Yield (Specimens)
-Lavendel, snoeihout van olijfbomen en rozemarijn van het hoteldomein, plexiglazen doos, archieflabel. 30 × 30 × 30 cm elk.
-Het onderhoudsafval van de tuin, in dozen gestoken en geclassificeerd als specimens.
-Geproduceerd, lopend.
 
 Petrified Inventory (Day 0)
 500 kg gebruikt hotellinnen, lakens, handdoeken, badjassen, industrieel portlandcement, stalen wapening. 60 × 60 × 180 cm.
@@ -167,6 +167,11 @@ Artifacts of Departure (The Collection)
 Gepolijst brons, gegoten volgens de verloren-wasmethode op basis van de oorspronkelijke achtergelaten voorwerpen, gegraveerde messing plaquette met ID, datum, plaats, vinder en klant. Editie van 3 + 1 AP per voorwerp. Afzonderlijke afgietsels en Artifacts Tables.
 Voorwerpen die gasten achterlieten, zonnebrillen, koptelefoons, een camera, een boek, een opblaaseend, krijgen geologische duurzaamheid.
 Geproduceerd, lopend.
+
+Mean Exposure (The Spectacle)
+Spectacle 1-4. Print op aluminium, acrylverf. 70 × 120 cm elk. Unieke werken.
+Elk werk legt alle beelden van een reel, gedraaid in het hotel, over elkaar tot één beeld. Het onderwerp verdwijnt. Wat overblijft is een economie waarin er zijn minder telt dan er gezien worden.
+Geproduceerd.
 
 LOG 06 - SLOTAUDIT
 

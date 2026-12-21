@@ -17,9 +17,9 @@ export interface TBWork {
 
 export const toileBlancheWorks: TBWork[] = [
   {
-    "title": "Lavender",
+    "title": "Deadhead 003 Lavender",
     "year": 2026,
-    "series": "Site Yield (Specimens)",
+    "series": "Necropolis (Deadhead)",
     "log": "log-04-maintenance-waste",
     "medium": "Lavender in perspex box",
     "dimensions": "30 × 30 × 30 cm",
@@ -27,9 +27,9 @@ export const toileBlancheWorks: TBWork[] = [
     "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/9541-leroy-brothers-lavender-2026/"
   },
   {
-    "title": "Olive",
+    "title": "Deadhead 002 Olive tree",
     "year": 2026,
-    "series": "Site Yield (Specimens)",
+    "series": "Necropolis (Deadhead)",
     "log": "log-04-maintenance-waste",
     "medium": "Olive prunings in perspex box",
     "dimensions": "30 × 30 × 30 cm",
@@ -37,9 +37,9 @@ export const toileBlancheWorks: TBWork[] = [
     "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/9542-leroy-brothers-olive-2026/"
   },
   {
-    "title": "Rosemary",
+    "title": "Deadhead 001 Rosemary",
     "year": 2026,
-    "series": "Site Yield (Specimens)",
+    "series": "Necropolis (Deadhead)",
     "log": "log-04-maintenance-waste",
     "medium": "Rosemary in perspex box",
     "dimensions": "30 × 30 × 30 cm",

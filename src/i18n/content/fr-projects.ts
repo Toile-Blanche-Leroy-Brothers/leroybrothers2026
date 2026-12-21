@@ -72,13 +72,18 @@ Le compte de résultat retranscrit en 400 heures de broderie manuelle. Les recet
 En production.
 
 The Service Agreement (Lobby Flowers)
-Contrat juridique encadré, encre sur vélin, sceau notarial, socle vide, fleurs fraîches en vase. 70 × 100 cm, selon les termes de l'acte.
+Contrat juridique encadré, encre sur vélin, sceau notarial, socle vide, fleurs fraîches en vase. 100 × 140 cm, selon les termes de l'acte.
 Une sculpture définie par le droit. Le collectionneur entretient l'inventaire floral à perpétuité.
 Produite.
 
 The Liability (Collateral)
-Acte de propriété original de l'hôtel, garanties bancaires personnelles des artistes, contrats de prêt notariés, scellés sous vide dans du polyamide industriel. Table en acier inoxydable, lumière à cathode froide. 300 × 80 × 90 cm.
-Les documents dont dépend l'existence de l'institution, présentés comme des pièces à conviction.
+Acte de propriété original de l'hôtel, garanties bancaires personnelles des artistes, contrats de prêt notariés, scellés sous vide dans du polyamide industriel. 40 × 30 cm.
+La plupart des critiques institutionnelles sont des simulations sans risque ; ici, l'exposition financière est réelle. Les actes et garanties qui maintiennent l'institution en vie, présentés comme des pièces à conviction.
+Produite, sur demande uniquement.
+
+The Discrepancy (Gross to Net)
+Labor Taxonomy 001-006. Tirage encadré sur toile, encre noire et rouge. 40 × 55 cm chacun.
+Des bulletins de salaire annotés pour révéler le coût réel du travail et le poids des prélèvements : l'écart entre ce que paie l'institution et ce que perçoit le salarié.
 Produite.
 
 LOG 03 - PROFIL DE CONSOMMATION
@@ -130,14 +135,9 @@ Le soleil qui dessine sur les rideaux de la suite i3. L'œuvre s'accumule sans i
 En cours, durationnelle.
 
 Necropolis (Deadhead)
-12 000 têtes de roses séchées (Rosa 'Iceberg'), cube de verre, sous-structure en acier. 100 × 100 × 100 cm.
-Une année fiscale de déchets floraux, fossilisée.
+Deadhead 001 Rosemary, Deadhead 002 Olive tree, Deadhead 003 Lavender. Romarin, rameaux d'olivier et lavande séchés du domaine de l'hôtel, boîte en plexiglas. 30 × 30 × 30 cm chacune.
+Une saison entière de tailles du jardin, archivée : la perte végétale derrière un décor méditerranéen parfait.
 Produite.
-
-Site Yield (Specimens)
-Lavande, tailles d'olivier et romarin du domaine de l'hôtel, boîte en plexiglas, étiquette d'archive. 30 × 30 × 30 cm chacune.
-Les déchets d'entretien du jardin, mis en boîte et classés comme spécimens.
-Produite, en cours.
 
 Petrified Inventory (Day 0)
 500 kg de linge d'hôtel usagé, draps, serviettes, peignoirs, ciment Portland industriel, armatures en acier. 60 × 60 × 180 cm.
@@ -167,6 +167,11 @@ Artifacts of Departure (The Collection)
 Bronze poli, coulé à la cire perdue à partir des objets abandonnés d'origine, plaque de laiton gravée indiquant l'identifiant, la date, le lieu, la personne qui l'a trouvé et le client. Édition de 3 + 1 EA par objet. Pièces uniques et Artifacts Tables.
 Les objets oubliés par les clients, lunettes de soleil, casques audio, un appareil photo, un livre, un canard gonflable, élevés à la permanence géologique.
 Produite, en cours.
+
+Mean Exposure (The Spectacle)
+Spectacle 1-4. Tirage sur aluminium, peinture acrylique. 70 × 120 cm chacun. Pièces uniques.
+Chaque œuvre superpose toutes les images d'un reel tourné à l'hôtel en une seule image. Le sujet s'efface. Il reste une économie où être là compte moins qu'être vu là.
+Produite.
 
 LOG 06 - AUDIT DE CLÔTURE
 

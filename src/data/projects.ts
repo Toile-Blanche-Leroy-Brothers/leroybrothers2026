@@ -106,13 +106,18 @@ The profit-and-loss statement transcribed in 400 hours of manual embroidery. Rev
 In production.
 
 The Service Agreement (Lobby Flowers)
-Framed legal contract, ink on vellum, notary seal, empty pedestal, fresh flowers in vase. 70 × 100 cm, as specified in the legal deed.
+Framed legal contract, ink on vellum, notary seal, empty pedestal, fresh flowers in vase. 100 × 140 cm, as specified in the legal deed.
 A sculpture defined by law. The collector maintains the floral inventory in perpetuity.
 Produced.
 
 The Liability (Collateral)
-Original deed to the hotel property, the artists' personal bank guarantees, notarized loan agreements, vacuum-sealed in industrial polyamide. Stainless steel table, cold cathode light. 300 × 80 × 90 cm.
-The documents on which the institution's existence depends, presented as forensic evidence.
+Original deed to the hotel property, the artists' personal bank guarantees, notarized loan agreements, vacuum-sealed in industrial polyamide. 40 × 30 cm.
+Most institutional critique is a risk-free simulation; here the financial exposure is real. The deeds and guarantees that keep the institution alive, presented as forensic evidence.
+Produced - by application only.
+
+The Discrepancy (Gross to Net)
+Labor Taxonomy 001-006. Framed print on canvas, black and red ink. 40 × 55 cm each.
+Payslips annotated to expose the real cost of labour and the weight of deductions: the gap between what the institution pays and what the employee receives.
 Produced.
 
 LOG 03 - CONSUMPTION PROFILE
@@ -164,14 +169,9 @@ The sun drawing on the curtains of Suite i3. The work accumulates without interv
 Ongoing - durational.
 
 Necropolis (Deadhead)
-12,000 dried rose heads (Rosa 'Iceberg'), glass cube, steel sub-structure. 100 × 100 × 100 cm.
-One fiscal year of floral waste, fossilised.
+Deadhead 001 Rosemary, Deadhead 002 Olive tree, Deadhead 003 Lavender. Dried rosemary, olive twigs and lavender from the hotel grounds, perspex box. 30 × 30 × 30 cm each.
+A full season of pruning waste from the gardens, archived: the plant loss behind a flawless Mediterranean setting.
 Produced.
-
-Site Yield (Specimens)
-Lavender, olive prunings and rosemary from the hotel grounds, perspex box, archival label. 30 × 30 × 30 cm each.
-The garden's maintenance waste, boxed and classified as specimens.
-Produced - ongoing.
 
 Petrified Inventory (Day 0)
 500 kg of used hotel linens, sheets, towels, robes, industrial Portland cement, steel rebar. 60 × 60 × 180 cm.
@@ -201,6 +201,11 @@ Artifacts of Departure (The Collection)
 Polished bronze, lost-wax cast from original abandoned objects, engraved brass plaque recording ID, date, location, finder and client. Edition of 3 + 1 AP per object. Single casts and Artifacts Tables.
 Objects left behind by guests, sunglasses, headphones, a camera, a book, an inflatable duck, granted geological permanence.
 Produced - ongoing.
+
+Mean Exposure (The Spectacle)
+Spectacle 1-4. Print on aluminium, acrylic paint. 70 × 120 cm each. Unique works.
+Each work superimposes every frame of a reel shot at the hotel into a single image. The subject disappears. What remains is an economy where being there counts less than being seen there.
+Produced.
 
 LOG 06 - CLOSING AUDIT
 
