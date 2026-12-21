@@ -50,6 +50,7 @@ const content: ContentTr = {
   },
 
   mediums: {
+    "Vacuum-sealed documents": "Documents scellés sous vide",
     "Framed print on canvas, black & red ink": "Tirage encadré sur toile, encre noire et rouge",
     "Print on aluminium, acrylic paint": "Tirage sur aluminium, peinture acrylique",
     "Acrylic paint / Prints / metal bar": "Peinture acrylique / tirages / barre métallique",
