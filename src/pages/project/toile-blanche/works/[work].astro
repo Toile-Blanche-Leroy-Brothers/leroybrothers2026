@@ -1,0 +1,10 @@
+---
+import Page from "@/views/pages/TBWorkPage.astro";
+import { tbWorks } from "@/data/toileBlanche";
+
+export function getStaticPaths() {
+  return tbWorks.map((w) => ({ params: { work: w.id }, props: { id: w.id } }));
+}
+---
+
+<Page lang="en" id={Astro.props.id} />

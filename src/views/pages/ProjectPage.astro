@@ -4,6 +4,7 @@ import ProjectDetail from "@/views/ProjectDetail";
 import type { Project } from "@/data/projects";
 import { localizeProject, projectHeadingIds, worksByLog, getLocalizedSeries } from "@/i18n/localize";
 import type { Lang } from "@/i18n";
+import { tbWorkPathsByTitle } from "@/data/toileBlanche";
 
 interface Props { lang: Lang; project: Project }
 const { lang } = Astro.props;
@@ -11,6 +12,7 @@ const project = localizeProject(Astro.props.project, lang);
 const ids = projectHeadingIds(project.slug);
 // Only the props a page needs are sent to the browser.
 const logWorks = project.slug === "toile-blanche" ? worksByLog(lang) : {};
+const workLinks = project.slug === "toile-blanche" ? tbWorkPathsByTitle : {};
 const series = project.slug === "witness-your-world" ? getLocalizedSeries(lang) : [];
 // The critical texts are only shown on the explore page.
 const pageProject = { ...project, criticalWriting: undefined, exploreContent: undefined, operationalDescription: undefined, extendedDescription: undefined };
@@ -22,5 +24,5 @@ const pageProject = { ...project, criticalWriting: undefined, exploreContent: un
   ogImage={project.thumbnail}
   preloadImage={project.thumbnail}
 >
-  <ProjectDetail project={pageProject} lang={lang} headingIds={ids} logWorks={logWorks} series={series} client:load />
+  <ProjectDetail project={pageProject} lang={lang} headingIds={ids} logWorks={logWorks} workLinks={workLinks} series={series} client:load />
 </Layout>

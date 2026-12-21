@@ -2,14 +2,14 @@ import { useCallback, useEffect } from "react";
 import { X, ChevronLeft, ChevronRight } from "lucide-react";
 import SafeImg from "@/components/SafeImg";
 import type { TBWork } from "@/data/toileBlancheWorks";
-import type { Lang } from "@/i18n";
+import { localizePath, type Lang } from "@/i18n";
 
 const STUDIO_EMAIL = "hello@leroybrothers.com";
 
 const copy = {
-  en: { enquire: "Enquire about this work", subject: "Enquiry", close: "Close", prev: "Previous work", next: "Next work" },
-  fr: { enquire: "Demander des informations", subject: "Demande d'informations", close: "Fermer", prev: "Œuvre précédente", next: "Œuvre suivante" },
-  nl: { enquire: "Meer informatie over dit werk", subject: "Informatieaanvraag", close: "Sluiten", prev: "Vorig werk", next: "Volgend werk" },
+  en: { page: "About this work", enquire: "Enquire about this work", subject: "Enquiry", close: "Close", prev: "Previous work", next: "Next work" },
+  fr: { page: "À propos de cette œuvre", enquire: "Demander des informations", subject: "Demande d'informations", close: "Fermer", prev: "Œuvre précédente", next: "Œuvre suivante" },
+  nl: { page: "Over dit werk", enquire: "Meer informatie over dit werk", subject: "Informatieaanvraag", close: "Sluiten", prev: "Vorig werk", next: "Volgend werk" },
 };
 
 interface WorkLightboxProps {
@@ -91,6 +91,14 @@ const WorkLightbox = ({ works, index, lang = "en", onClose, onIndex }: WorkLight
         >
           {c.enquire}
         </a>
+        {w.work && (
+          <a
+            href={localizePath(`/project/toile-blanche/works/${w.work}`, lang)}
+            className="inline-block mt-4 ml-6 font-mono text-xs uppercase tracking-[0.2em] underline underline-offset-4 hover:opacity-70 transition-opacity"
+          >
+            {c.page}
+          </a>
+        )}
         {many && (
           <p className="font-mono text-xs tracking-[0.2em] opacity-50 mt-3">
             {index + 1} / {works.length}

@@ -1,0 +1,12 @@
+---
+import Page from "@/views/pages/TBWorkPage.astro";
+import { tbWorks } from "@/data/toileBlanche";
+import { translatedLangs, type Lang } from "@/i18n";
+
+export function getStaticPaths() {
+  return translatedLangs.flatMap((lang) => tbWorks.map((w) => ({ params: { lang, work: w.id }, props: { id: w.id } })));
+}
+const lang = Astro.params.lang as Lang;
+---
+
+<Page lang={lang} id={Astro.props.id} />

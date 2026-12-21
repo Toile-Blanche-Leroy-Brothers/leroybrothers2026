@@ -787,3 +787,9 @@ export const toileBlancheContent = (lang: Lang): string =>
     ...tbWorksIn(LEGAL_SECTION).map((w) => workBlock(w, lang)),
     tbLegal.closing[lang],
   ].join("\n\n");
+
+/** Page of one work, e.g. /project/toile-blanche/works/the-discrepancy (prefix with the language via localizePath). */
+export const tbWorkPath = (id: string) => `/project/toile-blanche/works/${id}`;
+
+/** Work title -> work page path, used to link the titles in the project page text. */
+export const tbWorkPathsByTitle: Record<string, string> = Object.fromEntries(tbWorks.map((w) => [w.title, tbWorkPath(w.id)]));
