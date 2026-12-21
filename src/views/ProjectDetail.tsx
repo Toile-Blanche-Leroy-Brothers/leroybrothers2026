@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import ImageLightbox from "@/components/ImageLightbox";
+import WorkLightbox from "@/components/WorkLightbox";
 import type { Project } from "@/data/projects";
 import type { TBWork } from "@/data/toileBlancheWorks";
 import type { ArtworkCategory } from "@/data/artworks";
@@ -14,7 +15,6 @@ const copy = {
     back: "Back to Archive",
     fullSize: "View Full Size",
     produced: "Produced works",
-    availableThrough: "Available through",
     statement: "In-Depth Art Statement",
     visitTB: "Visit Toile Blanche",
     tbcProgramme: "TB Contemporary — Exhibition Programme",
@@ -35,7 +35,6 @@ const copy = {
     back: "Retour aux archives",
     fullSize: "Voir en grand",
     produced: "Œuvres produites",
-    availableThrough: "Disponibles via",
     statement: "Note d'intention détaillée",
     visitTB: "Découvrir Toile Blanche",
     tbcProgramme: "TB Contemporary : programme d'expositions",
@@ -56,7 +55,6 @@ const copy = {
     back: "Terug naar het archief",
     fullSize: "Volledig formaat",
     produced: "Geproduceerde werken",
-    availableThrough: "Beschikbaar via",
     statement: "Uitgebreid kunstenaarsstatement",
     visitTB: "Bezoek Toile Blanche",
     tbcProgramme: "TB Contemporary: tentoonstellingsprogramma",
@@ -93,6 +91,7 @@ const ProjectDetail = ({ project, lang = "en", headingIds = [], logWorks = {}, s
   
   const [seriesLightbox, setSeriesLightbox] = useState<{ images: string[]; index: number } | null>(null);
   const [lightboxOpen, setLightboxOpen] = useState(false);
+  const [workView, setWorkView] = useState<{ works: TBWork[]; index: number } | null>(null);
   const [lightboxIndex, setLightboxIndex] = useState(0);
 
   if (!project) {
@@ -232,13 +231,12 @@ const ProjectDetail = ({ project, lang = "en", headingIds = [], logWorks = {}, s
                                 {c.produced} ({works.length})
                               </p>
                               <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
-                                {works.map((w) => (
-                                  <a
+                                {works.map((w, wi) => (
+                                  <button
+                                    type="button"
                                     key={w.image}
-                                    href={w.tbcUrl}
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    className="group block"
+                                    onClick={() => setWorkView({ works, index: wi })}
+                                    className="group block text-left w-full cursor-zoom-in"
                                   >
                                     <div className="aspect-square bg-muted overflow-hidden mb-2">
                                       <img
@@ -253,16 +251,9 @@ const ProjectDetail = ({ project, lang = "en", headingIds = [], logWorks = {}, s
                                     <p className="text-xs text-muted-foreground leading-snug">
                                       {[w.medium, w.dimensions].filter(Boolean).join(", ")}
                                     </p>
-                                  </a>
+                                  </button>
                                 ))}
                               </div>
-                              <p className="text-xs text-muted-foreground mt-4">
-                                {c.availableThrough}{" "}
-                                <a href="https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/" target="_blank" rel="noopener noreferrer" className="underline">
-                                  Toile Blanche Contemporary
-                                </a>
-                                .
-                              </p>
                             </div>
                           )}
                         </div>
@@ -487,6 +478,13 @@ const ProjectDetail = ({ project, lang = "en", headingIds = [], logWorks = {}, s
       )}
 
       {/* Lightbox */}
+      <WorkLightbox
+        works={workView?.works ?? []}
+        index={workView ? workView.index : null}
+        lang={lang}
+        onClose={() => setWorkView(null)}
+        onIndex={(i) => setWorkView((v) => (v ? { ...v, index: i } : v))}
+      />
       <ImageLightbox
         images={project.images}
         currentIndex={lightboxIndex}
