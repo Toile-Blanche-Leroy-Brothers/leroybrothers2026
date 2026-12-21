@@ -19,10 +19,14 @@ Un hôtel en activité continue depuis 2004. Vingt-deux suites, deux restaurants
 
 Le 30 avril 2026, une plaque en laiton coulé a été posée sur la façade extérieure. On peut y lire :
 
-Concrete, organic matter, algorithms, labor, capital, and Mediterranean sunlight.
+LEROY BROTHERS
+TOILE BLANCHE, 2026
+Site-specific durational ecosystem.
+Architectural substrate, cultivated biomass, linen inventory, service labor, circulating capital, and transient biological occupancy.
 43.7011° N, 7.1211° E
+Variable dimensions (17.576m² - 24/24h)
 
-(Béton, matière organique, algorithmes, travail, capital et soleil méditerranéen.)
+(Écosystème durationnel in situ. Substrat architectural, biomasse cultivée, inventaire de linge, travail de service, capital circulant et occupation biologique transitoire. Dimensions variables.)
 
 La plaque est le cartel de tout le bâtiment. À partir de cette date, tout ce qui se trouve au-delà du seuil, le personnel, les clients, l'inventaire, les déclarations fiscales, les cycles d'entretien, les instruments de dette, les résidus biologiques, est classé comme matériau sculptural.
 
@@ -75,7 +79,7 @@ Produite.
 The Liability (Collateral)
 Acte de propriété original de l'hôtel, garanties bancaires personnelles des artistes, contrats de prêt notariés, scellés sous vide dans du polyamide industriel. Table en acier inoxydable, lumière à cathode froide. 300 × 80 × 90 cm.
 Les documents dont dépend l'existence de l'institution, présentés comme des pièces à conviction.
-En production.
+Produite.
 
 LOG 03 - PROFIL DE CONSOMMATION
 
@@ -128,7 +132,7 @@ En cours, durationnelle.
 Necropolis (Deadhead)
 12 000 têtes de roses séchées (Rosa 'Iceberg'), cube de verre, sous-structure en acier. 100 × 100 × 100 cm.
 Une année fiscale de déchets floraux, fossilisée.
-En production.
+Produite.
 
 Site Yield (Specimens)
 Lavande, tailles d'olivier et romarin du domaine de l'hôtel, boîte en plexiglas, étiquette d'archive. 30 × 30 × 30 cm chacune.

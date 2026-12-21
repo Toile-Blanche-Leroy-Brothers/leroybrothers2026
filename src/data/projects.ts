@@ -55,8 +55,12 @@ A hotel in continuous operation since 2004. Twenty-two suites, two restaurants, 
 
 On 30 April 2026, a cast brass plaque was installed on the exterior facade. It reads:
 
-Concrete, organic matter, algorithms, labor, capital, and Mediterranean sunlight.
+LEROY BROTHERS
+TOILE BLANCHE, 2026
+Site-specific durational ecosystem.
+Architectural substrate, cultivated biomass, linen inventory, service labor, circulating capital, and transient biological occupancy.
 43.7011° N, 7.1211° E
+Variable dimensions (17.576m² - 24/24h)
 
 The plaque is the wall label for the entire building. From that date, everything inside the threshold, staff, guests, inventory, tax returns, maintenance cycles, debt instruments, biological residue, is classified as sculptural material.
 
@@ -109,7 +113,7 @@ Produced.
 The Liability (Collateral)
 Original deed to the hotel property, the artists' personal bank guarantees, notarized loan agreements, vacuum-sealed in industrial polyamide. Stainless steel table, cold cathode light. 300 × 80 × 90 cm.
 The documents on which the institution's existence depends, presented as forensic evidence.
-In production.
+Produced.
 
 LOG 03 - CONSUMPTION PROFILE
 
@@ -162,7 +166,7 @@ Ongoing - durational.
 Necropolis (Deadhead)
 12,000 dried rose heads (Rosa 'Iceberg'), glass cube, steel sub-structure. 100 × 100 × 100 cm.
 One fiscal year of floral waste, fossilised.
-In production.
+Produced.
 
 Site Yield (Specimens)
 Lavender, olive prunings and rosemary from the hotel grounds, perspex box, archival label. 30 × 30 × 30 cm each.

@@ -19,10 +19,14 @@ Een hotel dat sinds 2004 onafgebroken in bedrijf is. Tweeëntwintig suites, twee
 
 Op 30 april 2026 werd op de buitengevel een plaquette in gegoten messing aangebracht. Daarop staat:
 
-Concrete, organic matter, algorithms, labor, capital, and Mediterranean sunlight.
+LEROY BROTHERS
+TOILE BLANCHE, 2026
+Site-specific durational ecosystem.
+Architectural substrate, cultivated biomass, linen inventory, service labor, circulating capital, and transient biological occupancy.
 43.7011° N, 7.1211° E
+Variable dimensions (17.576m² - 24/24h)
 
-(Beton, organisch materiaal, algoritmes, arbeid, kapitaal en mediterraans zonlicht.)
+(Locatiespecifiek ecosysteem van lange duur. Architecturaal substraat, gecultiveerde biomassa, linneninventaris, dienstverlenende arbeid, circulerend kapitaal en tijdelijke biologische bewoning. Variabele afmetingen.)
 
 De plaquette is het museumlabel van het hele gebouw. Vanaf die datum wordt alles binnen de drempel, personeel, gasten, inventaris, belastingaangiftes, onderhoudscycli, schuldinstrumenten, biologische resten, geclassificeerd als sculpturaal materiaal.
 
@@ -75,7 +79,7 @@ Geproduceerd.
 The Liability (Collateral)
 Originele eigendomsakte van het hotel, persoonlijke bankwaarborgen van de kunstenaars, notariële leningsovereenkomsten, vacuüm verzegeld in industrieel polyamide. Tafel in roestvrij staal, koudkathodelicht. 300 × 80 × 90 cm.
 De documenten waarvan het bestaan van de instelling afhangt, voorgesteld als forensisch bewijsmateriaal.
-In productie.
+Geproduceerd.
 
 LOG 03 - VERBRUIKSPROFIEL
 
@@ -128,7 +132,7 @@ Lopend, duurwerk.
 Necropolis (Deadhead)
 12.000 gedroogde rozenkoppen (Rosa 'Iceberg'), glazen kubus, stalen onderstel. 100 × 100 × 100 cm.
 Eén boekjaar bloemenafval, gefossiliseerd.
-In productie.
+Geproduceerd.
 
 Site Yield (Specimens)
 Lavendel, snoeihout van olijfbomen en rozemarijn van het hoteldomein, plexiglazen doos, archieflabel. 30 × 30 × 30 cm elk.
