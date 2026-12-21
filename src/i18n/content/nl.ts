@@ -50,6 +50,8 @@ const content: ContentTr = {
   },
 
   mediums: {
+    "Framed print on canvas, black & red ink": "Ingelijste print op doek, zwarte en rode inkt",
+    "Print on aluminium, acrylic paint": "Print op aluminium, acrylverf",
     "Acrylic paint / Prints / metal bar": "Acrylverf / prints / metalen staaf",
     "Aluminum sculpture": "Sculptuur in aluminium",
     "Bronze & brass plaque": "Brons en messing plaquette",

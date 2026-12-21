@@ -130,31 +130,31 @@
     "image": "/images/available/artifacts-table-iii-book-adapter-espadrille.jpg"
   },
   {
-    "title": "Lavender",
+    "title": "Deadhead 003 Lavender",
     "year": 2026,
     "medium": "Lavender in perspex box",
     "dimensions": "30 × 30 × 30 cm",
-    "price_eur": 2500,
+    "price_eur": 1500,
     "sold": false,
     "url": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/9541-leroy-brothers-lavender-2026/",
     "image": "/images/available/lavender.jpg"
   },
   {
-    "title": "Olive",
+    "title": "Deadhead 002 Olive tree",
     "year": 2026,
     "medium": "Olive prunes in perspex box",
     "dimensions": "30 × 30 × 30 cm",
-    "price_eur": 2500,
+    "price_eur": 1500,
     "sold": false,
     "url": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/9542-leroy-brothers-olive-2026/",
     "image": "/images/available/olive.jpg"
   },
   {
-    "title": "Rosemary",
+    "title": "Deadhead 001 Rosemary",
     "year": 2026,
     "medium": "Rosemary in perspex box",
     "dimensions": "30 × 30 × 30 cm",
-    "price_eur": 2500,
+    "price_eur": 1500,
     "sold": false,
     "url": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/9540-leroy-brothers-rosemary-2026/",
     "image": "/images/available/rosemary.jpg"
@@ -218,6 +218,66 @@
     "sold": false,
     "url": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/9539-leroy-brothers-sediment-006-2026/",
     "image": "/images/available/sediment-006.jpg"
+  },
+  {
+    "title": "Labor Taxonomy 001",
+    "year": 2026,
+    "medium": "Framed print on canvas, black & red ink",
+    "dimensions": "40 × 55 cm",
+    "price_eur": 900,
+    "sold": false,
+    "url": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/",
+    "image": "/images/available/labor-taxonomy-001.jpg"
+  },
+  {
+    "title": "Labor Taxonomy 002",
+    "year": 2026,
+    "medium": "Framed print on canvas, black & red ink",
+    "dimensions": "40 × 55 cm",
+    "price_eur": 900,
+    "sold": false,
+    "url": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/",
+    "image": "/images/available/labor-taxonomy-002.jpg"
+  },
+  {
+    "title": "Labor Taxonomy 003",
+    "year": 2026,
+    "medium": "Framed print on canvas, black & red ink",
+    "dimensions": "40 × 55 cm",
+    "price_eur": 900,
+    "sold": false,
+    "url": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/",
+    "image": "/images/available/labor-taxonomy-003.jpg"
+  },
+  {
+    "title": "Labor Taxonomy 004",
+    "year": 2026,
+    "medium": "Framed print on canvas, black & red ink",
+    "dimensions": "40 × 55 cm",
+    "price_eur": 900,
+    "sold": false,
+    "url": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/",
+    "image": "/images/available/labor-taxonomy-004.jpg"
+  },
+  {
+    "title": "Labor Taxonomy 005",
+    "year": 2026,
+    "medium": "Framed print on canvas, black & red ink",
+    "dimensions": "40 × 55 cm",
+    "price_eur": 900,
+    "sold": false,
+    "url": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/",
+    "image": "/images/available/labor-taxonomy-005.jpg"
+  },
+  {
+    "title": "Labor Taxonomy 006",
+    "year": 2026,
+    "medium": "Framed print on canvas, black & red ink",
+    "dimensions": "40 × 55 cm",
+    "price_eur": 900,
+    "sold": false,
+    "url": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/",
+    "image": "/images/available/labor-taxonomy-006.jpg"
   },
   {
     "title": "The Sleeper",

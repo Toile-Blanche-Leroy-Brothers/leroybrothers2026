@@ -17,9 +17,9 @@ export interface TBWork {
 
 export const toileBlancheWorks: TBWork[] = [
   {
-    "title": "Lavender",
+    "title": "Deadhead 003 Lavender",
     "year": 2026,
-    "series": "Site Yield (Specimens)",
+    "series": "Necropolis (Deadhead)",
     "log": "log-04-maintenance-waste",
     "medium": "Lavender in perspex box",
     "dimensions": "30 × 30 × 30 cm",
@@ -27,9 +27,9 @@ export const toileBlancheWorks: TBWork[] = [
     "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/9541-leroy-brothers-lavender-2026/"
   },
   {
-    "title": "Olive",
+    "title": "Deadhead 002 Olive tree",
     "year": 2026,
-    "series": "Site Yield (Specimens)",
+    "series": "Necropolis (Deadhead)",
     "log": "log-04-maintenance-waste",
     "medium": "Olive prunings in perspex box",
     "dimensions": "30 × 30 × 30 cm",
@@ -37,9 +37,9 @@ export const toileBlancheWorks: TBWork[] = [
     "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/9542-leroy-brothers-olive-2026/"
   },
   {
-    "title": "Rosemary",
+    "title": "Deadhead 001 Rosemary",
     "year": 2026,
-    "series": "Site Yield (Specimens)",
+    "series": "Necropolis (Deadhead)",
     "log": "log-04-maintenance-waste",
     "medium": "Rosemary in perspex box",
     "dimensions": "30 × 30 × 30 cm",
@@ -255,6 +255,86 @@ export const toileBlancheWorks: TBWork[] = [
     "dimensions": "70 × 100 cm",
     "image": "/images/projects/toile-blanche/works/sediment-006.jpg",
     "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/9539-leroy-brothers-sediment-006-2026/"
+  },
+  {
+    "title": "Labor Taxonomy 001",
+    "year": 2026,
+    "series": "The Discrepancy (Gross to Net)",
+    "log": "log-02-fiscal-architecture",
+    "medium": "Framed print on canvas, black & red ink",
+    "dimensions": "40 × 55 cm",
+    "image": "/images/projects/toile-blanche/works/labor-taxonomy-001.jpg",
+    "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/"
+  },
+  {
+    "title": "Labor Taxonomy 002",
+    "year": 2026,
+    "series": "The Discrepancy (Gross to Net)",
+    "log": "log-02-fiscal-architecture",
+    "medium": "Framed print on canvas, black & red ink",
+    "dimensions": "40 × 55 cm",
+    "image": "/images/projects/toile-blanche/works/labor-taxonomy-002.jpg",
+    "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/"
+  },
+  {
+    "title": "Labor Taxonomy 003",
+    "year": 2026,
+    "series": "The Discrepancy (Gross to Net)",
+    "log": "log-02-fiscal-architecture",
+    "medium": "Framed print on canvas, black & red ink",
+    "dimensions": "40 × 55 cm",
+    "image": "/images/projects/toile-blanche/works/labor-taxonomy-003.jpg",
+    "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/"
+  },
+  {
+    "title": "Labor Taxonomy 004",
+    "year": 2026,
+    "series": "The Discrepancy (Gross to Net)",
+    "log": "log-02-fiscal-architecture",
+    "medium": "Framed print on canvas, black & red ink",
+    "dimensions": "40 × 55 cm",
+    "image": "/images/projects/toile-blanche/works/labor-taxonomy-004.jpg",
+    "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/"
+  },
+  {
+    "title": "Labor Taxonomy 005",
+    "year": 2026,
+    "series": "The Discrepancy (Gross to Net)",
+    "log": "log-02-fiscal-architecture",
+    "medium": "Framed print on canvas, black & red ink",
+    "dimensions": "40 × 55 cm",
+    "image": "/images/projects/toile-blanche/works/labor-taxonomy-005.jpg",
+    "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/"
+  },
+  {
+    "title": "Labor Taxonomy 006",
+    "year": 2026,
+    "series": "The Discrepancy (Gross to Net)",
+    "log": "log-02-fiscal-architecture",
+    "medium": "Framed print on canvas, black & red ink",
+    "dimensions": "40 × 55 cm",
+    "image": "/images/projects/toile-blanche/works/labor-taxonomy-006.jpg",
+    "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/"
+  },
+  {
+    "title": "Mean Exposure (installation view)",
+    "year": 2026,
+    "series": "Mean Exposure (The Spectacle)",
+    "log": "log-05-transactional-residuals",
+    "medium": "Print on aluminium, acrylic paint",
+    "dimensions": "",
+    "image": "/images/projects/toile-blanche/works/installation-mean-exposure-front.jpg",
+    "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/"
+  },
+  {
+    "title": "Mean Exposure (installation view, Toile Blanche Contemporary)",
+    "year": 2026,
+    "series": "Mean Exposure (The Spectacle)",
+    "log": "log-05-transactional-residuals",
+    "medium": "Print on aluminium, acrylic paint",
+    "dimensions": "",
+    "image": "/images/projects/toile-blanche/works/installation-mean-exposure-room.jpg",
+    "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/"
   }
 ];
 
