@@ -28,6 +28,7 @@ export const toileBlancheLogs: TBLog[] = [
     summary: "The paperwork that keeps the building standing.",
     works: ["Fiscal Landscape (The Ledger)", "The Service Agreement (Lobby Flowers)", "The Liability (Collateral)", "The Discrepancy (Gross to Net)"],
     anchor: "log-02-fiscal-architecture",
+    image: "/images/projects/toile-blanche/works/labor-taxonomy-001-tile.jpg",
   },
   {
     number: "03",
