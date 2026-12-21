@@ -73,7 +73,7 @@ const schema = {
               <a href={localizePath(tbWorkPath(w.id), lang)} class="inline-block mt-6 font-mono text-xs uppercase tracking-[0.2em] underline underline-offset-4 hover:opacity-70 transition-opacity">{copy.view} →</a>
             </div>
             {w.photos.length > 0 && (
-              <a href={localizePath(tbWorkPath(w.id), lang)} class="min-w-0 grid grid-cols-2 gap-3 self-start group">
+              <a href={localizePath(tbWorkPath(w.id), lang)} class={`min-w-0 grid ${w.photos.length > 1 ? "grid-cols-2" : "grid-cols-1"} gap-3 self-start group`}>
                 {w.photos.slice(0, 4).map((p) => (
                   <div class="aspect-square bg-muted overflow-hidden">
                     <img src={p.image} alt={`Leroy Brothers, ${p.title}, ${p.year}`} loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
