@@ -167,7 +167,7 @@ const About = ({ lang = "en", soloExhibitions = [], groupExhibitions = [] }: Abo
 
       {/* Horizontal Timeline */}
       <section className="py-16 md:py-24 border-y border-border overflow-hidden">
-        <div className="max-w-content mx-auto px-6 md:px-12 mb-12">
+        <div className="box-content max-w-content mx-auto px-6 md:px-12 mb-12">
           <span className="font-mono text-xs uppercase tracking-[0.3em] text-muted-foreground block mb-4">
             {c.timeline}
           </span>
@@ -196,7 +196,7 @@ const About = ({ lang = "en", soloExhibitions = [], groupExhibitions = [] }: Abo
           ))}
         </div>
         
-        <div className="max-w-content mx-auto px-6 md:px-12 mt-4">
+        <div className="box-content max-w-content mx-auto px-6 md:px-12 mt-4">
           <span className="font-mono text-xs text-muted-foreground flex items-center gap-2">
             <ArrowRight className="w-4 h-4" />
             {c.scroll}

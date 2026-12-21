@@ -16,6 +16,8 @@ const Header = ({ currentPath = "/", lang = "en", altPaths = {} }: HeaderProps) 
   const L = (p: string) => localizePath(p, lang);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  // On the homepage the hero already shows the name in full; the header logo appears once the hero is scrolled past.
+  const [pastHero, setPastHero] = useState(false);
   const [pathname, setPathname] = useState(currentPath);
 
   useEffect(() => {
@@ -25,7 +27,9 @@ const Header = ({ currentPath = "/", lang = "en", altPaths = {} }: HeaderProps) 
   useEffect(() => {
     const handleScroll = () => {
       setScrolled(window.scrollY > 50);
+      setPastHero(window.scrollY > window.innerHeight * 0.6);
     };
+    handleScroll();
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
@@ -52,6 +56,9 @@ const Header = ({ currentPath = "/", lang = "en", altPaths = {} }: HeaderProps) 
     { href: "/about", label: t.nav.practice, description: "" },
     { href: "/press", label: t.nav.press, description: t.nav.pressDesc },
   ];
+
+  const isHome = stripLang(pathname).replace(/\/$/, "") === "";
+  const hideLogo = isHome && !pastHero && !isMenuOpen;
 
   const isActive = (path: string) => stripLang(pathname).replace(/\/$/, "") === path.replace(/\/$/, "");
 
@@ -89,12 +96,16 @@ const Header = ({ currentPath = "/", lang = "en", altPaths = {} }: HeaderProps) 
             : 'bg-transparent'
         }`}
       >
-        <div className="max-w-content mx-auto px-6 md:px-12">
+        <div className="box-content max-w-content mx-auto px-6 md:px-12">
           <div className="flex items-center justify-between h-20 md:h-24">
             {/* Logo */}
             <a 
               href={L("/")} 
-              className="font-display text-lg md:text-xl font-bold uppercase tracking-[0.1em] hover:opacity-60 transition-opacity duration-500"
+              aria-hidden={hideLogo || undefined}
+              tabIndex={hideLogo ? -1 : undefined}
+              className={`font-display text-lg md:text-xl font-bold uppercase tracking-[0.1em] hover:opacity-60 transition-opacity duration-500 ${
+                hideLogo ? "opacity-0 pointer-events-none" : "opacity-100"
+              }`}
             >
               Leroy Brothers
             </a>
