@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { Fragment, useState } from "react";
 import { motion } from "framer-motion";
 import ImageLightbox from "@/components/ImageLightbox";
 import WorkLightbox from "@/components/WorkLightbox";
@@ -80,11 +80,13 @@ interface ProjectDetailProps {
   headingIds?: string[];
   /** Produced works per log anchor (Toile Blanche) */
   logWorks?: Record<string, TBWork[]>;
+  /** Work title -> page path (Toile Blanche): those title lines in the text become links. */
+  workLinks?: Record<string, string>;
   /** Witness Your World series */
   series?: ArtworkCategory[];
 }
 
-const ProjectDetail = ({ project, lang = "en", headingIds = [], logWorks = {}, series = [] }: ProjectDetailProps) => {
+const ProjectDetail = ({ project, lang = "en", headingIds = [], logWorks = {}, workLinks = {}, series = [] }: ProjectDetailProps) => {
   const c = copy[lang];
   const L = (p: string) => localizePath(p, lang);
   const slug = project?.slug ?? "";
@@ -224,7 +226,19 @@ const ProjectDetail = ({ project, lang = "en", headingIds = [], logWorks = {}, s
                       const works = prev?.heading ? logWorks[headingIds[headingIndex]] ?? [] : [];
                       return (
                         <div key={i}>
-                          <div className="whitespace-pre-line">{part.text}</div>
+                          <div className="whitespace-pre-line">
+                            {part.text.split("\n").map((line, li, lines) => {
+                              const href = workLinks[line] && (li === 0 || lines[li - 1] === "") ? localizePath(workLinks[line], lang) : null;
+                              return (
+                                <Fragment key={li}>
+                                  {li > 0 && "\n"}
+                                  {href ? (
+                                    <a href={href} className="font-medium text-foreground underline decoration-foreground/40 decoration-1 underline-offset-4 hover:decoration-foreground transition-colors">{line}</a>
+                                  ) : line}
+                                </Fragment>
+                              );
+                            })}
+                          </div>
                           {works.length > 0 && (
                             <div className="not-prose mt-10 mb-4">
                               <p className="font-mono text-xs uppercase tracking-[0.25em] text-muted-foreground mb-4">
