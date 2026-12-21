@@ -2,6 +2,7 @@
 // Landing page for hotel guests and exhibition visitors (QR codes in the suites and at the venues).
 import Layout from "@/layouts/Layout.astro";
 import { getLocalizedLogs } from "@/i18n/localize";
+import { tbSectionPath } from "@/data/toileBlanche";
 import { localizePath, type Lang } from "@/i18n";
 import { useUI } from "@/i18n/ui";
 
@@ -106,7 +107,7 @@ const copy = {
       <h2 class="font-mono text-xs uppercase tracking-[0.3em] text-muted-foreground mb-10">{copy.logs}</h2>
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 border-t border-l border-border">
         {toileBlancheLogs.map((log) => (
-          <a href={L("/project/toile-blanche") + `#${log.anchor}`} class="group block border-r border-b border-border p-8 hover:bg-foreground/[0.03] transition-colors">
+          <a href={L(tbSectionPath(log.anchor))} class="group block border-r border-b border-border p-8 hover:bg-foreground/[0.03] transition-colors">
             <span class="font-mono text-xs uppercase tracking-[0.3em] text-muted-foreground block mb-3">{t.log} {log.number}</span>
             <h3 class="font-display text-2xl font-semibold tracking-tight mb-3">{log.title}</h3>
             <p class="text-sm text-muted-foreground leading-relaxed">{log.summary}</p>

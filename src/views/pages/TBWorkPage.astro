@@ -4,7 +4,7 @@
  * Everything comes from src/data/toileBlanche.ts (text) and src/data/toileBlancheWorks.ts (photos, linked by work id).
  */
 import Layout from "@/layouts/Layout.astro";
-import { tbWorks, tbLogs, tbWorkPath } from "@/data/toileBlanche";
+import { tbWorks, tbLogs, tbWorkPath, tbSectionPath } from "@/data/toileBlanche";
 import { toileBlancheWorks } from "@/data/toileBlancheWorks";
 import { localizeWork } from "@/i18n/localize";
 import { localizePath, type Lang } from "@/i18n";
@@ -26,7 +26,7 @@ const prev = tbWorks[(index - 1 + tbWorks.length) % tbWorks.length];
 const next = tbWorks[(index + 1) % tbWorks.length];
 const log = tbLogs.find((l) => l.anchor === work.section);
 const sectionLabel = log ? `Log ${log.number} · ${log.title[lang]}` : copy.legal;
-const sectionHref = `${localizePath("/project/toile-blanche", lang)}#${work.section}`;
+const sectionHref = localizePath(tbSectionPath(work.section), lang);
 const photos = toileBlancheWorks.filter((p) => p.work === id).map((p) => localizeWork(p, lang));
 const details = work.details[lang];
 const text = work.text[lang];

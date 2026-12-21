@@ -1,0 +1,12 @@
+---
+import Page from "@/views/pages/TBSectionPage.astro";
+import { tbLogs } from "@/data/toileBlanche";
+import { translatedLangs, type Lang } from "@/i18n";
+
+export function getStaticPaths() {
+  return translatedLangs.flatMap((lang) => tbLogs.map((l) => ({ params: { lang, log: l.anchor.replace(/^log-\d{2}-/, "") }, props: { section: l.anchor } })));
+}
+const lang = Astro.params.lang as Lang;
+---
+
+<Page lang={lang} section={Astro.props.section} />

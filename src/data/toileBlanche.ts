@@ -766,30 +766,24 @@ export const tbLegal: { heading: Tr; intro: Tr; closing: Tr } = {
   }
 };
 
-const workBlock = (w: TBWorkRecord, lang: Lang) =>
-  [w.title, w.details[lang], w.text[lang], w.status[lang]].filter((x) => x !== "").join("\n");
-
 export const tbWorksIn = (section: string) => tbWorks.filter((w) => w.section === section);
 
-/** The full project page text for one language (section headings follow src/lib/projectContent.ts). */
+/** The Toile Blanche overview page text for one language: intro, system and each log's summary (section headings follow src/lib/projectContent.ts). The works live on their log and work pages. */
 export const toileBlancheContent = (lang: Lang): string =>
   [
     tbIntro[lang],
     tbSystem.heading[lang],
     tbSystem.text[lang],
-    ...tbLogs.flatMap((log) => [
-      `LOG ${log.number} - ${log.title[lang].toLocaleUpperCase(lang)}`,
-      log.summary[lang],
-      ...tbWorksIn(log.anchor).map((w) => workBlock(w, lang)),
-    ]),
+    ...tbLogs.flatMap((log) => [`LOG ${log.number} - ${log.title[lang].toLocaleUpperCase(lang)}`, log.summary[lang]]),
     tbLegal.heading[lang],
     tbLegal.intro[lang],
-    ...tbWorksIn(LEGAL_SECTION).map((w) => workBlock(w, lang)),
     tbLegal.closing[lang],
   ].join("\n\n");
+
+/** Page of one log, e.g. /project/toile-blanche/logs/fiscal-architecture; the legal section has /project/toile-blanche/legal-instruments. */
+export const tbSectionPath = (section: string) =>
+  section === LEGAL_SECTION ? "/project/toile-blanche/legal-instruments" : `/project/toile-blanche/logs/${section.replace(/^log-\d{2}-/, "")}`;
 
 /** Page of one work, e.g. /project/toile-blanche/works/the-discrepancy (prefix with the language via localizePath). */
 export const tbWorkPath = (id: string) => `/project/toile-blanche/works/${id}`;
 
-/** Work title -> work page path, used to link the titles in the project page text. */
-export const tbWorkPathsByTitle: Record<string, string> = Object.fromEntries(tbWorks.map((w) => [w.title, tbWorkPath(w.id)]));

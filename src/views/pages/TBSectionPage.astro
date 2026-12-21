@@ -1,0 +1,105 @@
+---
+/**
+ * Page of one Toile Blanche log (or of the legal instruments): its summary and every work in it, each linking to its work page.
+ * Everything comes from src/data/toileBlanche.ts (text) and src/data/toileBlancheWorks.ts (photos, linked by work id).
+ */
+import Layout from "@/layouts/Layout.astro";
+import { tbLogs, tbLegal, tbWorksIn, tbWorkPath, tbSectionPath, LEGAL_SECTION } from "@/data/toileBlanche";
+import { toileBlancheWorks } from "@/data/toileBlancheWorks";
+import { localizePath, type Lang } from "@/i18n";
+
+interface Props { lang: Lang; section: string }
+const { lang, section } = Astro.props;
+const SITE = "https://www.leroybrothers.com";
+const copy = {
+  en: { project: "Toile Blanche", log: "Log", legal: "Legal instruments", works: "works", work: "work", view: "View the work", status: "Status", prev: "Previous", next: "Next", back: "Back to Toile Blanche" },
+  fr: { project: "Toile Blanche", log: "Log", legal: "Instruments juridiques", works: "œuvres", work: "œuvre", view: "Voir l'œuvre", status: "État", prev: "Précédent", next: "Suivant", back: "Retour à Toile Blanche" },
+  nl: { project: "Toile Blanche", log: "Log", legal: "Juridische instrumenten", works: "werken", work: "werk", view: "Bekijk het werk", status: "Status", prev: "Vorige", next: "Volgende", back: "Terug naar Toile Blanche" },
+}[lang];
+
+const order = [...tbLogs.map((l) => l.anchor), LEGAL_SECTION];
+const i = order.indexOf(section);
+const label = (anchor: string) => {
+  const l = tbLogs.find((x) => x.anchor === anchor);
+  return l ? { kicker: `${copy.log} ${l.number}`, title: l.title[lang] } : { kicker: copy.project, title: copy.legal };
+};
+const here = label(section);
+const prev = order[(i - 1 + order.length) % order.length];
+const next = order[(i + 1) % order.length];
+const log = tbLogs.find((l) => l.anchor === section);
+const intro = log ? log.summary[lang] : tbLegal.intro[lang];
+const closing = log ? "" : tbLegal.closing[lang];
+const works = tbWorksIn(section).map((w) => ({ ...w, photos: toileBlancheWorks.filter((p) => p.work === w.id) }));
+const ogImage = log?.image ?? works.find((w) => w.photos.length)?.photos[0].image;
+const hubHref = localizePath("/project/toile-blanche", lang);
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  name: `Toile Blanche, ${here.kicker}: ${here.title}`,
+  url: `${SITE}${localizePath(tbSectionPath(section), lang)}`,
+  isPartOf: { "@type": "VisualArtwork", name: "Toile Blanche", url: `${SITE}/project/toile-blanche/` },
+  hasPart: works.map((w) => ({ "@type": "VisualArtwork", name: w.title, url: `${SITE}${localizePath(tbWorkPath(w.id), lang)}` })),
+};
+---
+
+<Layout title={`${here.title} | Toile Blanche | Leroy Brothers`} description={intro.replace(/\s+/g, " ").slice(0, 160)} ogImage={ogImage}>
+  <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+  <article class="px-6 md:px-12 pt-12 md:pt-20 mb-24">
+    <div class="max-w-content mx-auto">
+      <nav class="flex flex-wrap items-center gap-x-4 gap-y-2 mb-10 font-mono text-xs uppercase tracking-[0.3em] text-muted-foreground" aria-label="Breadcrumb">
+        <a href={hubHref} class="hover:text-foreground transition-colors">{copy.project}</a>
+        <span class="w-8 h-px bg-border" aria-hidden="true"></span>
+        <span>{here.kicker}</span>
+      </nav>
+
+      <header class="max-w-3xl mb-16 md:mb-24">
+        <h1 class="font-display text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight mb-10 leading-[0.95]">{here.title}</h1>
+        <div class="text-lg md:text-xl text-foreground/80 leading-relaxed whitespace-pre-line">{intro}</div>
+        <p class="mt-8 font-mono text-xs uppercase tracking-[0.25em] text-muted-foreground">{works.length} {works.length === 1 ? copy.work : copy.works}</p>
+      </header>
+
+      <div>
+        {works.map((w) => (
+          <section class="border-t border-border py-12 md:py-16 grid grid-cols-1 lg:grid-cols-[7fr_5fr] gap-10 lg:gap-24">
+            <div class="min-w-0">
+              <h2 class="font-display text-2xl md:text-3xl font-semibold tracking-tight mb-6">
+                <a href={localizePath(tbWorkPath(w.id), lang)} class="hover:text-muted-foreground transition-colors">{w.title}</a>
+              </h2>
+              {w.details[lang] && <p class="text-sm text-muted-foreground leading-relaxed mb-5 whitespace-pre-line">{w.details[lang]}</p>}
+              {w.text[lang] && <div class="text-base text-foreground/80 leading-relaxed whitespace-pre-line mb-5">{w.text[lang]}</div>}
+              {w.status[lang] && (
+                <p class="text-sm"><span class="font-mono text-xs uppercase tracking-[0.25em] text-muted-foreground mr-3">{copy.status}</span>{w.status[lang]}</p>
+              )}
+              <a href={localizePath(tbWorkPath(w.id), lang)} class="inline-block mt-6 font-mono text-xs uppercase tracking-[0.2em] underline underline-offset-4 hover:opacity-70 transition-opacity">{copy.view} →</a>
+            </div>
+            {w.photos.length > 0 && (
+              <a href={localizePath(tbWorkPath(w.id), lang)} class="min-w-0 grid grid-cols-2 gap-3 self-start group">
+                {w.photos.slice(0, 4).map((p) => (
+                  <div class="aspect-square bg-muted overflow-hidden">
+                    <img src={p.image} alt={`Leroy Brothers, ${p.title}, ${p.year}`} loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+                  </div>
+                ))}
+              </a>
+            )}
+          </section>
+        ))}
+      </div>
+
+      {closing && <p class="border-t border-border pt-12 max-w-3xl text-base text-muted-foreground leading-relaxed">{closing}</p>}
+
+      <nav class="mt-24 pt-8 border-t border-border grid grid-cols-2 gap-8" aria-label="Logs">
+        <a href={localizePath(tbSectionPath(prev), lang)} class="group">
+          <span class="block font-mono text-xs uppercase tracking-[0.25em] text-muted-foreground mb-2">← {copy.prev}: {label(prev).kicker}</span>
+          <span class="block text-base font-medium group-hover:opacity-70 transition-opacity">{label(prev).title}</span>
+        </a>
+        <a href={localizePath(tbSectionPath(next), lang)} class="group text-right">
+          <span class="block font-mono text-xs uppercase tracking-[0.25em] text-muted-foreground mb-2">{copy.next}: {label(next).kicker} →</span>
+          <span class="block text-base font-medium group-hover:opacity-70 transition-opacity">{label(next).title}</span>
+        </a>
+      </nav>
+      <p class="mt-10">
+        <a href={hubHref} class="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground hover:text-foreground transition-colors">{copy.back}</a>
+      </p>
+    </div>
+  </article>
+</Layout>
