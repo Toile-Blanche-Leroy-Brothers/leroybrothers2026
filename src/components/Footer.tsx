@@ -66,7 +66,7 @@ const Footer = ({ lang = "en" }: { lang?: Lang }) => {
     <footer className="border-t border-border bg-foreground text-background">
       {/* Newsletter Section */}
       <div id="studio-letter" className="border-b border-background/10 scroll-mt-24">
-        <div className="max-w-content mx-auto px-6 md:px-12 py-16 md:py-24">
+        <div className="box-content max-w-content mx-auto px-6 md:px-12 py-16 md:py-24">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24 items-center">
             <div>
               <span className="font-mono text-xs uppercase tracking-[0.3em] text-background/50 block mb-4">
@@ -131,7 +131,7 @@ const Footer = ({ lang = "en" }: { lang?: Lang }) => {
       </div>
 
       {/* Main Footer */}
-      <div className="max-w-content mx-auto px-6 md:px-12 py-16 md:py-20">
+      <div className="box-content max-w-content mx-auto px-6 md:px-12 py-16 md:py-20">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 md:gap-8">
           {/* Brand */}
           <div className="md:col-span-2">
