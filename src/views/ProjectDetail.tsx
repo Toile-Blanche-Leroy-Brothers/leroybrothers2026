@@ -233,7 +233,7 @@ const ProjectDetail = ({ project, lang = "en", headingIds = [], logWorks = {}, w
                                 <Fragment key={li}>
                                   {li > 0 && "\n"}
                                   {href ? (
-                                    <a href={href} className="text-foreground underline decoration-border underline-offset-4 hover:decoration-foreground transition-colors">{line}</a>
+                                    <a href={href} className="font-medium text-foreground underline decoration-foreground/40 decoration-1 underline-offset-4 hover:decoration-foreground transition-colors">{line}</a>
                                   ) : line}
                                 </Fragment>
                               );
