@@ -160,8 +160,8 @@ const Header = ({ currentPath = "/", lang = "en", altPaths = {} }: HeaderProps) 
             transition={{ duration: 0.5 }}
             className="fixed inset-0 z-40 bg-background pt-24 md:pt-28"
           >
-            <div className="h-full flex flex-col justify-center px-6 md:px-12 lg:px-24">
-              <div className="max-w-content mx-auto w-full">
+            <div className="h-full overflow-y-auto flex flex-col px-6 md:px-12 lg:px-24">
+              <div className="max-w-content mx-auto w-full my-auto py-8">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24">
                   {/* Main Navigation */}
                   <div className="space-y-2">
@@ -174,18 +174,18 @@ const Header = ({ currentPath = "/", lang = "en", altPaths = {} }: HeaderProps) 
                       >
                         <a
                           href={L(link.href)}
-                          className={`group block py-4 border-b border-border/30 hover:border-foreground transition-colors duration-500`}
+                          className={`group block py-3 border-b border-border/30 hover:border-foreground transition-colors duration-500`}
                         >
-                          <span className="font-mono text-xs uppercase tracking-[0.3em] text-muted-foreground block mb-2">
+                          <span className="font-mono text-xs uppercase tracking-[0.3em] text-muted-foreground block mb-1">
                             0{index + 1}
                           </span>
-                          <span className={`font-display text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight block transition-transform duration-500 group-hover:translate-x-4 ${
+                          <span className={`font-display text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight whitespace-nowrap block transition-transform duration-500 group-hover:translate-x-4 ${
                             isActive(link.href) ? 'text-foreground' : 'text-foreground/70 group-hover:text-foreground'
                           }`}>
                             {link.label}
                           </span>
                           {link.description && (
-                            <span className="font-mono text-xs text-muted-foreground mt-2 block font-semibold">
+                            <span className="font-mono text-xs text-muted-foreground mt-1 block font-semibold">
                               {link.description}
                             </span>
                           )}
