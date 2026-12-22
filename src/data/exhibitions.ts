@@ -897,6 +897,9 @@ export const exhibitions: Exhibition[] = [
       "/images/exhibitions/sh-contemporary-2011/05.jpg",
       "/images/exhibitions/sh-contemporary-2011/06.jpg",
       "/images/exhibitions/sh-contemporary-2011/07.jpg",
+      "/images/exhibitions/sh-contemporary-2011/08.jpg",
+      "/images/exhibitions/sh-contemporary-2011/09.jpg",
+      "/images/exhibitions/sh-contemporary-2011/10.jpg",
     ],
   },
   {
