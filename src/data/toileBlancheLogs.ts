@@ -25,7 +25,7 @@ export const toileBlancheLogs: TBLog[] = tbLogs.map((log) => ({
 
 export const toileBlancheInstruments = [
   { title: "The Constructive Obligation", detail: "What any owner must build. 99 years." },
-  { title: "The Syndicate", detail: "Who funds the expansion and joins the founding record." },
+  { title: "The Syndicate", detail: "Who joins the founding record of the expansion." },
   { title: "The Exit Strategy", detail: "The conditions under which the artists' authority terminates." },
 ];
 

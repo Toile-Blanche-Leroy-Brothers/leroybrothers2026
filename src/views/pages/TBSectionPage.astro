@@ -29,6 +29,7 @@ const next = order[(i + 1) % order.length];
 const log = tbLogs.find((l) => l.anchor === section);
 const intro = log ? log.summary[lang] : tbLegal.intro[lang];
 const closing = log ? "" : tbLegal.closing[lang];
+const notice = log ? "" : tbLegal.notice[lang];
 const works = tbWorksIn(section).map((w) => ({ ...w, photos: toileBlancheWorks.filter((p) => p.work === w.id) }));
 const ogImage = log?.image ?? works.find((w) => w.photos.length)?.photos[0].image;
 const hubHref = localizePath("/project/toile-blanche", lang);
@@ -86,6 +87,7 @@ const schema = {
       </div>
 
       {closing && <p class="border-t border-border pt-12 max-w-3xl text-base text-muted-foreground leading-relaxed">{closing}</p>}
+      {notice && <p class="mt-8 max-w-3xl font-mono text-[11px] uppercase tracking-[0.15em] text-muted-foreground">{notice}</p>}
 
       <nav class="mt-24 pt-8 border-t border-border grid grid-cols-2 gap-8" aria-label="Logs">
         <a href={localizePath(tbSectionPath(prev), lang)} class="group">

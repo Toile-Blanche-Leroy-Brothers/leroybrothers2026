@@ -4,7 +4,7 @@
  * Everything comes from src/data/toileBlanche.ts (text) and src/data/toileBlancheWorks.ts (photos, linked by work id).
  */
 import Layout from "@/layouts/Layout.astro";
-import { tbWorks, tbLogs, tbWorkPath, tbSectionPath } from "@/data/toileBlanche";
+import { tbWorks, tbLogs, tbLegal, tbWorkPath, tbSectionPath } from "@/data/toileBlanche";
 import { toileBlancheWorks } from "@/data/toileBlancheWorks";
 import { localizeWork } from "@/i18n/localize";
 import { localizePath, type Lang } from "@/i18n";
@@ -31,6 +31,7 @@ const photos = toileBlancheWorks.filter((p) => p.work === id).map((p) => localiz
 const details = work.details[lang];
 const text = work.text[lang];
 const status = work.status[lang];
+const notice = log ? "" : tbLegal.notice[lang];
 const description = (text || details).replace(/\s+/g, " ").slice(0, 160);
 const subject = encodeURIComponent(`${copy.subject}: Leroy Brothers, ${work.title}, Toile Blanche (2026)`);
 const ogImage = photos[0]?.image;
@@ -73,6 +74,7 @@ const schema = {
           <a href={`mailto:${STUDIO_EMAIL}?subject=${subject}`} class="inline-block font-mono text-xs uppercase tracking-[0.2em] underline underline-offset-4 hover:opacity-70 transition-opacity">
             {copy.enquire}
           </a>
+          {notice && <p class="mt-8 font-mono text-[11px] uppercase tracking-[0.15em] text-muted-foreground">{notice}</p>}
         </div>
 
         {photos.length > 0 && (

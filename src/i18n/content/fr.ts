@@ -10,7 +10,7 @@ const content: ContentTr = {
 
   instruments: [
     { title: "The Constructive Obligation", detail: "Ce que tout propriétaire doit construire. 99 ans." },
-    { title: "The Syndicate", detail: "Qui finance l'extension et entre dans le registre fondateur." },
+    { title: "The Syndicate", detail: "Qui entre dans le registre fondateur de l'extension." },
     { title: "The Exit Strategy", detail: "Les conditions dans lesquelles l'autorité des artistes prend fin." },
   ],
 

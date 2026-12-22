@@ -711,19 +711,19 @@ export const tbWorks: TBWorkRecord[] = [
     "section": "legal-instruments",
     "title": "The Syndicate (Master Protocol No. X/12)",
     "details": {
-      "en": "Diptych. Blind-embossed master agreement on twin sheets of 600gsm cotton vellum, graphite, Optium Museum Acrylic, white-washed European oak frames. Two panels, each 70 × 100 × 5 cm. Edition of 12 unique instruments: 10 public allocations; artist proofs 11/12 and 12/12 held by Leroy Brothers.",
-      "fr": "Diptyque. Contrat-cadre gaufré à sec sur deux feuilles de vélin de coton 600 g, graphite, Optium Museum Acrylic, cadres en chêne européen blanchi. Deux panneaux, chacun 70 × 100 × 5 cm. Édition de 12 instruments uniques : 10 attributions publiques ; épreuves d'artiste 11/12 et 12/12 conservées par Leroy Brothers.",
-      "nl": "Tweeluik. Blindgedrukte raamovereenkomst op twee vellen katoenperkament van 600 g, grafiet, Optium Museum Acrylic, witgekalkte lijsten in Europees eiken. Twee panelen, elk 70 × 100 × 5 cm. Editie van 12 unieke instrumenten: 10 publieke toewijzingen; artist's proofs 11/12 en 12/12 in het bezit van Leroy Brothers."
+      "en": "Diptych. Blind-embossed master agreement on twin sheets of 600gsm cotton vellum, graphite, Optium Museum Acrylic, white-washed European oak frames. Two panels, each 70 × 100 × 5 cm. Edition of 12 unique instruments; artist proofs 11/12 and 12/12 held by Leroy Brothers.",
+      "fr": "Diptyque. Contrat-cadre gaufré à sec sur deux feuilles de vélin de coton 600 g, graphite, Optium Museum Acrylic, cadres en chêne européen blanchi. Deux panneaux, chacun 70 × 100 × 5 cm. Édition de 12 instruments uniques ; épreuves d'artiste 11/12 et 12/12 conservées par Leroy Brothers.",
+      "nl": "Tweeluik. Blindgedrukte raamovereenkomst op twee vellen katoenperkament van 600 g, grafiet, Optium Museum Acrylic, witgekalkte lijsten in Europees eiken. Twee panelen, elk 70 × 100 × 5 cm. Editie van 12 unieke instrumenten; artist's proofs 11/12 en 12/12 in het bezit van Leroy Brothers."
     },
     "text": {
-      "en": "The founding act of the Toile Blanche expansion. Panel I is the Obligation: the collector lends to the institution at a fixed annual return for a defined term; the artist is designated Debtor. Panel II is the Equity: entry into Le Cercle des Fondateurs, the permanent founding record, inscribed by hand in graphite. The diptych is the agreement - no separate purchase agreement exists. The corporate documents that flow from it are its administrative consequence. They do not supersede the work. The work supersedes them. A transfer of the institution's equity triggers repayment; the founding position and the diptych are perpetual and unaffected.\nPrice: on application.",
-      "fr": "L'acte fondateur de l'extension de Toile Blanche. Le panneau I est l'Obligation : le collectionneur prête à l'institution à un rendement annuel fixe pour une durée définie ; l'artiste est désigné débiteur. Le panneau II est l'Equity : l'entrée dans Le Cercle des Fondateurs, le registre fondateur permanent, inscrite à la main au graphite. Le diptyque est le contrat : il n'existe aucun contrat d'achat séparé. Les documents sociaux qui en découlent en sont la conséquence administrative. Ils ne priment pas sur l'œuvre. L'œuvre prime sur eux. Une cession du capital de l'institution déclenche le remboursement ; la position fondatrice et le diptyque sont perpétuels et n'en sont pas affectés.\nPrix : sur demande.",
-      "nl": "De stichtingsakte van de uitbreiding van Toile Blanche. Paneel I is de Obligatie: de verzamelaar leent aan de instelling tegen een vast jaarlijks rendement voor een bepaalde looptijd; de kunstenaar wordt aangewezen als schuldenaar. Paneel II is de Equity: de toetreding tot Le Cercle des Fondateurs, het permanente stichtingsregister, met de hand in grafiet ingeschreven. Het tweeluik is de overeenkomst: er bestaat geen afzonderlijk koopcontract. De vennootschapsdocumenten die eruit voortvloeien zijn er het administratieve gevolg van. Ze gaan niet boven het werk. Het werk gaat boven hen. Een overdracht van het kapitaal van de instelling leidt tot terugbetaling; de stichterspositie en het tweeluik blijven voor altijd bestaan en worden er niet door geraakt.\nPrijs: op aanvraag."
+      "en": "The founding act of the Toile Blanche expansion. Panel I is the Obligation: a debt instrument in which the artist is designated Debtor. Panel II is the Equity: entry into Le Cercle des Fondateurs, the permanent founding record, inscribed by hand in graphite. The diptych is the agreement - no separate purchase agreement exists. The corporate documents that flow from it are its administrative consequence. They do not supersede the work. The work supersedes them. A transfer of the institution's equity triggers repayment; the founding position and the diptych are perpetual and unaffected.\nTerms are disclosed privately to invited parties.",
+      "fr": "L'acte fondateur de l'extension de Toile Blanche. Le panneau I est l'Obligation : un instrument de dette dans lequel l'artiste est désigné débiteur. Le panneau II est l'Equity : l'entrée dans Le Cercle des Fondateurs, le registre fondateur permanent, inscrite à la main au graphite. Le diptyque est le contrat : il n'existe aucun contrat d'achat séparé. Les documents sociaux qui en découlent en sont la conséquence administrative. Ils ne priment pas sur l'œuvre. L'œuvre prime sur eux. Une cession du capital de l'institution déclenche le remboursement ; la position fondatrice et le diptyque sont perpétuels et n'en sont pas affectés.\nLes conditions sont communiquées en privé aux personnes invitées.",
+      "nl": "De stichtingsakte van de uitbreiding van Toile Blanche. Paneel I is de Obligatie: een schuldinstrument waarin de kunstenaar als schuldenaar wordt aangewezen. Paneel II is de Equity: de toetreding tot Le Cercle des Fondateurs, het permanente stichtingsregister, met de hand in grafiet ingeschreven. Het tweeluik is de overeenkomst: er bestaat geen afzonderlijk koopcontract. De vennootschapsdocumenten die eruit voortvloeien zijn er het administratieve gevolg van. Ze gaan niet boven het werk. Het werk gaat boven hen. Een overdracht van het kapitaal van de instelling leidt tot terugbetaling; de stichterspositie en het tweeluik blijven voor altijd bestaan en worden er niet door geraakt.\nDe voorwaarden worden privé meegedeeld aan genodigden."
     },
     "status": {
-      "en": "Open - ten allocations. Artist role upon subscription: Debtor.",
-      "fr": "Ouvert, dix attributions. Rôle de l'artiste à la souscription : débiteur.",
-      "nl": "Open, tien toewijzingen. Rol van de kunstenaar bij inschrijving: schuldenaar."
+      "en": "By invitation. Artist role: Debtor.",
+      "fr": "Sur invitation. Rôle de l'artiste : débiteur.",
+      "nl": "Op uitnodiging. Rol van de kunstenaar: schuldenaar."
     }
   },
   {
@@ -741,23 +741,28 @@ export const tbWorks: TBWorkRecord[] = [
       "nl": "Het enige werk in het systeem met een prijs. De prijs staat in de stichtingspublicatie."
     },
     "status": {
-      "en": "Pending liquidation. Artist role upon execution: inactive.",
-      "fr": "En attente de liquidation. Rôle de l'artiste à l'exécution : inactif.",
-      "nl": "Wacht op liquidatie. Rol van de kunstenaar bij uitvoering: inactief."
+      "en": "Awaiting execution. Artist role upon execution: inactive.",
+      "fr": "En attente d'exécution. Rôle de l'artiste à l'exécution : inactif.",
+      "nl": "Wacht op uitvoering. Rol van de kunstenaar bij uitvoering: inactief."
     }
   }
 ];
 
-export const tbLegal: { heading: Tr; intro: Tr; closing: Tr } = {
+export const tbLegal: { heading: Tr; intro: Tr; closing: Tr; notice: Tr } = {
+  "notice": {
+    "en": "These pages document artworks. They are not an offer of securities, a public offering or a solicitation of investment.",
+    "fr": "Ces pages documentent des œuvres. Elles ne constituent ni une offre de titres financiers, ni une offre au public, ni une sollicitation d'investissement.",
+    "nl": "Deze pagina's documenteren kunstwerken. Ze vormen geen aanbod van effecten, geen openbare aanbieding en geen uitnodiging tot investering."
+  },
   "heading": {
     "en": "LEGAL INSTRUMENTS",
     "fr": "INSTRUMENTS JURIDIQUES",
     "nl": "JURIDISCHE INSTRUMENTEN"
   },
   "intro": {
-    "en": "The following instruments do not document the institution. They govern it.\n\nTHE CONSTRUCTIVE OBLIGATION establishes what any owner must build.\nTHE SYNDICATE establishes who funds the expansion and joins the founding record.\nTHE EXIT STRATEGY establishes the conditions under which the Artists' authority terminates.\n\nThese three works are not residues. They are active legal configurations. They operate whether or not this page is read.",
-    "fr": "Les instruments suivants ne documentent pas l'institution. Ils la gouvernent.\n\nTHE CONSTRUCTIVE OBLIGATION établit ce que tout propriétaire doit construire.\nTHE SYNDICATE établit qui finance l'extension et entre dans le registre fondateur.\nTHE EXIT STRATEGY établit les conditions dans lesquelles l'autorité des artistes prend fin.\n\nCes trois œuvres ne sont pas des résidus. Ce sont des configurations juridiques actives. Elles opèrent, que cette page soit lue ou non.",
-    "nl": "De volgende instrumenten documenteren de instelling niet. Ze besturen haar.\n\nTHE CONSTRUCTIVE OBLIGATION legt vast wat elke eigenaar moet bouwen.\nTHE SYNDICATE legt vast wie de uitbreiding financiert en in het stichtingsregister wordt opgenomen.\nTHE EXIT STRATEGY legt de voorwaarden vast waaronder het gezag van de kunstenaars eindigt.\n\nDeze drie werken zijn geen resten. Het zijn actieve juridische constructies. Ze werken, of deze pagina nu gelezen wordt of niet."
+    "en": "The following instruments do not document the institution. They govern it.\n\nTHE CONSTRUCTIVE OBLIGATION establishes what any owner must build.\nTHE SYNDICATE establishes who joins the founding record of the expansion.\nTHE EXIT STRATEGY establishes the conditions under which the Artists' authority terminates.\n\nThese three works are not residues. They are active legal configurations. They operate whether or not this page is read.",
+    "fr": "Les instruments suivants ne documentent pas l'institution. Ils la gouvernent.\n\nTHE CONSTRUCTIVE OBLIGATION établit ce que tout propriétaire doit construire.\nTHE SYNDICATE établit qui entre dans le registre fondateur de l'extension.\nTHE EXIT STRATEGY établit les conditions dans lesquelles l'autorité des artistes prend fin.\n\nCes trois œuvres ne sont pas des résidus. Ce sont des configurations juridiques actives. Elles opèrent, que cette page soit lue ou non.",
+    "nl": "De volgende instrumenten documenteren de instelling niet. Ze besturen haar.\n\nTHE CONSTRUCTIVE OBLIGATION legt vast wat elke eigenaar moet bouwen.\nTHE SYNDICATE legt vast wie in het stichtingsregister van de uitbreiding wordt opgenomen.\nTHE EXIT STRATEGY legt de voorwaarden vast waaronder het gezag van de kunstenaars eindigt.\n\nDeze drie werken zijn geen resten. Het zijn actieve juridische constructies. Ze werken, of deze pagina nu gelezen wordt of niet."
   },
   "closing": {
     "en": "Toile Blanche, 2026- . Brass, legal instruments, hotel infrastructure, labor, capital, Mediterranean sunlight. Saint-Paul-de-Vence, France. Michelin Key, 2024. Designated 30 April 2026.",

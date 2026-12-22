@@ -964,7 +964,7 @@ export const exhibitions: Exhibition[] = [
   },
   {
     slug: "update-2-new-technological-art-award-shortlisted-axel-king-2008",
-    title: "Update_2: New Technological Art Award (shortlisted, Axel King)",
+    title: "Update_2: New Technological Art Award (nominated, Axel King)",
     year: "2008",
     type: "group",
     venue: "Zebrastraat / Liedts-Meesen Foundation, Ghent",

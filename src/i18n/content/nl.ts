@@ -10,7 +10,7 @@ const content: ContentTr = {
 
   instruments: [
     { title: "The Constructive Obligation", detail: "Wat elke eigenaar moet bouwen. 99 jaar." },
-    { title: "The Syndicate", detail: "Wie de uitbreiding financiert en in het stichtingsregister wordt opgenomen." },
+    { title: "The Syndicate", detail: "Wie in het stichtingsregister van de uitbreiding wordt opgenomen." },
     { title: "The Exit Strategy", detail: "De voorwaarden waaronder het gezag van de kunstenaars eindigt." },
   ],
 
