@@ -30,6 +30,16 @@
   ],
   "redirects": [
     {
+      "source": "/available",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(fr|nl)/available",
+      "destination": "/:lang/about",
+      "permanent": true
+    },
+    {
       "source": "/artworks",
       "destination": "/project/witness-your-world#series",
       "permanent": true
