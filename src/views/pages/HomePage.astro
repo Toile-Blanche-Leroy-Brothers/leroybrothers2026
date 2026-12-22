@@ -33,9 +33,7 @@ const copy = {
     legal: "Legal Instruments",
     archiveLabel: "01 — The Archive",
     archiveTitle: "1997 to the Present",
-    recent: "Recent",
-    archive: "Archive",
-    decade: (d: number) => `${d}s`,
+    fullArchive: "The full archive",
     collaboration: "Collaboration",
     collaborationText: "For exhibition proposals, institutional inquiries, and acquisition:",
     contact: "contact",
@@ -61,9 +59,7 @@ const copy = {
     legal: "Instruments juridiques",
     archiveLabel: "01 – Les archives",
     archiveTitle: "De 1997 à aujourd'hui",
-    recent: "Récent",
-    archive: "Archives",
-    decade: (d: number) => `${d}`,
+    fullArchive: "Toutes les archives",
     collaboration: "Collaboration",
     collaborationText: "Pour les propositions d'exposition, les demandes institutionnelles et les acquisitions :",
     contact: "contact",
@@ -89,9 +85,7 @@ const copy = {
     legal: "Juridische instrumenten",
     archiveLabel: "01 – Het archief",
     archiveTitle: "Van 1997 tot vandaag",
-    recent: "Recent",
-    archive: "Archief",
-    decade: (d: number) => `${d}`,
+    fullArchive: "Het volledige archief",
     collaboration: "Samenwerking",
     collaborationText: "Voor tentoonstellingsvoorstellen, institutionele vragen en aankopen:",
     contact: "contact",
@@ -105,13 +99,8 @@ const toileBlancheInstruments = getLocalizedInstruments(lang);
 const current = getLocalizedProject("toile-blanche", lang)!;
 // Toile Blanche has its own section above the archive, so it is left out of the grid.
 const allProjects = getLocalizedProjectsByYear(lang).filter((p) => p.slug !== "toile-blanche");
-const projectsByDecade = allProjects.reduce((acc, project) => {
-  const decade = Math.floor(parseInt(project.year) / 10) * 10;
-  if (!acc[decade]) acc[decade] = [];
-  acc[decade].push(project);
-  return acc;
-}, {} as Record<number, typeof allProjects>);
-const decades = Object.keys(projectsByDecade).map(Number).sort((a, b) => b - a);
+// The three most recent projects; the full list is on /archive.
+const latest = allProjects.slice(0, 3);
 ---
 
 <Layout title={copy.metaTitle} description={copy.metaDescription}>
@@ -276,27 +265,14 @@ const decades = Object.keys(projectsByDecade).map(Number).sort((a, b) => b - a);
       </h2>
     </div>
 
-    <div class="relative">
-      {decades.map((decade, decadeIndex) => (
-        <div class="mb-32 md:mb-48 last:mb-0">
-          <div class="sticky top-20 md:top-24 z-10 bg-background py-6 mb-16 md:mb-24">
-            <div class="flex items-baseline gap-4">
-              <span class="font-mono text-xs text-muted-foreground uppercase tracking-[0.3em]">
-                {decadeIndex === 0 ? copy.recent : copy.archive}
-              </span>
-              <h3 class="font-display text-7xl md:text-9xl font-black text-foreground/10 tracking-tighter">
-                {copy.decade(decade)}
-              </h3>
-            </div>
-          </div>
-          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-20 md:gap-y-32">
-            {projectsByDecade[decade].map((project, index) => (
-              <ProjectCard project={project} index={index} lang={lang} />
-            ))}
-          </div>
-        </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-20 md:gap-y-32">
+      {latest.map((project, index) => (
+        <ProjectCard project={project} index={index} lang={lang} />
       ))}
     </div>
+    <a href={L("/archive")} class="group inline-flex items-center gap-3 mt-20 md:mt-28 font-mono text-xs uppercase tracking-[0.2em] border-b border-foreground pb-1 hover:text-muted-foreground transition-colors">
+      {copy.fullArchive} <span class="transition-transform group-hover:translate-x-1">→</span>
+    </a>
   </div>
 </section>
 

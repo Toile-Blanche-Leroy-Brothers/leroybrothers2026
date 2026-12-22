@@ -150,7 +150,13 @@ const Footer = ({ lang = "en" }: { lang?: Lang }) => {
             </span>
             <nav className="flex flex-col gap-4">
               <a 
-                href={L("/")} 
+                href={L("/project/toile-blanche")} 
+                className="text-sm text-background/70 hover:text-background transition-colors"
+              >
+                {t.nav.toileBlanche}
+              </a>
+              <a 
+                href={L("/archive")} 
                 className="text-sm text-background/70 hover:text-background transition-colors"
               >
                 {t.nav.archive}
