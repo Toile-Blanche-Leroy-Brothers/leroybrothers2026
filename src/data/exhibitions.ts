@@ -36,6 +36,9 @@ export const exhibitions: Exhibition[] = [
       "/images/exhibitions/toile-blanche-session-13-generative-institution-2026/04.jpg",
       "/images/exhibitions/toile-blanche-session-13-generative-institution-2026/05.jpg",
       "/images/exhibitions/toile-blanche-session-13-generative-institution-2026/06.jpg",
+      "/images/exhibitions/toile-blanche-session-13-generative-institution-2026/07.jpg",
+      "/images/exhibitions/toile-blanche-session-13-generative-institution-2026/08.jpg",
+      "/images/exhibitions/toile-blanche-session-13-generative-institution-2026/09.jpg",
     ],
   },
   {
@@ -55,6 +58,9 @@ export const exhibitions: Exhibition[] = [
       "/images/exhibitions/generative-institution-protocols-archival-logs-2026/05.jpg",
       "/images/exhibitions/generative-institution-protocols-archival-logs-2026/06.jpg",
       "/images/exhibitions/generative-institution-protocols-archival-logs-2026/07.jpg",
+      "/images/exhibitions/generative-institution-protocols-archival-logs-2026/08.jpg",
+      "/images/exhibitions/generative-institution-protocols-archival-logs-2026/09.jpg",
+      "/images/exhibitions/generative-institution-protocols-archival-logs-2026/10.jpg",
     ],
   },
   {
