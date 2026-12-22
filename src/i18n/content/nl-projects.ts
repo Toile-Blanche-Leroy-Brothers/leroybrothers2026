@@ -162,35 +162,35 @@ Genomineerd, New Technological Art Award, Liedts-Meesen Foundation, Gent, 2008. 
   "bd-rtst": {
     category: "Social media-kunst",
     tagline: "Sociaal platform waar de stemmen van gebruikers de artistieke output en de fysieke beloning bepaalden. 2010-2012.",
-    description: "Een webplatform, in 2010 gebouwd door Leroy Brothers. Geregistreerde gebruikers laadden foto's en korte teksten op, stemden op elkaars inzendingen en bepaalden via een collectieve rangschikking welke bijdragen de basis werden voor fysieke kunstwerken. De best gerangschikte gebruikers werden naar de tentoonstellingen gevlogen, ondergebracht en vermeld als mede-auteurs. Tentoongesteld: Art Beijing, 2011; acb Galeria, Boedapest, 2012.",
+    description: "Een webplatform, in 2010 gebouwd door Leroy Brothers. Geregistreerde gebruikers laadden foto's en korte teksten op, stemden op elkaars inzendingen en bepaalden via een collectieve rangschikking welke bijdragen de basis werden voor fysieke kunstwerken. De best gerangschikte gebruikers werden naar de tentoonstellingen gevlogen, ondergebracht en vermeld als mede-auteurs. Tentoongesteld: Art Beijing, 2010; acb Galeria, Boedapest, 2012.",
     operationalDescription: `Een webplatform, in 2010 gebouwd door Leroy Brothers. Geregistreerde gebruikers laadden foto's en korte teksten op, stemden op elkaars inzendingen en bepaalden via een collectieve rangschikking welke bijdragen de basis werden voor fysieke kunstwerken. De best gerangschikte gebruikers werden naar de tentoonstellingen gevlogen, ondergebracht en vermeld als mede-auteurs. De kunstenaars legden de parameters van het systeem vast en trokken zich terug uit elke redactionele controle.
 
 Het platform voerde de vraag uit waar het collectief sinds de MySpace-portretten naartoe werkte: kan een kunstwerk worden gemaakt zonder tussenkomst van de kunstenaar? BDR-tist was geen retorische vraag. Het was een werkende test.
 
-Tentoongesteld: Art Beijing, 2011; Portraitures of Accidental Human Relationships, acb Galeria, Boedapest, 2012.`,
+Tentoongesteld: Art Beijing, 2010; Portraitures of Accidental Human Relationships, acb Galeria, Boedapest, 2012.`,
     criticalWriting: [
       {
         attribution: "De volgende tekst werd geschreven door Sári Stenczer, kunsthistorica, curator en criticus, naar aanleiding van de tentoonstelling BDR-tist.",
-        note: "Het platform werd gelanceerd in 2010; de tentoonstelling op Art Beijing vond plaats in 2011.",
+        note: "Het platform werd gelanceerd in 2010 en datzelfde jaar getoond op Art Beijing.",
       },
     ],
   },
 
   "symbiotic-cloud": {
     category: "Installatie / Technologie",
-    tagline: "Marmeren brein met ingewerkte koellichamen en computerchips. Gemaakt in 2010. Tentoongesteld op Art Beijing, 2011.",
-    description: "Een marmeren brein: de klassieke vorm, ingelegd met koellichamen, computerchips en tekeningen van schakelingen. De onderdelen werken. Gemaakt in 2010. Tentoongesteld op Art Beijing, 2011.",
+    tagline: "Marmeren brein met ingewerkte koellichamen en computerchips. Gemaakt in 2010. Tentoongesteld op Art Beijing, 2010.",
+    description: "Een marmeren brein: de klassieke vorm, ingelegd met koellichamen, computerchips en tekeningen van schakelingen. De onderdelen werken. Gemaakt in 2010. Tentoongesteld op Art Beijing, 2010.",
     exploreContent: `Een marmeren brein. De klassieke vorm, compact, wit, gehouwen, ingelegd met koellichamen, computerchips en tekeningen van schakelingen. De onderdelen zijn functioneel, niet decoratief. De chips rekenen. De koellichamen voeren warmte af. In een materiaal dat met duurzaamheid en oudheid wordt geassocieerd, draait de hardware van gedistribueerde computing live.
 
 De verwijzing naar insecten in de titel is structureel, niet poëtisch. Mierenkolonies en bijenzwermen werken zonder centraal bevel: elk knooppunt voert lokale instructies uit, en collectief gedrag ontstaat uit het geheel zonder dat één individu het geheel aanstuurt. De computerchips in het marmer werken volgens dezelfde logica: afzonderlijke dataknooppunten die bijdragen aan een netwerk waarvan de intelligentie op het niveau van het systeem bestaat, niet van het onderdeel.
 
-Het werk werd gemaakt in 2010 en getoond op Art Beijing in 2011. Op dat moment had de term "artificiële intelligentie" geen enkele betekenis in de brede cultuur. Cloud computing was een infrastructuurterm, geen filosofische. De vraag die de sculptuur stelde, wat er gebeurt wanneer collectieve machine-intelligentie hetzelfde formele register bewoont als het menselijke denken, was nog geen vraag die de cultuur had geformuleerd.
+Het werk werd gemaakt in 2010 en getoond op Art Beijing in 2010. Op dat moment had de term "artificiële intelligentie" geen enkele betekenis in de brede cultuur. Cloud computing was een infrastructuurterm, geen filosofische. De vraag die de sculptuur stelde, wat er gebeurt wanneer collectieve machine-intelligentie hetzelfde formele register bewoont als het menselijke denken, was nog geen vraag die de cultuur had geformuleerd.
 
 Het is nu de centrale vraag van de cultuur.
 
 Het werk werd niet bijgewerkt. Dat hoeft ook niet.
 
-Marmer, koellichamen, computerchips, tekeningen van schakelingen. Gemaakt in 2010. Tentoongesteld op Art Beijing, 2011.`,
+Marmer, koellichamen, computerchips, tekeningen van schakelingen. Gemaakt in 2010. Tentoongesteld op Art Beijing, 2010.`,
   },
 
   "lernaean-strouthion": {

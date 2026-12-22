@@ -387,15 +387,15 @@ Shortlisted, New Technological Art Award, Liedts-Meesen Foundation, Ghent, 2008.
     year: "2010",
     yearEnd: "2012",
     tagline: "Social platform where user votes determined artistic output and physical reward. 2010–2012.",
-    description: "A web platform built by Leroy Brothers in 2010. Registered users uploaded photographs and short texts, voted on each other's submissions, and determined through collective ranking which contributions became the basis for physical artworks. The top-ranked users were flown to exhibitions, accommodated, and credited as co-authors. Exhibited: Art Beijing, 2011; acb Galeria, Budapest, 2012.",
+    description: "A web platform built by Leroy Brothers in 2010. Registered users uploaded photographs and short texts, voted on each other's submissions, and determined through collective ranking which contributions became the basis for physical artworks. The top-ranked users were flown to exhibitions, accommodated, and credited as co-authors. Exhibited: Art Beijing, 2010; acb Galeria, Budapest, 2012.",
     operationalDescription: `A web platform built by Leroy Brothers in 2010. Registered users uploaded photographs and short texts, voted on each other's submissions, and determined through collective ranking which contributions became the basis for physical artworks. The top-ranked users were flown to exhibitions, accommodated, and credited as co-authors. The artists set the system parameters and withdrew from editorial control.
 
 The platform ran the question the collective had been building toward since the MySpace portraits: can an artwork be produced without the intervention of the artist? BDR-tist was not a rhetorical question. It was a functioning test.
 
-Exhibited: Art Beijing, 2011; Portraitures of Accidental Human Relationships, acb Galeria, Budapest, 2012.`,
+Exhibited: Art Beijing, 2010; Portraitures of Accidental Human Relationships, acb Galeria, Budapest, 2012.`,
     criticalWriting: [{
       attribution: "The following text was written by Sári Stenczer, art historian, curator, and critic, on the occasion of the BDR-tist exhibition.",
-      note: "The platform launched in 2010; the Art Beijing exhibition took place in 2011.",
+      note: "The platform launched in 2010 and was exhibited at Art Beijing the same year.",
       text: `The art collective Leroy Brothers has been in operation since 1997 and is more similar to a 21st century family business than a visual art group. They surf the technological and economic waves of the postmodern world and enthusiastically advocate the democratization of contemporary visual art on the 2.0 waters of the web. These Belgian brothers (...) think that today creativity is far from sufficient in becoming a successful artist; organization, a businesslike approach, and participation in social life are just as important. "You have to be present everywhere," they say. And since they are three, this is relatively easy to achieve for the Leroy Brothers.
 
 Their artworks are perhaps best regarded as farces, which pillory the characteristic features of the art world, and which make use of the novel possibilities offered by globalization – such as the flow of information, easy travel and transport, cheap remote labour, online communication – both in terms of concept and the details of implementation. To them, art is the aestheticization of conceptualism, and is interesting more in its functionality. Thus, they reflect on – and seek to further develop – existing things, systems and technologies. (...)
@@ -435,19 +435,19 @@ All this stands on the important pillars of collective intelligence (as it is of
     slug: "symbiotic-cloud",
     year: "2010",
     yearEnd: "2011",
-    tagline: "Marble brain embedded with heat sinks and computer chips. Produced 2010. Exhibited Art Beijing, 2011.",
-    description: "A marble brain — the classical form embedded with heat sinks, computer chips, and circuit drawings. The components are functional. Produced 2010. Exhibited Art Beijing, 2011.",
+    tagline: "Marble brain embedded with heat sinks and computer chips. Produced 2010. Exhibited Art Beijing, 2010.",
+    description: "A marble brain — the classical form embedded with heat sinks, computer chips, and circuit drawings. The components are functional. Produced 2010. Exhibited Art Beijing, 2010.",
     exploreContent: `A marble brain. The classical form — dense, white, carved — embedded with heat sinks, computer chips, and circuit drawings. The components are functional, not decorative. The chips process. The heat sinks dissipate. Inside a material associated with permanence and antiquity, the hardware of distributed computing runs live.
 
 The insect reference in the title is structural, not poetic. Ant colonies and bee swarms operate without central command — each node executes local instructions, and collective behavior emerges from the aggregate without any individual directing the whole. The computer chips embedded in the marble operate on the same logic: individual data nodes contributing to a network whose intelligence exists at the level of the system, not the component.
 
-The work was produced in 2010 and exhibited at Art Beijing in 2011. At that point, the phrase "artificial intelligence" had no mainstream cultural currency. Cloud computing was an infrastructure term, not a philosophical one. The question the sculpture posed — what happens when collective machine intelligence inhabits the same formal register as human thought — was not yet a question the culture had formulated.
+The work was produced in 2010 and exhibited at Art Beijing in 2010. At that point, the phrase "artificial intelligence" had no mainstream cultural currency. Cloud computing was an infrastructure term, not a philosophical one. The question the sculpture posed — what happens when collective machine intelligence inhabits the same formal register as human thought — was not yet a question the culture had formulated.
 
 It is now the central question of the culture.
 
 The work has not been updated. It does not need to be.
 
-Marble, heat sinks, computer chips, circuit drawings. Produced 2010. Exhibited Art Beijing, 2011.`,
+Marble, heat sinks, computer chips, circuit drawings. Produced 2010. Exhibited Art Beijing, 2010.`,
     images: [
       "/images/projects/symbiotic-cloud/symbiotic-brain-thumb.jpg",
       "/images/projects/symbiotic-cloud/symbiotic-1.jpg",

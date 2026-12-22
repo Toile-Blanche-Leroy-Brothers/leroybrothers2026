@@ -162,35 +162,35 @@ Présélectionné, New Technological Art Award, Fondation Liedts-Meesen, Gand, 2
   "bd-rtst": {
     category: "Art des réseaux sociaux",
     tagline: "Plateforme sociale où les votes des utilisateurs déterminaient la production artistique et la récompense physique. 2010-2012.",
-    description: "Une plateforme web construite par Leroy Brothers en 2010. Les utilisateurs inscrits envoyaient des photographies et de courts textes, votaient pour les contributions des autres et déterminaient, par un classement collectif, celles qui serviraient de base à des œuvres physiques. Les utilisateurs les mieux classés étaient invités aux expositions, transport et hébergement compris, et crédités comme coauteurs. Exposé : Art Beijing, 2011 ; acb Galeria, Budapest, 2012.",
+    description: "Une plateforme web construite par Leroy Brothers en 2010. Les utilisateurs inscrits envoyaient des photographies et de courts textes, votaient pour les contributions des autres et déterminaient, par un classement collectif, celles qui serviraient de base à des œuvres physiques. Les utilisateurs les mieux classés étaient invités aux expositions, transport et hébergement compris, et crédités comme coauteurs. Exposé : Art Beijing, 2010 ; acb Galeria, Budapest, 2012.",
     operationalDescription: `Une plateforme web construite par Leroy Brothers en 2010. Les utilisateurs inscrits envoyaient des photographies et de courts textes, votaient pour les contributions des autres et déterminaient, par un classement collectif, celles qui serviraient de base à des œuvres physiques. Les utilisateurs les mieux classés étaient invités aux expositions, transport et hébergement compris, et crédités comme coauteurs. Les artistes fixaient les paramètres du système et se retiraient de tout contrôle éditorial.
 
 La plateforme mettait en œuvre la question vers laquelle le collectif avançait depuis les portraits MySpace : une œuvre peut-elle être produite sans l'intervention de l'artiste ? BDR-tist n'était pas une question rhétorique. C'était un test en état de marche.
 
-Exposé : Art Beijing, 2011 ; Portraitures of Accidental Human Relationships, acb Galeria, Budapest, 2012.`,
+Exposé : Art Beijing, 2010 ; Portraitures of Accidental Human Relationships, acb Galeria, Budapest, 2012.`,
     criticalWriting: [
       {
         attribution: "Le texte suivant a été écrit par Sári Stenczer, historienne de l'art, commissaire et critique, à l'occasion de l'exposition BDR-tist.",
-        note: "La plateforme a été lancée en 2010 ; l'exposition à Art Beijing a eu lieu en 2011.",
+        note: "La plateforme a été lancée en 2010 et exposée à Art Beijing la même année.",
       },
     ],
   },
 
   "symbiotic-cloud": {
     category: "Installation / Technologie",
-    tagline: "Cerveau en marbre incrusté de dissipateurs thermiques et de puces. Produit en 2010. Exposé à Art Beijing, 2011.",
-    description: "Un cerveau en marbre : la forme classique incrustée de dissipateurs thermiques, de puces électroniques et de dessins de circuits. Les composants fonctionnent. Produit en 2010. Exposé à Art Beijing, 2011.",
+    tagline: "Cerveau en marbre incrusté de dissipateurs thermiques et de puces. Produit en 2010. Exposé à Art Beijing, 2010.",
+    description: "Un cerveau en marbre : la forme classique incrustée de dissipateurs thermiques, de puces électroniques et de dessins de circuits. Les composants fonctionnent. Produit en 2010. Exposé à Art Beijing, 2010.",
     exploreContent: `Un cerveau en marbre. La forme classique, dense, blanche, taillée, incrustée de dissipateurs thermiques, de puces électroniques et de dessins de circuits. Les composants sont fonctionnels, pas décoratifs. Les puces calculent. Les dissipateurs dissipent. Dans un matériau associé à la permanence et à l'Antiquité, le matériel de l'informatique distribuée tourne en direct.
 
 La référence aux insectes dans le titre est structurelle, pas poétique. Les colonies de fourmis et les essaims d'abeilles fonctionnent sans commandement central : chaque nœud exécute des instructions locales, et le comportement collectif émerge de l'ensemble sans qu'aucun individu ne dirige le tout. Les puces incrustées dans le marbre suivent la même logique : des nœuds de données individuels qui contribuent à un réseau dont l'intelligence existe au niveau du système, pas du composant.
 
-L'œuvre a été produite en 2010 et exposée à Art Beijing en 2011. À l'époque, l'expression « intelligence artificielle » n'avait aucune résonance dans la culture grand public. Le cloud computing était un terme d'infrastructure, pas un terme philosophique. La question que posait la sculpture, que se passe-t-il quand une intelligence collective des machines occupe le même registre formel que la pensée humaine, n'était pas encore une question que la culture avait formulée.
+L'œuvre a été produite en 2010 et exposée à Art Beijing en 2010. À l'époque, l'expression « intelligence artificielle » n'avait aucune résonance dans la culture grand public. Le cloud computing était un terme d'infrastructure, pas un terme philosophique. La question que posait la sculpture, que se passe-t-il quand une intelligence collective des machines occupe le même registre formel que la pensée humaine, n'était pas encore une question que la culture avait formulée.
 
 C'est aujourd'hui la question centrale de la culture.
 
 L'œuvre n'a pas été mise à jour. Elle n'en a pas besoin.
 
-Marbre, dissipateurs thermiques, puces électroniques, dessins de circuits. Produit en 2010. Exposé à Art Beijing, 2011.`,
+Marbre, dissipateurs thermiques, puces électroniques, dessins de circuits. Produit en 2010. Exposé à Art Beijing, 2010.`,
   },
 
   "lernaean-strouthion": {

@@ -498,7 +498,7 @@ export const exhibitions: Exhibition[] = [
   {
     slug: "art-beijing-2010",
     title: "Symbiotic Cloud Intelligence: BDR-tist",
-    year: "2011",
+    year: "2010",
     type: "solo",
     venue: "Art Beijing",
     project: "symbiotic-cloud",
@@ -538,7 +538,12 @@ export const exhibitions: Exhibition[] = [
     type: "solo",
     venue: "W3 Art Center, Vlissingen",
     project: "axel-king",
-    images: [],
+    coverImage: "/images/exhibitions/the-user-as-creativity-source-2008/01.jpg",
+    images: [
+      "/images/exhibitions/the-user-as-creativity-source-2008/01.jpg",
+      "/images/exhibitions/the-user-as-creativity-source-2008/02.jpg",
+      "/images/exhibitions/the-user-as-creativity-source-2008/03.jpg",
+    ],
   },
   {
     slug: "artmann-paintings-by-gorki-frontman-luc-de-vos-2006",
@@ -547,7 +552,16 @@ export const exhibitions: Exhibition[] = [
     type: "solo",
     venue: "Artmann Gallery, Ghent",
     project: "artmann",
-    images: [],
+    coverImage: "/images/exhibitions/artmann-paintings-by-gorki-frontman-luc-de-vos-2006/01.jpg",
+    images: [
+      "/images/exhibitions/artmann-paintings-by-gorki-frontman-luc-de-vos-2006/01.jpg",
+      "/images/exhibitions/artmann-paintings-by-gorki-frontman-luc-de-vos-2006/02.jpg",
+      "/images/exhibitions/artmann-paintings-by-gorki-frontman-luc-de-vos-2006/03.jpg",
+      "/images/exhibitions/artmann-paintings-by-gorki-frontman-luc-de-vos-2006/04.jpg",
+      "/images/exhibitions/artmann-paintings-by-gorki-frontman-luc-de-vos-2006/05.jpg",
+      "/images/exhibitions/artmann-paintings-by-gorki-frontman-luc-de-vos-2006/06.jpg",
+      "/images/exhibitions/artmann-paintings-by-gorki-frontman-luc-de-vos-2006/07.jpg",
+    ],
   },
   {
     slug: "artmann-painting-collection-2005",
@@ -565,7 +579,14 @@ export const exhibitions: Exhibition[] = [
     type: "solo",
     venue: "VanRam Gallery, Ghent",
     project: "myspace-portraits",
-    images: [],
+    coverImage: "/images/exhibitions/myspace-user-portraits-2004/01.jpg",
+    images: [
+      "/images/exhibitions/myspace-user-portraits-2004/01.jpg",
+      "/images/exhibitions/myspace-user-portraits-2004/02.jpg",
+      "/images/exhibitions/myspace-user-portraits-2004/03.jpg",
+      "/images/exhibitions/myspace-user-portraits-2004/04.jpg",
+      "/images/exhibitions/myspace-user-portraits-2004/05.jpg",
+    ],
   },
   {
     slug: "carte-blanche-2002",
@@ -835,7 +856,12 @@ export const exhibitions: Exhibition[] = [
     year: "2011",
     type: "group",
     venue: "Art Labor Gallery, Shanghai. With Koen Vanmechelen",
-    images: [],
+    coverImage: "/images/exhibitions/the-best-of-5-years-art-labor-2011/01.jpg",
+    images: [
+      "/images/exhibitions/the-best-of-5-years-art-labor-2011/01.jpg",
+      "/images/exhibitions/the-best-of-5-years-art-labor-2011/02.jpg",
+      "/images/exhibitions/the-best-of-5-years-art-labor-2011/03.jpg",
+    ],
   },
   {
     slug: "lernaean-strouthion-extraction-from-axel-king-2010",
@@ -853,7 +879,13 @@ export const exhibitions: Exhibition[] = [
     type: "group",
     venue: "Don Gallery, Shanghai",
     project: "dafen-docu",
-    images: [],
+    coverImage: "/images/exhibitions/outsourced-painting-production-from-dafen-2010/01.jpg",
+    images: [
+      "/images/exhibitions/outsourced-painting-production-from-dafen-2010/01.jpg",
+      "/images/exhibitions/outsourced-painting-production-from-dafen-2010/02.jpg",
+      "/images/exhibitions/outsourced-painting-production-from-dafen-2010/03.jpg",
+      "/images/exhibitions/outsourced-painting-production-from-dafen-2010/04.jpg",
+    ],
   },
   {
     slug: "update-2-new-technological-art-award-shortlisted-axel-king-2008",
@@ -862,7 +894,11 @@ export const exhibitions: Exhibition[] = [
     type: "group",
     venue: "Zebrastraat / Liedts-Meesen Foundation, Ghent",
     project: "axel-king",
-    images: [],
+    coverImage: "/images/exhibitions/update-2-new-technological-art-award-shortlisted-axel-king-2008/01.jpg",
+    images: [
+      "/images/exhibitions/update-2-new-technological-art-award-shortlisted-axel-king-2008/01.jpg",
+      "/images/exhibitions/update-2-new-technological-art-award-shortlisted-axel-king-2008/02.jpg",
+    ],
   },
   {
     slug: "fights-aids-monaco-2011",
