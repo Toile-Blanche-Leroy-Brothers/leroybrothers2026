@@ -1,4 +1,5 @@
 ---
+import { homeFeatured } from "@/data/archiveCuration";
 import Layout from "@/layouts/Layout.astro";
 import ProjectCard from "@/components/ProjectCard.astro";
 import { getLocalizedProjectsByYear, getLocalizedProject, getLocalizedLogs, getLocalizedInstruments } from "@/i18n/localize";
@@ -99,8 +100,8 @@ const toileBlancheInstruments = getLocalizedInstruments(lang);
 const current = getLocalizedProject("toile-blanche", lang)!;
 // Toile Blanche has its own section above the archive, so it is left out of the grid.
 const allProjects = getLocalizedProjectsByYear(lang).filter((p) => p.slug !== "toile-blanche");
-// The three most recent projects; the full list is on /archive.
-const latest = allProjects.slice(0, 3);
+// The strongest archive projects (src/data/archiveCuration.ts); the full list is on /archive.
+const latest = homeFeatured.map((slug) => allProjects.find((p) => p.slug === slug)).filter((p) => p !== undefined);
 ---
 
 <Layout title={copy.metaTitle} description={copy.metaDescription}>

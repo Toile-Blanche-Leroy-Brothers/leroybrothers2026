@@ -3,7 +3,9 @@ import Layout from "@/layouts/Layout.astro";
 import ProjectDetail from "@/views/ProjectDetail";
 import type { Project } from "@/data/projects";
 import { localizeProject, projectHeadingIds, worksByLog, getLocalizedSeries } from "@/i18n/localize";
-import type { Lang } from "@/i18n";
+import { localizePath, type Lang } from "@/i18n";
+import { childrenOf } from "@/data/archiveCuration";
+import { getLocalizedProject } from "@/i18n/localize";
 import { tbLogs, tbWorks, tbWorkPath, tbSectionPath, LEGAL_SECTION } from "@/data/toileBlanche";
 
 interface Props { lang: Lang; project: Project }
@@ -23,6 +25,8 @@ const sections = project.slug === "toile-blanche"
       }];
     }))
   : {};
+const related = childrenOf(project.slug).map((slug) => getLocalizedProject(slug, lang)).filter((p) => p !== undefined);
+const relatedLabel = { en: "Related works", fr: "Œuvres liées", nl: "Verwante werken" }[lang];
 const series = project.slug === "witness-your-world" ? getLocalizedSeries(lang) : [];
 // The critical texts are only shown on the explore page.
 const pageProject = { ...project, criticalWriting: undefined, exploreContent: undefined, operationalDescription: undefined, extendedDescription: undefined };
@@ -35,4 +39,19 @@ const pageProject = { ...project, criticalWriting: undefined, exploreContent: un
   preloadImage={project.thumbnail}
 >
   <ProjectDetail project={pageProject} lang={lang} headingIds={ids} logWorks={logWorks} sections={sections} series={series} client:load />
+  {related.length > 0 && (
+    <section class="px-6 md:px-12 pb-24 md:pb-32">
+      <div class="max-w-content mx-auto border-t border-border pt-12">
+        <span class="font-mono text-xs uppercase tracking-[0.3em] text-muted-foreground block mb-6">{relatedLabel}</span>
+        <ul class="space-y-4">
+          {related.map((p) => (
+            <li>
+              <a href={localizePath(`/project/${p.slug}`, lang)} class="font-display text-lg font-medium hover:text-muted-foreground transition-colors">{p.title}</a>
+              <span class="text-sm text-muted-foreground"> · {p.tagline}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )}
 </Layout>
