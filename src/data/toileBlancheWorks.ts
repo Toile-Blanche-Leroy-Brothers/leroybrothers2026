@@ -19,6 +19,17 @@ export interface TBWork {
 
 export const toileBlancheWorks: TBWork[] = [
   {
+    "title": "Necropolis (installation view, Toile Blanche Contemporary)",
+    "year": 2026,
+    "series": "Necropolis (Deadhead)",
+    "work": "necropolis",
+    "log": "log-04-maintenance-waste",
+    "medium": "Plant prunings in perspex boxes",
+    "dimensions": "3 × 30 × 30 × 30 cm",
+    "image": "/images/projects/toile-blanche/works/installation-necropolis-tbc.jpg",
+    "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/"
+  },
+  {
     "title": "Deadhead 003 Lavender",
     "year": 2026,
     "series": "Necropolis (Deadhead)",
@@ -50,6 +61,50 @@ export const toileBlancheWorks: TBWork[] = [
     "dimensions": "30 × 30 × 30 cm",
     "image": "/images/projects/toile-blanche/works/rosemary.jpg",
     "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/9540-leroy-brothers-rosemary-2026/"
+  },
+  {
+    "title": "Artifacts of Departure (installation view, Galerie Podgorny)",
+    "year": 2026,
+    "series": "Artifacts of Departure",
+    "work": "artifacts-of-departure",
+    "log": "log-05-transactional-residuals",
+    "medium": "Bronze & brass plaque, steel table",
+    "dimensions": "",
+    "image": "/images/projects/toile-blanche/works/installation-artifacts-podgorny-window.jpg",
+    "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/"
+  },
+  {
+    "title": "Artifacts of Departure (installation view, Galerie Podgorny)",
+    "year": 2026,
+    "series": "Artifacts of Departure",
+    "work": "artifacts-of-departure",
+    "log": "log-05-transactional-residuals",
+    "medium": "Bronze & brass plaque, steel table",
+    "dimensions": "",
+    "image": "/images/projects/toile-blanche/works/installation-artifacts-podgorny-room.jpg",
+    "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/"
+  },
+  {
+    "title": "Artifacts of Departure (installation view, Galerie Podgorny)",
+    "year": 2026,
+    "series": "Artifacts of Departure",
+    "work": "artifacts-of-departure",
+    "log": "log-05-transactional-residuals",
+    "medium": "Bronze & brass plaque, steel table",
+    "dimensions": "",
+    "image": "/images/projects/toile-blanche/works/installation-artifacts-podgorny-table.jpg",
+    "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/"
+  },
+  {
+    "title": "Artifacts of Departure (installation view, Galerie Podgorny)",
+    "year": 2026,
+    "series": "Artifacts of Departure",
+    "work": "artifacts-of-departure",
+    "log": "log-05-transactional-residuals",
+    "medium": "Bronze & brass plaque, steel table",
+    "dimensions": "",
+    "image": "/images/projects/toile-blanche/works/installation-artifacts-podgorny-float.jpg",
+    "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/"
   },
   {
     "title": "Artifacts Table III: Book / Adapter / Espadrille (installation view)",
@@ -206,6 +261,17 @@ export const toileBlancheWorks: TBWork[] = [
     "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/9522-leroy-brothers-31072026-lr-ball-pen-2026/"
   },
   {
+    "title": "The Sleeper (installation view, Toile Blanche Contemporary)",
+    "year": 2026,
+    "series": "The Sleeper (Impression)",
+    "work": "the-sleeper",
+    "log": "log-05-transactional-residuals",
+    "medium": "Polished Stainless Steel",
+    "dimensions": "80 × 45 × 20 cm",
+    "image": "/images/projects/toile-blanche/works/installation-the-sleeper-tbc.jpg",
+    "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/"
+  },
+  {
     "title": "The Sleeper",
     "year": 2026,
     "series": "The Sleeper (Impression)",
@@ -281,6 +347,17 @@ export const toileBlancheWorks: TBWork[] = [
     "dimensions": "70 × 100 cm",
     "image": "/images/projects/toile-blanche/works/sediment-006.jpg",
     "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/9539-leroy-brothers-sediment-006-2026/"
+  },
+  {
+    "title": "The Discrepancy (installation view, Toile Blanche Contemporary)",
+    "year": 2026,
+    "series": "The Discrepancy (Gross to Net)",
+    "work": "the-discrepancy",
+    "log": "log-02-fiscal-architecture",
+    "medium": "Framed print on canvas, black & red ink",
+    "dimensions": "6 × 40 × 55 cm",
+    "image": "/images/projects/toile-blanche/works/installation-the-discrepancy-tbc.jpg",
+    "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/"
   },
   {
     "title": "Labor Taxonomy 001",
@@ -371,14 +448,25 @@ export const toileBlancheWorks: TBWork[] = [
     "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/"
   },
   {
-    "title": "The Liability (installation view, first version)",
+    "title": "The Liability (installation view, Toile Blanche Contemporary)",
     "year": 2026,
     "series": "The Liability (Collateral)",
     "work": "the-liability",
     "log": "log-02-fiscal-architecture",
     "medium": "Vacuum-sealed documents",
-    "dimensions": "",
-    "image": "/images/projects/toile-blanche/works/installation-the-liability-v1.jpg",
+    "dimensions": "40 × 30 cm",
+    "image": "/images/projects/toile-blanche/works/installation-the-liability-tbc.jpg",
+    "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/"
+  },
+  {
+    "title": "The Service Agreement (installation view, Toile Blanche Contemporary)",
+    "year": 2026,
+    "series": "The Service Agreement (Lobby Flowers)",
+    "work": "the-service-agreement",
+    "log": "log-02-fiscal-architecture",
+    "medium": "Framed legal contract, fresh flowers in vase",
+    "dimensions": "100 × 140 cm",
+    "image": "/images/projects/toile-blanche/works/installation-the-service-agreement-tbc.jpg",
     "tbcUrl": "https://www.toileblanchecontemporary.com/artists/29-leroy-brothers/works/"
   }
 ];

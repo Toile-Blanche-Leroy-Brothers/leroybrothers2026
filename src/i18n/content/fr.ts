@@ -41,6 +41,8 @@ const content: ContentTr = {
   },
 
   mediums: {
+    "Plant prunings in perspex boxes": "Tailles de plantes dans des boîtes en plexiglas",
+    "Framed legal contract, fresh flowers in vase": "Contrat juridique encadré, fleurs fraîches dans un vase",
     "Vacuum-sealed documents": "Documents scellés sous vide",
     "Framed print on canvas, black & red ink": "Tirage encadré sur toile, encre noire et rouge",
     "Print on aluminium, acrylic paint": "Tirage sur aluminium, peinture acrylique",
