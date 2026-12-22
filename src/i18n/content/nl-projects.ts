@@ -63,13 +63,13 @@ Online gepresenteerd. Doorlopend. 2025, lopend.`,
 
   "leroy-leroy": {
     category: "Schilderkunst",
-    tagline: "Het stichtende werk. Twee broers die op hetzelfde doek schilderen. 1997-2002.",
-    description: "Twee broers die tegelijk op hetzelfde grote doek schilderen. Het proces werd omschreven als een dialoog in verf, half spel, half ruzie. Tentoongesteld op Carte Blanche, Centre International d'Art Contemporain, Château de Carros, 2002.",
+    tagline: "Het stichtende werk. Twee broers die op hetzelfde doek schilderen. 1997-2003.",
+    description: "Twee broers die tegelijk op hetzelfde grote doek schilderen. Het proces werd omschreven als een dialoog in verf, half spel, half ruzie. Tentoongesteld op Carte Blanche, Centre International d'Art Contemporain, Château de Carros, 2003.",
     operationalDescription: `Het stichtende werk. Twee broers die tegelijk op hetzelfde grote doek schilderen. Het proces werd omschreven als een dialoog in verf in plaats van in woorden, half spel, half ruzie, waarbij geen van beide auteurs het resultaat volledig in de hand heeft.
 
-Actief van 1997 tot 2002. Tentoongesteld op Carte Blanche, Centre International d'Art Contemporain, Château de Carros, 2002.`,
+Actief van 1997 tot 2003. Tentoongesteld op Carte Blanche, Centre International d'Art Contemporain, Château de Carros, 2003.`,
     criticalWriting: [{ attribution: "Geschreven door Frédéric Altmann, directeur van het Centre International d'Art Contemporain, Château de Carros, 2001." }],
-    quoteSource: "Tentoonstellingscatalogus, Carte Blanche, CIAC, 2002.",
+    quoteSource: "Tentoonstellingscatalogus, Carte Blanche, CIAC, 2003.",
   },
 
   "brand-your-lifestyle": {

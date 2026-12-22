@@ -135,12 +135,12 @@ Presented online. Continuous. 2025–ongoing.`,
     title: "Leroy + Leroy",
     slug: "leroy-leroy",
     year: "1997",
-    yearEnd: "2002",
-    tagline: "The founding body of work. Two brothers painting on the same canvas. 1997–2002.",
-    description: "Two brothers painting simultaneously on the same large-format canvas. The process described as a dialogue in paint — part game, part argument. Exhibited at Carte Blanche, International Centre for Contemporary Art, Château de Carros, 2002.",
+    yearEnd: "2003",
+    tagline: "The founding body of work. Two brothers painting on the same canvas. 1997–2003.",
+    description: "Two brothers painting simultaneously on the same large-format canvas. The process described as a dialogue in paint — part game, part argument. Exhibited at Carte Blanche, International Centre for Contemporary Art, Château de Carros, 2003.",
     operationalDescription: `The founding body of work. Two brothers painting simultaneously on the same large-format canvas. The process described as a dialogue conducted in paint rather than words — part game, part argument, neither author in full control of the outcome.
 
-Active 1997–2002. Exhibited at Carte Blanche, International Centre for Contemporary Art, Château de Carros, 2002.`,
+Active 1997–2003. Exhibited at Carte Blanche, International Centre for Contemporary Art, Château de Carros, 2003.`,
     criticalWriting: [{
       attribution: "Written by Frédéric Altmann, Director of the International Centre for Contemporary Art, Château de Carros, 2001.",
       text: `Contemporary art will always surprise me, and as further proof, I present LEROY + LEROY, two young painters. The Leroys are blood brothers. They share another commonality: they express themselves together on the same canvas. Unlike the duo Gilbert & George, they do not dress identically; but on the other hand, they share the same studio in the hills of Saint-Paul de Vence. So, no common ground with the famous Gilbert & George... except for a shared passion for art and its history.
@@ -159,7 +159,7 @@ We are close to reading the "Tags" and graffiti that now anonymously adorn city 
     }],
     quote: {
       text: "No restrictions. No proscriptions. Everything is allowed.",
-      source: "Exhibition catalogue, Carte Blanche, CIAC, 2002."
+      source: "Exhibition catalogue, Carte Blanche, CIAC, 2003."
     },
     images: [
       "/images/leroy-leroy/two-red-heads.jpg",

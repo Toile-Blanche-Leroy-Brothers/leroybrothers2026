@@ -111,7 +111,7 @@ const content: ContentTr = {
     },
     "the-initial-painting-years": {
       authorRole: "Voormalig directeur, CIAC",
-      summary: "Over de vierhandige doeken van Leroy + Leroy, dicht bij de Figuration Libre, met verwantschap met Basquiat en Michel Macréau. Uittreksel uit de catalogus Carte Blanche, CIAC, 2002.",
+      summary: "Over de vierhandige doeken van Leroy + Leroy, dicht bij de Figuration Libre, met verwantschap met Basquiat en Michel Macréau. Uittreksel uit de catalogus Carte Blanche, CIAC, 2003.",
     },
     "the-ldv-collection": {
       authorRole: "Schrijver, frontman van Gorki (1962-2014)",

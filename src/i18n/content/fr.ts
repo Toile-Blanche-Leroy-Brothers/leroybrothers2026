@@ -112,7 +112,7 @@ const content: ContentTr = {
     },
     "the-initial-painting-years": {
       authorRole: "Ancien directeur du CIAC",
-      summary: "Sur les toiles à quatre mains de Leroy + Leroy, proches de la Figuration libre, avec des affinités pour Basquiat et Michel Macréau. Extrait du catalogue Carte Blanche, CIAC, 2002.",
+      summary: "Sur les toiles à quatre mains de Leroy + Leroy, proches de la Figuration libre, avec des affinités pour Basquiat et Michel Macréau. Extrait du catalogue Carte Blanche, CIAC, 2003.",
     },
     "the-ldv-collection": {
       authorRole: "Écrivain, chanteur de Gorki (1962-2014)",

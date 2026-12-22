@@ -63,13 +63,13 @@ Présentée en ligne. Continue. 2025, en cours.`,
 
   "leroy-leroy": {
     category: "Peinture",
-    tagline: "L'ensemble fondateur. Deux frères qui peignent sur la même toile. 1997-2002.",
-    description: "Deux frères peignant simultanément sur la même toile grand format. Le processus est décrit comme un dialogue en peinture, mi-jeu, mi-dispute. Exposé à Carte Blanche, Centre International d'Art Contemporain, Château de Carros, 2002.",
+    tagline: "L'ensemble fondateur. Deux frères qui peignent sur la même toile. 1997-2003.",
+    description: "Deux frères peignant simultanément sur la même toile grand format. Le processus est décrit comme un dialogue en peinture, mi-jeu, mi-dispute. Exposé à Carte Blanche, Centre International d'Art Contemporain, Château de Carros, 2003.",
     operationalDescription: `L'ensemble fondateur. Deux frères peignant simultanément sur la même toile grand format. Le processus est décrit comme un dialogue mené en peinture plutôt qu'en mots, mi-jeu, mi-dispute, aucun des deux auteurs ne maîtrisant entièrement le résultat.
 
-Actif de 1997 à 2002. Exposé à Carte Blanche, Centre International d'Art Contemporain, Château de Carros, 2002.`,
+Actif de 1997 à 2003. Exposé à Carte Blanche, Centre International d'Art Contemporain, Château de Carros, 2003.`,
     criticalWriting: [{ attribution: "Texte de Frédéric Altmann, directeur du Centre International d'Art Contemporain, Château de Carros, 2001." }],
-    quoteSource: "Catalogue d'exposition, Carte Blanche, CIAC, 2002.",
+    quoteSource: "Catalogue d'exposition, Carte Blanche, CIAC, 2003.",
   },
 
   "brand-your-lifestyle": {
