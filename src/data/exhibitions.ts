@@ -749,8 +749,6 @@ export const exhibitions: Exhibition[] = [
       "/images/exhibitions/starts-art-tech-exhibition/03.jpg",
       "/images/exhibitions/starts-art-tech-exhibition/04.jpg",
       "/images/exhibitions/starts-art-tech-exhibition/05.jpg",
-      "/images/exhibitions/starts-art-tech-exhibition/06.jpg",
-      "/images/exhibitions/starts-art-tech-exhibition/07.jpg",
     ],
   },
   {
@@ -825,6 +823,7 @@ export const exhibitions: Exhibition[] = [
       "/images/exhibitions/trademarks-2016/05.jpg",
       "/images/exhibitions/trademarks-2016/06.jpg",
       "/images/exhibitions/trademarks-2016/07.jpg",
+      "/images/exhibitions/trademarks-2016/08.jpg",
     ],
   },
   {
