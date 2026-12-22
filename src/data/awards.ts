@@ -11,6 +11,11 @@ export interface Award {
 export const awards: Award[] = [
   {
     year: "2008",
+    title: "Rodenbach Fonds Award",
+    detail: "Selected, for Axel King",
+  },
+  {
+    year: "2008",
     title: "Update_2: New Technological Art Award",
     detail: "Nominated, for Axel King. Zebrastraat / Liedts-Meesen Foundation, Ghent",
   },

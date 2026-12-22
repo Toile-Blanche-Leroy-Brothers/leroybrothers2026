@@ -151,11 +151,11 @@ Project actief van 2006 tot 2009.`,
 
 De werken die aan Axel King werden toegeschreven, ontstonden via open crowdsourcing: internetgebruikers stuurden beelden, teksten en ideeën in, die tot composities werden verwerkt en daarna fysiek werden uitgevoerd door anonieme assistenten. Axel King stuurde daar niets van aan. Hij had geen handen. Ook de kunstenaars die het systeem bouwden, raakten het werk niet aan. De productieketen liep van publieke inzending via algoritme en anonieme arbeid tot het afgewerkte schilderij, zonder dat op enig moment een auteurshand tussenkwam.
 
-In 2008 werd het project genomineerd voor de eerste New Technological Art Award van de Liedts-Meesen Foundation en getoond op Update_2, Zebrastraat, Gent. Een fictieve kunstenaar nam deel aan een echte wedstrijd, voor een echte internationale jury.
+In 2008 werd het project genomineerd voor de eerste New Technological Art Award van de Liedts-Meesen Foundation en getoond op Update_2, Zebrastraat, Gent. Datzelfde jaar werd Axel King geselecteerd voor de Rodenbach Fonds Award. Een fictieve kunstenaar nam deel aan een echte wedstrijd, voor een echte internationale jury.
 
 De vraag die het project stelt, is administratief voor ze filosofisch is: wat beoordeelde de jury precies? De inzendingen uit de crowdsourcing? De anonieme uitvoering? Het systeem dat het resultaat voortbracht? De naam op het inschrijvingsformulier? Het werk geeft geen antwoord. In het archief van de stichting staat de inzending op naam van de kunstenaars zelf, Leroy + Leroy.
 
-Genomineerd, New Technological Art Award, Liedts-Meesen Foundation, Gent, 2008. Project actief van 2006 tot 2009.`,
+Genomineerd, New Technological Art Award, Liedts-Meesen Foundation, Gent, 2008. Geselecteerd, Rodenbach Fonds Award, 2008. Project actief van 2006 tot 2009.`,
     criticalWriting: [{ attribution: "De volgende tekst werd geschreven door Tom De Mette, filosoof aan de Faculteit Psychologie en Educatiewetenschappen van de Vrije Universiteit Brussel, en verscheen in de catalogus van Leroy Brothers, 2008." }],
   },
 

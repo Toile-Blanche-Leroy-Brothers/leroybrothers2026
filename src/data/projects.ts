@@ -365,11 +365,11 @@ This almost makes technology in its initial notion disappear. Seeing that it is 
 
 The works attributed to Axel King were produced through open crowdsourcing — internet users submitted images, texts, and ideas that were processed into compositions, then physically executed by anonymous assistants. Axel King directed none of this. He had no hands. The artists who built the system did not touch the work either. The production chain ran from public submission through algorithm through anonymous labor to finished painting, with no authorial hand at any point.
 
-In 2008, the project was shortlisted for the first New Technological Art Award of the Liedts-Meesen Foundation and exhibited at Update_2, Zebrastraat, Ghent. A fictional artist entered a real competition, in front of a real international jury.
+In 2008, the project was shortlisted for the first New Technological Art Award of the Liedts-Meesen Foundation and exhibited at Update_2, Zebrastraat, Ghent. The same year, Axel King was selected for the Rodenbach Fonds Award. A fictional artist entered a real competition, in front of a real international jury.
 
 The question the project poses is administrative before it is philosophical: what exactly was the jury judging? The crowdsourced submissions? The anonymous execution? The system that produced the output? The name on the entry form? The work does not answer this. The foundation's records list the entry under the artists' own name, Leroy + Leroy.
 
-Shortlisted, New Technological Art Award, Liedts-Meesen Foundation, Ghent, 2008. Project active 2006–2009.`,
+Shortlisted, New Technological Art Award, Liedts-Meesen Foundation, Ghent, 2008. Selected, Rodenbach Fonds Award, 2008. Project active 2006–2009.`,
     images: [
       "/images/axel-king/ak-painting-1.jpg",
       "/images/axel-king/ak-painting-2.jpg",

@@ -151,11 +151,11 @@ Projet actif de 2006 à 2009.`,
 
 Les œuvres attribuées à Axel King étaient produites par crowdsourcing ouvert : des internautes envoyaient des images, des textes et des idées, transformés en compositions, puis exécutés physiquement par des assistants anonymes. Axel King ne dirigeait rien de tout cela. Il n'avait pas de mains. Les artistes qui avaient construit le système ne touchaient pas non plus l'œuvre. La chaîne de production allait de la contribution publique à l'algorithme, puis au travail anonyme, jusqu'à la peinture terminée, sans main d'auteur à aucune étape.
 
-En 2008, le projet a été présélectionné pour le premier New Technological Art Award de la Fondation Liedts-Meesen et exposé à Update_2, Zebrastraat, Gand. Un artiste fictif participait à un concours réel, devant un jury international réel.
+En 2008, le projet a été présélectionné pour le premier New Technological Art Award de la Fondation Liedts-Meesen et exposé à Update_2, Zebrastraat, Gand. La même année, Axel King a été sélectionné pour le Rodenbach Fonds Award. Un artiste fictif participait à un concours réel, devant un jury international réel.
 
 La question que pose le projet est administrative avant d'être philosophique : qu'est-ce que le jury jugeait exactement ? Les contributions issues du crowdsourcing ? L'exécution anonyme ? Le système qui produisait le résultat ? Le nom inscrit sur le formulaire ? L'œuvre ne répond pas. Les archives de la fondation enregistrent la candidature sous le nom des artistes eux-mêmes, Leroy + Leroy.
 
-Présélectionné, New Technological Art Award, Fondation Liedts-Meesen, Gand, 2008. Projet actif de 2006 à 2009.`,
+Présélectionné, New Technological Art Award, Fondation Liedts-Meesen, Gand, 2008. Sélectionné, Rodenbach Fonds Award, 2008. Projet actif de 2006 à 2009.`,
     criticalWriting: [{ attribution: "Le texte suivant a été écrit par Tom De Mette, philosophe à la Faculté de psychologie et des sciences de l'éducation de la Vrije Universiteit Brussel, et publié dans le catalogue de Leroy Brothers, 2008." }],
   },
 
