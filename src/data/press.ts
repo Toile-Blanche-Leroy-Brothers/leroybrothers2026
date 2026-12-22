@@ -48,8 +48,8 @@ export const criticalTexts: CriticalText[] = [
     title: "The Initial Painting Years",
     author: "Frédéric Altmann",
     authorRole: "Former director, CIAC",
-    year: 2002,
-    summary: "On the four-handed Leroy + Leroy canvases, placed close to Figuration Libre, with affinities to Basquiat and Michel Macréau. Extract from the Carte Blanche catalogue, CIAC, 2002.",
+    year: 2003,
+    summary: "On the four-handed Leroy + Leroy canvases, placed close to Figuration Libre, with affinities to Basquiat and Michel Macréau. Extract from the Carte Blanche catalogue, CIAC, 2003.",
     publishedIn: `${MONO}, p. 10`,
   },
   {
