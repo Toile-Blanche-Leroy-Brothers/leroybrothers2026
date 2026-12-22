@@ -51,7 +51,8 @@ const Header = ({ currentPath = "/", lang = "en", altPaths = {} }: HeaderProps) 
   }, [isMenuOpen]);
 
   const navLinks = [
-    { href: "/", label: t.nav.archive, description: t.nav.archiveDesc },
+    { href: "/project/toile-blanche", label: t.nav.toileBlanche, description: t.nav.toileBlancheDesc },
+    { href: "/archive", label: t.nav.archive, description: t.nav.archiveDesc },
     { href: "/exhibitions", label: t.nav.exhibitions, description: t.nav.exhibitionsDesc },
     { href: "/about", label: t.nav.practice, description: "" },
     { href: "/press", label: t.nav.press, description: t.nav.pressDesc },

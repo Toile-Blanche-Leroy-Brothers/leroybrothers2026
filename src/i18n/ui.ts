@@ -9,6 +9,8 @@ const en = {
   toggleMenu: "Toggle menu",
   language: "Language",
   nav: {
+    toileBlanche: "Toile Blanche",
+    toileBlancheDesc: "Current work, since 2026",
     archive: "The Archive",
     archiveDesc: "All Projects",
     exhibitions: "Exhibitions",
@@ -73,6 +75,8 @@ const fr: UI = {
   toggleMenu: "Ouvrir le menu",
   language: "Langue",
   nav: {
+    toileBlanche: "Toile Blanche",
+    toileBlancheDesc: "Œuvre en cours, depuis 2026",
     archive: "Les archives",
     archiveDesc: "Tous les projets",
     exhibitions: "Expositions",
@@ -135,6 +139,8 @@ const nl: UI = {
   toggleMenu: "Menu openen",
   language: "Taal",
   nav: {
+    toileBlanche: "Toile Blanche",
+    toileBlancheDesc: "Huidig werk, sinds 2026",
     archive: "Het archief",
     archiveDesc: "Alle projecten",
     exhibitions: "Tentoonstellingen",

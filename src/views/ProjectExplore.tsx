@@ -25,7 +25,7 @@ const ProjectExplore = ({ project, lang = "en" }: ProjectExploreProps) => {
       <section className="px-6 md:px-12 pt-32 pb-16">
         <div className="max-w-content mx-auto">
           <h1>{c.notFound}</h1>
-          <a href={L("/")} className="text-muted-foreground hover:text-foreground">
+          <a href={L("/archive")} className="text-muted-foreground hover:text-foreground">
             ← {c.backArchive}
           </a>
         </div>

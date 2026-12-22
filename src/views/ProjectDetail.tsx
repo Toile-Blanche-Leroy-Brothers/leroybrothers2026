@@ -101,7 +101,7 @@ const ProjectDetail = ({ project, lang = "en", headingIds = [], logWorks = {}, s
       <section className="px-6 md:px-12 pt-32 pb-16">
         <div className="max-w-content mx-auto">
           <h1>{c.notFound}</h1>
-          <a href={L("/")} className="text-muted-foreground hover:text-foreground">
+          <a href={L("/archive")} className="text-muted-foreground hover:text-foreground">
             ← {c.back}
           </a>
         </div>
@@ -137,7 +137,7 @@ const ProjectDetail = ({ project, lang = "en", headingIds = [], logWorks = {}, s
       >
         <div className="max-w-content mx-auto">
           <a 
-            href={L("/")} 
+            href={L("/archive")} 
             className="inline-flex items-center gap-3 font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground hover:text-foreground transition-colors group"
           >
             <ArrowLeft className="w-4 h-4 transition-transform group-hover:-translate-x-1" />
