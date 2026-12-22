@@ -143,7 +143,7 @@ Encre sur papier. Village de Dafen, Shenzhen, Chine. 2008.`,
   "axel-king": {
     category: "Art conceptuel",
     tagline: "Artiste fictif, jury réel. Présélectionné pour le New Technological Art Award, Fondation Liedts-Meesen, Gand, 2008.",
-    description: "Axel King avait un nom, une biographie, une œuvre et un profil institutionnel. Il n'existait pas. Ses œuvres étaient produites par crowdsourcing et exécutées anonymement. En 2008, le projet a été présélectionné pour le premier New Technological Art Award de la Fondation Liedts-Meesen et montré à Update_2, Zebrastraat, Gand.",
+    description: "Axel King avait un nom, une biographie, une œuvre et un profil institutionnel. Il n'existait pas. Ses œuvres étaient produites par crowdsourcing et exécutées anonymement. En 2008, le projet a été présélectionné pour le premier New Technological Art Award de la Fondation Liedts-Meesen et montré à Update_2, Zebrastraat, Gand. La même année, Axel King a été sélectionné pour le Rodenbach Fonds Award.",
     operationalDescription: `Axel King avait un nom, une biographie, une œuvre et un profil institutionnel. Il n'existait pas. Les œuvres qui lui étaient attribuées étaient produites par crowdsourcing ouvert : des internautes envoyaient des images, des textes et des idées, transformés en compositions, puis exécutés physiquement par des assistants anonymes. En 2008, le projet a été présélectionné pour le premier New Technological Art Award de la Fondation Liedts-Meesen et montré à Update_2, Zebrastraat, Gand.
 
 Projet actif de 2006 à 2009.`,

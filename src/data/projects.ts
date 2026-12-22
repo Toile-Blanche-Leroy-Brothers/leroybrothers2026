@@ -321,7 +321,7 @@ Ink on paper. Dafen Village, Shenzhen, China. 2008.`,
     year: "2006",
     yearEnd: "2009",
     tagline: "Fictional artist, real jury. Shortlisted for the New Technological Art Award, Liedts-Meesen Foundation, Ghent, 2008.",
-    description: "Axel King had a name, a biography, a body of work, and an institutional profile. He did not exist. Works were produced through crowdsourcing and anonymous execution. In 2008, the project was shortlisted for the first New Technological Art Award of the Liedts-Meesen Foundation and shown at Update_2, Zebrastraat, Ghent.",
+    description: "Axel King had a name, a biography, a body of work, and an institutional profile. He did not exist. Works were produced through crowdsourcing and anonymous execution. In 2008, the project was shortlisted for the first New Technological Art Award of the Liedts-Meesen Foundation and shown at Update_2, Zebrastraat, Ghent. The same year, Axel King was selected for the Rodenbach Fonds Award.",
     operationalDescription: `Axel King had a name, a biography, a body of work, and an institutional profile. He did not exist. The works attributed to him were produced through open crowdsourcing — internet users submitted images, texts, and ideas that were processed into compositions, then physically executed by anonymous assistants. In 2008, the project was shortlisted for the first New Technological Art Award of the Liedts-Meesen Foundation and shown at Update_2, Zebrastraat, Ghent.
 
 Project active 2006–2009.`,
