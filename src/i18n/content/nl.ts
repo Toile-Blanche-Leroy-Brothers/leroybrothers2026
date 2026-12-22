@@ -41,6 +41,8 @@ const content: ContentTr = {
   },
 
   mediums: {
+    "Plant prunings in perspex boxes": "Snoeiafval van planten in plexiglazen dozen",
+    "Framed legal contract, fresh flowers in vase": "Ingelijst juridisch contract, verse bloemen in vaas",
     "Vacuum-sealed documents": "Vacuüm verzegelde documenten",
     "Framed print on canvas, black & red ink": "Ingelijste print op doek, zwarte en rode inkt",
     "Print on aluminium, acrylic paint": "Print op aluminium, acrylverf",
