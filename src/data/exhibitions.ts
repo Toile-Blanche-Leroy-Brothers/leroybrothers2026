@@ -436,6 +436,10 @@ export const exhibitions: Exhibition[] = [
       "/images/exhibitions/artetazh-2013/05.jpg",
       "/images/exhibitions/artetazh-2013/06.jpg",
       "/images/exhibitions/artetazh-2013/07.jpg",
+      "/images/exhibitions/artetazh-2013/08.jpg",
+      "/images/exhibitions/artetazh-2013/09.jpg",
+      "/images/exhibitions/artetazh-2013/10.jpg",
+      "/images/exhibitions/artetazh-2013/11.jpg",
     ],
   },
   {
@@ -681,9 +685,6 @@ export const exhibitions: Exhibition[] = [
       "/images/exhibitions/ghost-x-stuk/07.jpg",
       "/images/exhibitions/ghost-x-stuk/08.jpg",
       "/images/exhibitions/ghost-x-stuk/09.jpg",
-      "/images/exhibitions/ghost-x-stuk/10.jpg",
-      "/images/exhibitions/ghost-x-stuk/11.jpg",
-      "/images/exhibitions/ghost-x-stuk/12.jpg",
     ],
   },
   {
