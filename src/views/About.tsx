@@ -1,5 +1,6 @@
 import { useRef } from "react";
 import type { Exhibition } from "@/data/exhibitions";
+import { awards } from "@/data/awards";
 import { localizePath, type Lang } from "@/i18n";
 import { motion } from "framer-motion";
 import { ArrowUpRight, ArrowRight } from "lucide-react";
@@ -30,6 +31,8 @@ const copy = {
     getInTouchText: "For press materials, exhibition inquiries, and collaboration proposals.",
     contactStudio: "Contact Studio",
     portfolio: "Portfolio (PDF)",
+    cv: "CV (PDF)",
+    awards: "Awards & Nominations",
     pressTexts: "Press & Texts",
     representation: "Representation",
     location: "Saint-Paul de Vence, France",
@@ -60,6 +63,8 @@ const copy = {
     getInTouchText: "Pour les dossiers de presse, les demandes d'exposition et les propositions de collaboration.",
     contactStudio: "Contacter l'atelier",
     portfolio: "Portfolio (PDF, anglais)",
+    cv: "CV (PDF, anglais)",
+    awards: "Prix et nominations",
     pressTexts: "Presse & textes",
     representation: "Représentation",
     location: "Saint-Paul de Vence, France",
@@ -90,6 +95,8 @@ const copy = {
     getInTouchText: "Voor persmateriaal, tentoonstellingsvoorstellen en samenwerkingen.",
     contactStudio: "Contacteer de studio",
     portfolio: "Portfolio (pdf, Engels)",
+    cv: "CV (pdf, Engels)",
+    awards: "Prijzen en nominaties",
     pressTexts: "Pers & teksten",
     representation: "Vertegenwoordiging",
     location: "Saint-Paul de Vence, Frankrijk",
@@ -327,6 +334,36 @@ const About = ({ lang = "en", soloExhibitions = [], groupExhibitions = [] }: Abo
         </div>
       </section>
 
+      {/* Awards */}
+      <section className="px-6 md:px-12 pb-24 md:pb-32">
+        <div className="max-w-content mx-auto">
+          <h2 className="font-display text-3xl md:text-4xl font-bold mb-16">{c.awards}</h2>
+          <div className="space-y-0">
+            {awards.map((award, index) => (
+              <div
+                key={index}
+                className="grid grid-cols-12 gap-4 py-6 border-b border-border px-4 -mx-4"
+              >
+                <span className="col-span-2 md:col-span-1 font-mono text-sm text-muted-foreground">{award.year}</span>
+                <div className="col-span-10 md:col-span-5">
+                  <span className="text-sm text-muted-foreground">{award.detail}</span>
+                </div>
+                <div className="col-span-12 md:col-span-6 md:text-right">
+                  <h3 className="font-display text-base md:text-lg font-medium">{award.title}</h3>
+                </div>
+              </div>
+            ))}
+          </div>
+          <a
+            href="/downloads/leroy-brothers-cv.pdf"
+            className="inline-flex items-center gap-3 font-mono text-xs uppercase tracking-[0.25em] border border-foreground px-8 py-4 mt-16 hover:bg-foreground hover:text-background transition-all duration-500"
+          >
+            {c.cv}
+            <ArrowUpRight className="w-4 h-4" />
+          </a>
+        </div>
+      </section>
+
       {/* Contact CTA */}
       <section className="px-6 md:px-12 py-32 md:py-48 bg-foreground text-background">
         <div className="max-w-content mx-auto">
@@ -360,6 +397,14 @@ const About = ({ lang = "en", soloExhibitions = [], groupExhibitions = [] }: Abo
                 className="inline-flex items-center gap-3 font-mono text-xs uppercase tracking-[0.25em] border border-background px-8 py-4 mt-4 md:mt-0 md:ml-4 hover:bg-background hover:text-foreground transition-all duration-500"
               >
                 {c.portfolio}
+                <ArrowUpRight className="w-4 h-4" />
+              </a>
+              <a 
+                href="/downloads/leroy-brothers-cv.pdf"
+                download
+                className="inline-flex items-center gap-3 font-mono text-xs uppercase tracking-[0.25em] border border-background px-8 py-4 mt-4 md:mt-0 md:ml-4 hover:bg-background hover:text-foreground transition-all duration-500"
+              >
+                {c.cv}
                 <ArrowUpRight className="w-4 h-4" />
               </a>
               <a 
