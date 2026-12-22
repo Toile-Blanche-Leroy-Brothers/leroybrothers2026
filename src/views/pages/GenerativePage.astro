@@ -24,7 +24,7 @@ const copy = {
     works: "Works",
     captions: ["Artifacts Table III: Book / Adapter / Espadrille, 2026", "Artifacts Table III, top view"],
     logsButton: "Toile Blanche: the six logs",
-    available: "Available Works",
+    available: "Enquire about works",
   },
   fr: {
     metaDescription: "Leroy Brothers, Generative Institution: Protocols & Archival Logs. Exposition en deux volets à la Galerie Podgorny et à Toile Blanche Contemporary, Saint-Paul-de-Vence, décembre 2026.",
@@ -42,7 +42,7 @@ const copy = {
     works: "Œuvres",
     captions: ["Artifacts Table III: Book / Adapter / Espadrille, 2026", "Artifacts Table III, vue de dessus"],
     logsButton: "Toile Blanche : les six logs",
-    available: "Œuvres disponibles",
+    available: "Se renseigner sur les œuvres",
   },
   nl: {
     metaDescription: "Leroy Brothers, Generative Institution: Protocols & Archival Logs. Tentoonstelling in twee delen in Galerie Podgorny en Toile Blanche Contemporary, Saint-Paul-de-Vence, december 2026.",
@@ -60,7 +60,7 @@ const copy = {
     works: "Werken",
     captions: ["Artifacts Table III: Book / Adapter / Espadrille, 2026", "Artifacts Table III, bovenaanzicht"],
     logsButton: "Toile Blanche: de zes logs",
-    available: "Beschikbare werken",
+    available: "Informeer naar werken",
   },
 }[lang];
 
@@ -128,7 +128,7 @@ const views: { src: string; caption: string }[] = [
       </div>
       <div class="flex flex-col sm:flex-row gap-4">
         <a href={L("/project/toile-blanche")} class="btn-museum inline-flex justify-center"><span>{copy.logsButton}</span></a>
-        <a href={L("/available")} class="btn-museum inline-flex justify-center"><span>{copy.available}</span></a>
+        <a href="mailto:hello@leroybrothers.com?subject=Toile%20Blanche%20works" class="btn-museum inline-flex justify-center"><span>{copy.available}</span></a>
       </div>
     </div>
   </section>

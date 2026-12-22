@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { ArrowRight, Instagram, ShoppingCart } from "lucide-react";
+import { ArrowRight, Instagram } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 import ContactDialog from "./ContactDialog";
 import { localizePath, type Lang } from "@/i18n";
@@ -200,13 +200,6 @@ const Footer = ({ lang = "en" }: { lang?: Lang }) => {
                 className="text-sm text-background/70 hover:text-background transition-colors"
               >
                 leroybrothers.com
-              </a>
-              <a 
-                href={L("/available")}
-                className="inline-flex items-center gap-2 text-sm text-background/70 hover:text-background transition-colors"
-              >
-                {f.acquireWorks}
-                <ShoppingCart className="w-[18px] h-[18px]" strokeWidth={2.5} />
               </a>
               <a 
                 href="https://www.instagram.com/leroybrothers/"

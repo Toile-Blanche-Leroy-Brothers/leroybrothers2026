@@ -201,18 +201,6 @@ const Header = ({ currentPath = "/", lang = "en", altPaths = {} }: HeaderProps) 
                     transition={{ delay: 0.6, duration: 0.5 }}
                     className="flex flex-col justify-end lg:justify-center space-y-12"
                   >
-                    {/* Acquire CTA */}
-                    <div>
-                      <span className="font-mono text-xs uppercase tracking-[0.3em] text-muted-foreground block mb-4">
-                        {t.acquireWork}
-                      </span>
-                      <a
-                        href={L("/available")}
-                        className="btn-museum"
-                      >
-                        {t.viewAvailableWorks}
-                      </a>
-                    </div>
 
                     {/* Contact */}
                     <div>

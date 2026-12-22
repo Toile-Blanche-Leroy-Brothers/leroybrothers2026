@@ -33,7 +33,7 @@ const copy = {
     pressTexts: "Press & Texts",
     representation: "Representation",
     location: "Saint-Paul de Vence, France",
-    viewAvailable: "View Available Works",
+    viewAvailable: "Acquisitions & commissions",
   },
   fr: {
     about: "À propos",
@@ -63,7 +63,7 @@ const copy = {
     pressTexts: "Presse & textes",
     representation: "Représentation",
     location: "Saint-Paul de Vence, France",
-    viewAvailable: "Voir les œuvres disponibles",
+    viewAvailable: "Acquisitions & commandes",
   },
   nl: {
     about: "Over",
@@ -93,7 +93,7 @@ const copy = {
     pressTexts: "Pers & teksten",
     representation: "Vertegenwoordiging",
     location: "Saint-Paul de Vence, Frankrijk",
-    viewAvailable: "Bekijk beschikbare werken",
+    viewAvailable: "Aankopen & opdrachten",
   },
 };
 
@@ -382,7 +382,7 @@ const About = ({ lang = "en", soloExhibitions = [], groupExhibitions = [] }: Abo
                 {c.location}
               </p>
               <a 
-                href={L("/available")}
+                href="mailto:hello@leroybrothers.com?subject=Acquisitions"
                 className="inline-flex items-center gap-2 font-mono text-sm text-background/80 hover:text-background transition-colors"
               >
                 {c.viewAvailable}
