@@ -5,6 +5,7 @@ import type { Project } from "@/data/projects";
 import { localizeProject, projectHeadingIds, worksByLog, getLocalizedSeries } from "@/i18n/localize";
 import { localizePath, type Lang } from "@/i18n";
 import { childrenOf } from "@/data/archiveCuration";
+import { useUI } from "@/i18n/ui";
 import { getLocalizedProject } from "@/i18n/localize";
 import { tbLogs, tbWorks, tbWorkPath, tbSectionPath, LEGAL_SECTION } from "@/data/toileBlanche";
 
@@ -27,18 +28,23 @@ const sections = project.slug === "toile-blanche"
   : {};
 const related = childrenOf(project.slug).map((slug) => getLocalizedProject(slug, lang)).filter((p) => p !== undefined);
 const relatedLabel = { en: "Related works", fr: "Œuvres liées", nl: "Verwante werken" }[lang];
+const isTB = project.slug === "toile-blanche";
+const titleCaption = isTB ? useUI(lang).nav.tbCaption : undefined;
+const metaTitle = isTB
+  ? `${project.title}, ${{ en: "institutional readymade", fr: "ready-made institutionnel", nl: "institutionele readymade" }[lang]} | Leroy Brothers`
+  : `${project.title} | Leroy Brothers`;
 const series = project.slug === "witness-your-world" ? getLocalizedSeries(lang) : [];
 // The critical texts are only shown on the explore page.
 const pageProject = { ...project, criticalWriting: undefined, exploreContent: undefined, operationalDescription: undefined, extendedDescription: undefined };
 ---
 
 <Layout
-  title={`${project.title} | Leroy Brothers`}
+  title={metaTitle}
   description={project.tagline}
   ogImage={project.thumbnail}
   preloadImage={project.thumbnail}
 >
-  <ProjectDetail project={pageProject} lang={lang} headingIds={ids} logWorks={logWorks} sections={sections} series={series} client:load />
+  <ProjectDetail project={pageProject} lang={lang} titleCaption={titleCaption} headingIds={ids} logWorks={logWorks} sections={sections} series={series} client:load />
   {related.length > 0 && (
     <section class="px-6 md:px-12 pb-24 md:pb-32">
       <div class="max-w-content mx-auto border-t border-border pt-12">

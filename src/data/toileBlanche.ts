@@ -82,7 +82,7 @@ export const tbLogs: TBLogRecord[] = [
       "fr": "La paperasse qui fait tenir le bâtiment debout.",
       "nl": "Het papierwerk dat het gebouw overeind houdt."
     },
-    "image": "/images/projects/toile-blanche/works/labor-taxonomy-001-tile.jpg"
+    "image": "/images/projects/toile-blanche/works/installation-the-discrepancy-tbc.jpg"
   },
   {
     "number": "03",
@@ -111,7 +111,7 @@ export const tbLogs: TBLogRecord[] = [
       "fr": "Ce dont le bâtiment se débarrasse pour rester présentable.",
       "nl": "Wat het gebouw afwerpt om presentabel te blijven."
     },
-    "image": "/images/projects/toile-blanche/works/olive.jpg"
+    "image": "/images/projects/toile-blanche/works/installation-necropolis-tbc.jpg"
   },
   {
     "number": "05",
@@ -126,7 +126,7 @@ export const tbLogs: TBLogRecord[] = [
       "fr": "Ce que les clients laissent derrière eux, et ce qui part avec eux.",
       "nl": "Wat gasten achterlaten, en wat met hen vertrekt."
     },
-    "image": "/images/projects/toile-blanche/works/15122026-c1-deflated-duck.jpg"
+    "image": "/images/projects/toile-blanche/works/installation-artifacts-podgorny-room.jpg"
   },
   {
     "number": "06",

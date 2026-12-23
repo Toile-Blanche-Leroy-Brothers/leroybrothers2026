@@ -9,7 +9,8 @@ const en = {
   toggleMenu: "Toggle menu",
   language: "Language",
   nav: {
-    toileBlanche: "Toile Blanche",
+    toileBlanche: "Toile Blanche (the work)",
+    tbCaption: "Leroy Brothers, 2026–ongoing. Institutional readymade.",
     toileBlancheDesc: "Current work, since 2026",
     archive: "The Archive",
     archiveDesc: "All Projects",
@@ -72,7 +73,8 @@ const fr: UI = {
   toggleMenu: "Ouvrir le menu",
   language: "Langue",
   nav: {
-    toileBlanche: "Toile Blanche",
+    toileBlanche: "Toile Blanche (l'œuvre)",
+    tbCaption: "Leroy Brothers, 2026–en cours. Ready-made institutionnel.",
     toileBlancheDesc: "Œuvre en cours, depuis 2026",
     archive: "Les archives",
     archiveDesc: "Tous les projets",
@@ -133,7 +135,8 @@ const nl: UI = {
   toggleMenu: "Menu openen",
   language: "Taal",
   nav: {
-    toileBlanche: "Toile Blanche",
+    toileBlanche: "Toile Blanche (het werk)",
+    tbCaption: "Leroy Brothers, 2026–lopend. Institutionele readymade.",
     toileBlancheDesc: "Huidig werk, sinds 2026",
     archive: "Het archief",
     archiveDesc: "Alle projecten",

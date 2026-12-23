@@ -78,6 +78,8 @@ interface ProjectDetailProps {
   lang?: Lang;
   /** Anchor ids of the section headings, in order (taken from the English text) */
   headingIds?: string[];
+  /** Artwork label shown under the title (Toile Blanche). */
+  titleCaption?: string;
   /** Produced works per log anchor (Toile Blanche) */
   logWorks?: Record<string, TBWork[]>;
   /** Per section anchor (Toile Blanche): the page of that log and its works, listed under the summary. */
@@ -86,7 +88,7 @@ interface ProjectDetailProps {
   series?: ArtworkCategory[];
 }
 
-const ProjectDetail = ({ project, lang = "en", headingIds = [], logWorks = {}, sections = {}, series = [] }: ProjectDetailProps) => {
+const ProjectDetail = ({ project, lang = "en", titleCaption, headingIds = [], logWorks = {}, sections = {}, series = [] }: ProjectDetailProps) => {
   const c = copy[lang];
   const L = (p: string) => localizePath(p, lang);
   const slug = project?.slug ?? "";
@@ -201,6 +203,9 @@ const ProjectDetail = ({ project, lang = "en", headingIds = [], logWorks = {}, s
               <h1 className="font-display text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight mb-8 leading-[0.95]">
                 {project.title}
               </h1>
+              {titleCaption && (
+                <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground -mt-4 mb-8">{titleCaption}</p>
+              )}
               
               <p className="text-xl md:text-2xl text-muted-foreground mb-12 leading-relaxed">
                 {project.tagline}
